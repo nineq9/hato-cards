@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T09:51:57Z",
-  "edition_date": "2026-12-01",
+  "generated_at": "2026-12-02T07:43:01Z",
+  "edition_date": "2026-12-02",
   "mode": "morning",
   "policy": {
     "fetched_per_hour_max": 150,
@@ -11,7 +11,7 @@
   },
   "articles": [
     {
-      "id": 26120101,
+      "id": 26120201,
       "category": "WORLD",
       "title": "В Киев прибыла делегация ЕС и командующий НАТО: что известно о визите",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 6 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -27,7 +27,7 @@
       "importance": 100,
       "tier": "A",
       "published_at": "2026-11-30T18:13:11Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "OBOZ.UA",
@@ -39,187 +39,79 @@
       ]
     },
     {
-      "id": 26120102,
-      "category": "WORLD",
-      "title": "Трамп считает прогрессом готовность Зеленского к прекращению огня по линии фронта",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 8 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "Українська правда / Інтерфакс-Україна / РБК-Україна",
-      "time": "08:46",
-      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 8 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 8.",
-      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
-      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZHZOY3BHQ09yVjRoblh5N3UzLTlKQlAtZFh0SERSUWc3TThmcHJqMnhWU0M1N3JfUHVkSkRfZUpSQUdveEpKVkVHVzlXVlZ5eTg2ZGE1ck9qdnZIOGs5bDN1RzY5QTlpeDQxM3MzdVdmXzhwQ0RpbFV3N1BDTDBMNjYwYUhsRU93bUV1TGt6RUY1U2wzNU5WWUtiX0dVWjY0RHgyVmlpcVpYaFNCRFY1dnpoVm1lUdIBuwFBVV95cUxQUHZHOGU0MnNMWE9NOGJiQkZ4c1NWaWlVeC1wNUlCR2hhTVNEMWdwU1JxQ3pkRjF6M1RZUGRKWElDUEY2RHFOR3NaSlo1cDBoZjNrYTJVME9YcUtUc21aT3IwRy1qN0lVSUx0aWpJYll0M00zVUI5c0ZGUmZZVEhLaHZrQUFsTDZXc05VZUMtelFUWHpuZzBMbTZMZUJ5U2pBNVJXVlZHLVB3MWV0aDJ1T2p1ZkJmV01rUEw0?oc=5",
-      "importance": 100,
-      "tier": "A",
-      "published_at": "2026-11-30T06:46:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "Українська правда",
-        "Інтерфакс-Україна",
-        "РБК-Україна",
-        "24 Канал",
-        "NV",
-        "Дзеркало тижня",
-        "NikVesti",
-        "Факти ICTV"
-      ]
-    },
-    {
-      "id": 26120103,
+      "id": 26120202,
       "category": "WAR",
-      "title": "В порту Бенгази установили боновые заграждения после атаки украинских морских дронов. Фото",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 5 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "24 Канал / Радио Свобода / Апостроф",
-      "time": "20:26",
-      "why": "Важно, потому что это может влиять на безопасность, ход войны, возможности обороны или положение гражданского населения.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 5 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 5.",
-      "watch": "Следим за подтверждением из нескольких источников и за тем, меняет ли это ситуацию на фронте или угрозу для гражданских.",
-      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMTJiTW1veXJQLVc1U3pCQkdhbVhzRVoxV0NKZUxLWnFHN2Y0ZjlyMUg4REViZE9sbFV5NmU4cWxDV19ha1EyTy1qRUtIamdZV0NYRHhaLWZBRnpkbnAxNHh4ajJQMXRCQndjV3ZIN1cwLVdwaEM0MFZfVHNVS2ItdHlDQWQ0dl8tRFJOaFZyd2RVcjFMTDNibjNIQnBoSmdPVm82ZFkyeWRiQndBUHV3eEhWMWRaWmdfZi1oNWY4TUtqRmREd3lHTUhib3IxWXk3ZWhMT01maXg4ekFSa291UVhzNTU2cGFHd1E0dHpmWdIB7wFBVV95cUxOMTJiTW1veXJQLVc1U3pCQkdhbVhzRVoxV0NKZUxLWnFHN2Y0ZjlyMUg4REViZE9sbFV5NmU4cWxDV19ha1EyTy1qRUtIamdZV0NYRHhaLWZBRnpkbnAxNHh4ajJQMXRCQndjV3ZIN1cwLVdwaEM0MFZfVHNVS2ItdHlDQWQ0dl8tRFJOaFZyd2RVcjFMTDNibjNIQnBoSmdPVm82ZFkyeWRiQndBUHV3eEhWMWRaWmdfZi1oNWY4TUtqRmREd3lHTUhib3IxWXk3ZWhMT01maXg4ekFSa291UVhzNTU2cGFHd1E0dHpmWQ?oc=5",
-      "importance": 100,
-      "tier": "A",
-      "published_at": "2026-11-29T18:26:48Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "24 Канал",
-        "Радио Свобода",
-        "Апостроф",
-        "Гордон",
-        "DSNews"
-      ]
-    },
-    {
-      "id": 26120104,
-      "category": "REGIONS",
-      "title": "РФ ударила по многоэтажке в большом областном центре: ранен ребенок (видео)",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 3 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "ТСН / РБК-Україна / Українські Національні Новини (УНН)",
-      "time": "20:50",
-      "why": "Важно, потому что последствия различаются по регионам и могут напрямую затрагивать безопасность и инфраструктуру на местах.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 3 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 3.",
-      "watch": "Следим за официальными сообщениями местных властей, инфраструктурой и изменениями ситуации на месте.",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY01FemZnbDczeDlRU1R0UVRxUlNGWm9BZTdfYTJaX1hKaVpUTzVjNzFFV29sUEF3TEFfYjhqVVhOVzk3LTRqNVNxbThidDh6WFJneEJUdnd4d21LMi1hYXV4dDIza2hZYlZIdTNyaU1GYTRVRmxWQ1gzTmxGWTk0UkloUEYyZ1FDeF9oWFFRR3U3bFdQSkI5X2NmOVUyaGZGSmFWajdNamVQYXZ1R0o2TzAyTVYwRlU?oc=5",
-      "importance": 99,
-      "tier": "A",
-      "published_at": "2026-11-29T18:50:04Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "ТСН",
-        "РБК-Україна",
-        "Українські Національні Новини (УНН)"
-      ]
-    },
-    {
-      "id": 26120105,
-      "category": "WAR",
-      "title": "Россия атаковала Украину 139 дронами: сколько сбила ПВО",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 4 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "Слово и Дело / РБК-Україна / Цензор.НЕТ",
-      "time": "08:34",
-      "why": "Важно, потому что это может влиять на безопасность, ход войны, возможности обороны или положение гражданского населения.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 4 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 4.",
-      "watch": "Следим за подтверждением из нескольких источников и за тем, меняет ли это ситуацию на фронте или угрозу для гражданских.",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVlZyOU8yZUhjUFJpbmZEenc1VjJZUWNWRVBnX1JZWVI1UUQyX0JnbzNJOHBndTBOOUZsNk5Bd2RsY3lSVGxqZFhUXzRnNGVST0oyaWJHeWg4QlpTSFFEUVg1dG4zQ0Rjd3BfNjFjWTVCVmZHTmVDdDRfREpkbkJQTFBQTEJlb0N5bUgzZGp1MXJIajFQRWxzcFp6Z1Z6WDYzemItYUZkMTlKZHFSc2MzcHA3R0dzVEEzLTRGampTOUNMN2M?oc=5",
-      "importance": 91,
-      "tier": "A",
-      "published_at": "2026-11-30T06:34:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "Слово и Дело",
-        "РБК-Україна",
-        "Цензор.НЕТ",
-        "Факти ICTV"
-      ]
-    },
-    {
-      "id": 26120106,
-      "category": "WAR",
-      "title": "Зеленский назвал прекращение огня по нынешней линии фронта большим компромиссом",
+      "title": "РФ выпустила по Украине 77 дронов: как ПВО отразила ночную атаку",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "Українська правда / DW.com",
-      "time": "21:11",
+      "source": "РБК-Україна / Українська правда",
+      "time": "09:09",
       "why": "Важно, потому что это может влиять на безопасность, ход войны, возможности обороны или положение гражданского населения.",
       "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
       "statements": "",
       "reality": "",
       "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 2.",
       "watch": "Следим за подтверждением из нескольких источников и за тем, меняет ли это ситуацию на фронте или угрозу для гражданских.",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1htSHlZUnB2VDFHZHV3aWFWVGNrel9WVjliRFRQMWlaNnZZTFMwX0M2RktnVHRMVDRIV2JGR3pKUXRQSkZfM3JYY0toaGxRTy1IRTlaSlJQUE5Hem93dmxPeUFJMjJOU3J2UXpHblNwN0xEdDVGMmVLSmJyWE1QNml2c3lWT3g20gGIAUFVX3lxTE90X1VMdEQyZVE0Z1ZjVzhlNUowYXhXX3ZDeHc3VGVzbjQwTkxKN2V3LTRoaUxkcVlSYnMwVmtMZ3huZC1odXJCMHhpZkxOaXQtdENzcDRhdXU5Y0lfcVNWejNZNTJ6SEN2a0xfVlA1NTZKeS1jcU1nWFR0M1plY1JOV3NMWXVXSXA?oc=5",
-      "importance": 84,
-      "tier": "A",
-      "published_at": "2026-11-29T19:11:02Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "Українська правда",
-        "DW.com"
-      ]
-    },
-    {
-      "id": 26120107,
-      "category": "WAR",
-      "title": "СМИ: После атак Украины на суда РФ правительство Германии опасается распространения войны на Балтийское море » Суспільно",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "Українська правда / СЛОВО",
-      "time": "19:07",
-      "why": "Важно, потому что это может влиять на безопасность, ход войны, возможности обороны или положение гражданского населения.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 2.",
-      "watch": "Следим за подтверждением из нескольких источников и за тем, меняет ли это ситуацию на фронте или угрозу для гражданских.",
-      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNERRYVRVZm43cHUxR2xjdVFrOXhjaEV2VlZvUzJLUTJSZ1BLVERTakU5RFJsTjFFb3pfWFEzcE9WRHBsb09IZ1BSMUZiYy03ZjVJSndMaG5URXNtdHZST3F1QnBscjQ0MjNBa0ZybFdCMFJ5U1ZRV0pqb0lnZE9jOWlCQ2FsR3ltRWk3TTVyUVBCODYwanBCdi1lZ0w5N3k5NlVuMi1MbkFTVnhXN0xHdDBfRFpSOEg1Qk1YcGxqT2o5dm8xVUNwRHk4N0VJWVJaeHFXYmEtRHE5OEtnYmRwZGh3?oc=5",
-      "importance": 79,
-      "tier": "A",
-      "published_at": "2026-11-29T17:07:48Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "Українська правда",
-        "СЛОВО"
-      ]
-    },
-    {
-      "id": 26120108,
-      "category": "WORLD",
-      "title": "В Польше объяснили, почему НАТО должно начать сбивать российские ракеты над Украиной",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "РБК-Україна / УНИАН",
-      "time": "19:44",
-      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 2.",
-      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSlh1dDR4YzhmZ19ibDVWc1NlR3ZoMU1ibldPQms0MEwzMWd4X1o3QjJaZ011dlRKbjE5TW9ZV2NNM2hTektYY1BtUWVMQnFPb1lQaW9rdFdaZC1fREFrYnJEcXgtTzRicjkzRE9jVGhkMGE3YkpETkFKY1phVWc5c2l5YzRWTGtQVDF4MUVlR3ZaY0o2a19aY1NxZ0JwM1ZDc2l0NzMwMkRPSjcxbXVYN1pwekJkLW1zZVRrddIB0wFBVV95cUxOMWpMSHBqR2dnTTZwb3BGRzVCY2hpVlUwYVJ3NmNWRlFyekxpTEgtMHJwa3VyVFlBVExJWmN0eVAzMndOb2lxVzdTdFJhYnNzY1BVYmtaclJLVTZMXzJDUkZPTnFZbXdGNG5nN0dudGNCME9uMlY1b25GSXAwZDNzYjRicHdramlyUDY4bDQwdVhneXNkYTlfQXBIb2otNTkyQmpFWmZ0R2hDM2NmNXZvcUtnUkRISkpkQXh0SWlZSm9fNy1nNnVzVjFYYVVBWkhYRzM0?oc=5",
-      "importance": 71,
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRXpJR3V3aTE4MTRZN083S2dQdGpHNS1ZcHBKODZja05Qd2NkTnRtanF4Vm5TTW45MlBwSkdtLTBPOXVXOUtJRFBacExiSUxVYURMMTZWaWdyeXRQYzVSM3JpWWVpUGFHZUloalRacnp5SU91WUJUTWVlOVZSaTRVT3R4dDVQZEg4UkVtQXFJMDd3Zm_SAZgBQVVfeXFMTXFuZ2JwYnBsOTFMQUtscWQzWmNCSUNiM0pzWGpYeEt1aEt6Q2dsYVhDOVJtNGtKNGJRU2hnWXBJa1pSbVZyQ1RwYkZ2VkkxRFJPMkpMdEpycjVUS25PMTMwOUxVMGZHcm9NUEtoLTJjOFNhV3l3N3ZiN0ZuTGJPa0xxNnpoUXEzMjdBWUViRkdJenJFUE5keUI?oc=5",
+      "importance": 73,
       "tier": "B",
-      "published_at": "2026-11-29T17:44:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "published_at": "2026-12-02T07:09:37Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "РБК-Україна",
-        "УНИАН"
+        "Українська правда"
       ]
     },
     {
-      "id": 26120109,
+      "id": 26120203,
+      "category": "WORLD",
+      "title": "Зеленский встретился с главнокомандующим силами США в Европе и представителями ЕС — детали",
+      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "source": "ostro.org / uatv.ua",
+      "time": "21:05",
+      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
+      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "statements": "",
+      "reality": "",
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 2.",
+      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQelR1WWR6R0xVVVhLNFNaVVhVa1dJeXV0QmM4QmFXY1EySlBGemI0bHpBQ2ZDbEd0TU0zV1pPZUtGOHlVZmVXV0pLZUllX09nR1pucEVlZXZuQmNWcHBnTWhnSFA1R3dvTUZYbktYQnJHNlRGS3ZnX2tOMkJTZFY2MDNURTN3TjhFLS1jeW0wbGZDZjhPR1FyTW5KdWJmTFdnbV9UMTI0b2JVNUxzTnIxQg?oc=5",
+      "importance": 72,
+      "tier": "B",
+      "published_at": "2026-11-30T19:05:00Z",
+      "updated_at": "2026-12-02T07:43:01Z",
+      "update_count": 0,
+      "_sources": [
+        "ostro.org",
+        "uatv.ua"
+      ]
+    },
+    {
+      "id": 26120204,
+      "category": "WORLD",
+      "title": "В Украину прибыли высокопоставленная делегация ЕС и командующий объединенными силами НАТО в Европе",
+      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "source": "DSNews / 5.ua",
+      "time": "17:40",
+      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
+      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "statements": "",
+      "reality": "",
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 2.",
+      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQlg1UWVrQldvb3Y3a0J5SkZSTEJ1M1NTT0FJaElPV1MxMFN5cDJaZElwSWFRdkFma3VKVENGa1pZWm1CX2lLX3VEMVk0Q1JHZFBMMVZpUmlNODlGeHNiLVZqVmlCcDlyQWxwaEk0Z0pBLVg1b3BiZXVMdFpsZzh1Y0stOGVORkhLOFRMWmxPMjM2Mm5zNDFwMThxd0hkdjM4c3ZkNlZLb3RnbnZBaThPaDI4LXlVZUxCcmNMcDRKNElYWWNZakZ1anMtWVlXV1Z0YzdqNWhuT3Exd0V6R1VoOVRB0gHiAUFVX3lxTE1CWDVRZWtCV29vdjdrQnlKRlJMQnUzU1NPQUloSU9XUzEwU3lwMlpkSXBJYVF2QWZrdUpUQ0ZrWllabUJfaUtfdUQxWTRDUkdkUEwxVmlSaU04OUZ4c2ItVmpWaUJwOXJBbHBoSTRnSkEtWDVvcGJldUx0WmxnOHVjSy04ZU5GSEs4VExabE8yMzYybnM0MXAxOHF3SGR2MzhzdmQ2VktvdGdudkFpOE9oMjgteVVlTEJyY0xwNEo0SVhZY1lqRnVqcy1ZWVdXVnRjN2o1aG5PcTF3RXpHVWg5VEE?oc=5",
+      "importance": 69,
+      "tier": "B",
+      "published_at": "2026-11-30T15:40:00Z",
+      "updated_at": "2026-12-02T07:43:01Z",
+      "update_count": 0,
+      "_sources": [
+        "DSNews",
+        "5.ua"
+      ]
+    },
+    {
+      "id": 26120205,
       "category": "WAR",
       "title": "Россия выпустила по Украине 105 дронов: два человека погибли, еще 17 получили ранения",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -235,109 +127,14 @@
       "importance": 66,
       "tier": "B",
       "published_at": "2026-12-01T08:29:46Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "DW.com"
       ]
     },
     {
-      "id": 26120110,
-      "category": "WAR",
-      "title": "Россия выпустила по Украине более сотни дронов: как ПВО отразила ночную атаку",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "РБК-Україна / Українська правда",
-      "time": "08:38",
-      "why": "Важно, потому что это может влиять на безопасность, ход войны, возможности обороны или положение гражданского населения.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 2.",
-      "watch": "Следим за подтверждением из нескольких источников и за тем, меняет ли это ситуацию на фронте или угрозу для гражданских.",
-      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaXhCbk40MV9NN0oyT2llcmFLcEVQanpfbHBvYUlqNU9NVUtBUThCa21JT0hubF9XQ19GVVNVc2czRjNabGxIbTBkZ2sweFYxMlcyRmFTM1BOd3ZYR0JMTmJKTkNTTGllejY2NHdsZ3JGRFJTUjUycWtlbWs3bjlsY2JBSDFUV2J5M3QySzhjV1l6OTDSAZgBQVVfeXFMT1ZyLS1GQ0pTRlVTanpMLVJKYnl3NFp3TVdLRHpjQ25lc0NNLXNEUmQ3emllM1doX0JYX2hEQ0NvWWNIWEpjYV90R3BjQXVvaHZJLWRpWFgxcGdBbFdwbzN6NnVkNmZMYzkyWmtQQUVUQm5tS1k2WHJXRmVTUUFPUWV2TFBzN013dTZ6NFppNDl2a3pZYnQxTGQ?oc=5",
-      "importance": 66,
-      "tier": "B",
-      "published_at": "2026-12-01T06:38:08Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "РБК-Україна",
-        "Українська правда"
-      ]
-    },
-    {
-      "id": 26120111,
-      "category": "WORLD",
-      "title": "В Кремле назвали возможные сроки нового раунда переговоров с Украиной и США",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "24 Канал / OBOZ.UA",
-      "time": "08:53",
-      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 2.",
-      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
-      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNazYydzh0a3BpeU9scWJMMEphZWZGOGMtSnUySy11YVp2MkF5V3p0c2FwaEpxM0R3NzRrN3l5YWRJYnNyblVkVVUtVmxwczZGdjJha0lmOVZBaW00Q1FQNnRiN0dncGRFX0JNX1lNMlN2bmF0RXIxa0R5WDhlTmU4dThGd0JQbkFMWVNjYnprWjV2MTNjYzdaanVjUml0blFaM1FweVRBNUNxM0RhX3dfX2x2NjlkbXRuUnRBYmxUOGdaSzE3bTY2Mjk3SEJEOGFMcXh0OEJQckt0LWFjT0R3X0Y4Tmdud9IB6gFBVV95cUxNTE1wT0ViekVvRGNESjd2SWo0cUVhYUNuRVNDSEoyYi15X1NJWWdQSXY1dTVrTS1ab245d054clpKeTFLWFV2RE1MUjhuLTRWQ19DcnlaaVdTemFocnpIRVp1d0lRTWg0bC1kVVEwdHN3bi1wSUJ3SWJjWkI1Q0NIbnR6RnR3STE2bkc1c24yMXRHbWZPN1RFaWlaQ1VCSTFDZ1UyS2Joc1doN1dYal9uRVJCYU5fem5JUkkwRV84UHVPVElaejJ5dVBrTjNlclFsSHNjanF3QkRiZTBxczA2MGlGV3ZoLXYyanc?oc=5",
-      "importance": 66,
-      "tier": "B",
-      "published_at": "2026-11-30T06:53:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "24 Канал",
-        "OBOZ.UA"
-      ]
-    },
-    {
-      "id": 26120112,
-      "category": "WAR",
-      "title": "Россия атаковала почти 140 БпЛА: ПВО обезвредила 104 дрона, есть попадания",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "Українська правда",
-      "time": "08:05",
-      "why": "Важно, потому что это может влиять на безопасность, ход войны, возможности обороны или положение гражданского населения.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
-      "watch": "Следим за подтверждением из нескольких источников и за тем, меняет ли это ситуацию на фронте или угрозу для гражданских.",
-      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IWXJ4UU9pSUc3OGYyQmc4bFFjS0MzS3dSRHJKMzMwSVVIVTBaTkhMQjAwb21vNTJpblRVR1dlZWRodEdPVTVfYkYyRlZFM2YxbzM0TG1oZlhteVNUY3F3S0JJbm_SAXBBVV95cUxOMjk5c1JIVEFQSHNTc2Z1cHF5T24xN3R6UGt2TjVKZzJGMFJIblhtOFBMSk5JSGhYYWJ3WTV6RTIwc2k2UWVhcVJjUlZKa3ctaGV2anE2VWRjenc1amxLQkR6WVdEU1Rsa0FLMzZILUJv?oc=5",
-      "importance": 66,
-      "tier": "B",
-      "published_at": "2026-11-30T06:05:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "Українська правда"
-      ]
-    },
-    {
-      "id": 26120113,
-      "category": "WORLD",
-      "title": "Зеленский встретился с главнокомандующим силами США в Европе и представителями ЕС — детали",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "ostro.org / uatv.ua",
-      "time": "21:05",
-      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 2.",
-      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQelR1WWR6R0xVVVhLNFNaVVhVa1dJeXV0QmM4QmFXY1EySlBGemI0bHpBQ2ZDbEd0TU0zV1pPZUtGOHlVZmVXV0pLZUllX09nR1pucEVlZXZuQmNWcHBnTWhnSFA1R3dvTUZYbktYQnJHNlRGS3ZnX2tOMkJTZFY2MDNURTN3TjhFLS1jeW0wbGZDZjhPR1FyTW5KdWJmTFdnbV9UMTI0b2JVNUxzTnIxQg?oc=5",
-      "importance": 65,
-      "tier": "B",
-      "published_at": "2026-11-30T19:05:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "ostro.org",
-        "uatv.ua"
-      ]
-    },
-    {
-      "id": 26120114,
+      "id": 26120206,
       "category": "WAR",
       "title": "В Польше приостановили работу двух аэропортов из-за ракетного удара РФ по Украине",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -353,38 +150,14 @@
       "importance": 63,
       "tier": "B",
       "published_at": "2026-12-01T09:38:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "Українська правда"
       ]
     },
     {
-      "id": 26120115,
-      "category": "WAR",
-      "title": "Российский дрон атаковал Украину в 7 км от границы с Польшей",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "NV / Інтерфакс-Україна",
-      "time": "09:02",
-      "why": "Важно, потому что это может влиять на безопасность, ход войны, возможности обороны или положение гражданского населения.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 2.",
-      "watch": "Следим за подтверждением из нескольких источников и за тем, меняет ли это ситуацию на фронте или угрозу для гражданских.",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSjFmNUlfVncwQThRWUJ1czBkNjRsMHlKakpybVJxV2xqaHlpZHF0aGYtclhvUWh1c1pnZWg2Y2licUJvM2NWd2gtU3hfbHRSYTBKYW95N3NJbW9na24yTUNPOWpPQ3V4c3o3MnFrWDFIX1c2SnlUYkRvRFotZERHMUl3MUg2UXVRcVFvZkZkN2RkSTYybUpkNGhSaTNQdHpiQVBMOVV1Znl5cFV2UksxRDVkNlBLREtQU2JLbGVRczlOUTY3YWRyNEwzVjTSAb4BQVVfeXFMTUNQS0ZmQ1lvVWVnbVozLWU3YW9kQmtJOU0yZHl0NWxPbXhfd1RNc0hhaDlyaTFyV2JyeWdWTF9XS2FCU25UZnMxZ0lXZ0U3UHVNQlRaN3E5MGNxTUdKWk9ka1lOc0FwRjhReTZLRDRlTG1PTDhybmZ6S0RlREV4ZHhDYXBvNkpKMnpEY3ZKQkZiN3JUX3BNQ01YM1ZReEhwcl92d21wMXo5Z25rMzFjczNjWFU4bUwxS2tUV2NBQQ?oc=5",
-      "importance": 63,
-      "tier": "B",
-      "published_at": "2026-11-30T07:02:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "NV",
-        "Інтерфакс-Україна"
-      ]
-    },
-    {
-      "id": 26120116,
+      "id": 26120207,
       "category": "WORLD",
       "title": "Россия предложила Украине перемирие возле Запорожской АЭС: что известно о ремонте линии питания",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -400,62 +173,37 @@
       "importance": 62,
       "tier": "B",
       "published_at": "2026-12-01T09:18:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "Парламент.UA"
       ]
     },
     {
-      "id": 26120117,
-      "category": "WORLD",
-      "title": "В Украину прибыли высокопоставленная делегация ЕС и командующий объединенными силами НАТО в Европе",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "DSNews / 5.ua",
-      "time": "17:40",
-      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "id": 26120208,
+      "category": "REGIONS",
+      "title": "Атака дронов на Днепр и область: двое погибших, среди раненых — 9-летний ребенок",
+      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "source": "Факти ICTV",
+      "time": "08:29",
+      "why": "Важно, потому что последствия различаются по регионам и могут напрямую затрагивать безопасность и инфраструктуру на местах.",
+      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
       "statements": "",
       "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 2.",
-      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
-      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVGNzVWtGa2ZRa2loQWw4RG02WUlacjA3R0ppSEFvcDloUTFyLV96X1l2bi1hS1E3Y2V6THE3ZVZ5OHo3dVZzZXpwYlBzUjViclhxd2hsa1lKUTNnX1RtR1JsMVpCMFhvQzBvOVNuUWJfTGhOTzdhQ01EZmp0ZUN2Y2VlclVZcDdZblFtQm9YVkRVNjFwNllIQWhhTDRKUmtPNkFwRUJGY1FiT2NoRGJ0QWQyMjE0WkNRNmUwQUFwQmI0c0RPQVFWWDhRdWxIN0FUTUdsWGhLNXVCQWtY0gHiAUFVX3lxTE1CWDVRZWtCV29vdjdrQnlKRlJMQnUzU1NPQUloSU9XUzEwU3lwMlpkSXBJYVF2QWZrdUpUQ0ZrWllabUJfaUtfdUQxWTRDUkdkUEwxVmlSaU04OUZ4c2ItVmpWaUJwOXJBbHBoSTRnSkEtWDVvcGJldUx0WmxnOHVjSy04ZU5GSEs4VExabE8yMzYybnM0MXAxOHF3SGR2MzhzdmQ2VktvdGdudkFpOE9oMjgteVVlTEJyY0xwNEo0SVhZY1lqRnVqcy1ZWVdXVnRjN2o1aG5PcTF3RXpHVWg5VEE?oc=5",
-      "importance": 62,
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
+      "watch": "Следим за официальными сообщениями местных властей, инфраструктурой и изменениями ситуации на месте.",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUTJ2ZmZ1YXNaRHlCdzBhd0RXM3NEWmhZbE1xbmFkajVMWXY3U2tPcUJrdFV2UDNaWE9wb29xLVFQQm5iQjludXBHeFFLMld6Y3JIM3ljUTdTRGlCRDVJczhvbXoteVNGbnRNTENHYjlidE15cjNBODIzNU5mNXpWZE5ZVzlneXpoVGVnVDNxdXg4RGRubVl5WGxVVW9lZzRYNVN2Q0I3NGQtdVVsWE52LW5iUU9EUdIBuwFBVV95cUxQNHgzUHgtVGdBTFRIeUVJeVpuR2lXSHRmZ3hTVjRrbXRFTjdiVG1LMGYyVmlEM2NPT1ozbzlSOXFNTmtPRUQtb09JSXBPRk82cGFBNV9XNHExLTN4YnlINUotOGFoalVtUmZKZTlKLVZKcHgzZFJaaThCd1lpV3dqa290R3ZLejJtZzR5OFJaMDJOODJkbUQ2LUZ3ZlJQWHdlYWY4eGwtNDJlLWFCNE9vMklPWlNLTzlBcFlr?oc=5",
+      "importance": 61,
       "tier": "B",
-      "published_at": "2026-11-30T15:40:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "published_at": "2026-12-02T06:29:00Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
-        "DSNews",
-        "5.ua"
+        "Факти ICTV"
       ]
     },
     {
-      "id": 26120118,
-      "category": "WORLD",
-      "title": "В Кремле ожидают новых переговоров относительно Украины до конца года",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "Українська правда / Цензор.НЕТ",
-      "time": "08:31",
-      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 2.",
-      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNXZGNlhCN1dLa3l5MlIzamZLMkl3TFMzN0s2Y3VwbVNKQnczRjNQY0U3SWpHUXJiNUVvaHRKaXhfTWlQOFJ3OEtOUHRoNGFSU3RwTXV4aXByOXZwSHl4anBHX2NOdThUQkxwam1GSk1ZUjNsbkJ0bjBRVlhRMzA4ckhQNkhjQ3JhdDJ5SVNKaWcyNDVYNUdXclVOS0lsc2ZDdWVkLTBKUHlicDA?oc=5",
-      "importance": 62,
-      "tier": "B",
-      "published_at": "2026-11-30T06:31:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "Українська правда",
-        "Цензор.НЕТ"
-      ]
-    },
-    {
-      "id": 26120119,
+      "id": 26120209,
       "category": "WORLD",
       "title": "Россия предложила с 5 декабря ввести перемирие у ЗАЭС для ремонта линии электропередачи \"Ферросплавная-1\"",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -471,7 +219,7 @@
       "importance": 61,
       "tier": "B",
       "published_at": "2026-12-01T07:04:35Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "DW.com",
@@ -479,32 +227,7 @@
       ]
     },
     {
-      "id": 26120120,
-      "category": "WORLD",
-      "title": "В Кремле заявили, что Европа выдвинула РФ условие переговоров по Украине",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 3 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "24 Канал / informator.ua / Гордон",
-      "time": "23:15",
-      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 3 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 3.",
-      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
-      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQby1kVW1uSDhrYkUxaXNOYVpFbG8wQ3docW04MnI3WkZJLUVvU0JaeDlHT3ZBZTNqWHlUYzZzVUR5WUtyTUNYVkxiX19SVDJ2ekg5dkNJOEJ5YkJSU05BeFVncHdNTnVxc2owOWlIN3BJa3hMM0pDMTY1QTlLa2tWbVVPRnBDUloxX1cwZlJDZVJPWlp0dFZYZTg3QWJGTUZQWWN4RHV0d2pLTFBsODJGSnZTdDJVVjVsbWtMTnozY29SYzFIcTZpcTBB0gHKAUFVX3lxTFBvLWRVbW5IOGtiRTFpc05hWkVsbzBDd2hxbTgycjdaRkktRW9TQlp4OUdPdkFlM2pYeVRjNnNVRHlZS3JNQ1hWTGJfX1JUMnZ6SDl2Q0k4QnliQlJTTkF4VWdwd01OdXFzajA5aUg3cElreEwzSkMxNjVBOUtra1ZtVU9GcENSWjFfVzBmUkNlUk9aWnR0VlhlODdBYkZNRlBZY3hEdXR3aktMUGw4MkZKdlN0MlVWNWxta0xOejNjb1JjMUhxNmlxMEE?oc=5",
-      "importance": 61,
-      "tier": "B",
-      "published_at": "2026-11-29T21:15:08Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "24 Канал",
-        "informator.ua",
-        "Гордон"
-      ]
-    },
-    {
-      "id": 26120121,
+      "id": 26120210,
       "category": "UKRAINE",
       "title": "Зеленский подал в Раду законопроект о Командовании дальнобойных сил ВСУ",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 3 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -520,7 +243,7 @@
       "importance": 60,
       "tier": "B",
       "published_at": "2026-11-30T23:17:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "Українська правда",
@@ -529,7 +252,7 @@
       ]
     },
     {
-      "id": 26120122,
+      "id": 26120211,
       "category": "WORLD",
       "title": "Делегации ЕС и НАТО прибыли в Украину: обсуждают гарантии безопасности и послевоенное восстановление",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -545,14 +268,60 @@
       "importance": 60,
       "tier": "B",
       "published_at": "2026-11-30T14:46:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "Цензор.НЕТ"
       ]
     },
     {
-      "id": 26120123,
+      "id": 26120212,
+      "category": "WAR",
+      "title": "Нефтепереработка в России упала до уровня 1998 года: как удары дронов разрушают экономику врага",
+      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "source": "24 Канал",
+      "time": "08:40",
+      "why": "Важно, потому что это может влиять на безопасность, ход войны, возможности обороны или положение гражданского населения.",
+      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "statements": "",
+      "reality": "",
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
+      "watch": "Следим за подтверждением из нескольких источников и за тем, меняет ли это ситуацию на фронте или угрозу для гражданских.",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzgtMFU4WEpObFFCRThJVFJ6eDdvcjhPdHJ0QTFGVjQ2T01XRmVUT3dEMGROVnY1Q0k1bHhzZklibS1DTlQxZmszSEZ5WkRxV1VBTjNaQ2dXdUhHd0FCdzBIdEVyQVh0ZWxfVnBlclNZaEhpeUR3SFNOVTk0aUpEXzRDbmpLWjg0OUFicEdwSUNwMi1aS3RhVE1OeGw5LS16NEFsR1k3cWNfSW9UckHSAbMBQVVfeXFMUGRhR3puam8ydW9QcDY2QmRHaVI3THJyYkEwM3BTWFBqNDlzSnRraG9wS2FWd3BpRXE2MFJMRzZxTVNxeS1JMk5FYlBPZW9BemFxUkM1RG84VWNfVzdpdUhubzZBUzJ5bFo4LW9ldWJDa1pYeGFmQVl3X3BnOHEyMVU2d1hhX2dKTUY0Mmk3eXdONTA1b1lNV0hSaTVyaFFRYWdEUWhhMF9qVHhEazZQbEs3M1k?oc=5",
+      "importance": 59,
+      "tier": "B",
+      "published_at": "2026-12-02T06:40:00Z",
+      "updated_at": "2026-12-02T07:43:01Z",
+      "update_count": 0,
+      "_sources": [
+        "24 Канал"
+      ]
+    },
+    {
+      "id": 26120213,
+      "category": "WAR",
+      "title": "Удар по мосту в Черкассах и не только. Усиленные массированные атаки РФ по логистике и энергетике Украины еще не принесли ей достижений на поле боя — ISW",
+      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "source": "NV",
+      "time": "08:38",
+      "why": "Важно, потому что это может влиять на безопасность, ход войны, возможности обороны или положение гражданского населения.",
+      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "statements": "",
+      "reality": "",
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
+      "watch": "Следим за подтверждением из нескольких источников и за тем, меняет ли это ситуацию на фронте или угрозу для гражданских.",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSG9pQVRwQW9VbTlESDhfRURqd0NzY1NzZi1fak1ZYnBjU3M3TlFSemNuWE1COWJKdk93d0dvNzc3TjF1NFFMSW5Wa1NtMHhRVWJaWHliT3BJMENadnNubW5UVlJmR3FpbXBBaFBWSjZ3OHRMbjlkWlQyOW05dmt2TTM2S1VWZFVtSFBhdzB1QVNFaWNHaWlUdkktVFd0MXJJZDQzd0ZFXzRqOGEtSDVLbm94X0lMeGpTdUI3ZENsTGQ4cExudk9ZRGFwYzdsMGFUQmx6WE9B0gHHAUFVX3lxTE51bldudG5lTXlGeUFieXVCNU9id1dsNXpOMGhrRkxEa0V5dVUwcFlIOV9PRktFUndUN3VRb1N5bGROdURuaWNCQU1veVBKUVBBZW5IYTQyYjlnUExxSTFoQ2dDdEZBNHJHZWFleXEwb19jTjhXS0dQajhGeXBMMmpZWFFBX0RCbDV1aFpiQnRCRGtoQUluNm5paW9hVTNwMVNHdUdsQ2lIZ0dDcG9OenYxTzRabmlCQnRFc2RaQjA5QmdfSnVFeEE?oc=5",
+      "importance": 59,
+      "tier": "B",
+      "published_at": "2026-12-02T06:38:00Z",
+      "updated_at": "2026-12-02T07:43:01Z",
+      "update_count": 0,
+      "_sources": [
+        "NV"
+      ]
+    },
+    {
+      "id": 26120214,
       "category": "REGIONS",
       "title": "Армия РФ обстреляла дом в Запорожье: погиб мужчина, число раненых возросло до 4",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -568,14 +337,14 @@
       "importance": 58,
       "tier": "B",
       "published_at": "2026-12-01T04:07:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "Українська правда"
       ]
     },
     {
-      "id": 26120124,
+      "id": 26120215,
       "category": "WORLD",
       "title": "Команды Украины и США готовят встречу на самом высоком уровне — возможны переговоры Зеленского с Трампом",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -591,7 +360,7 @@
       "importance": 58,
       "tier": "B",
       "published_at": "2026-11-30T19:38:35Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "Українські Національні Новини (УНН)",
@@ -599,7 +368,54 @@
       ]
     },
     {
-      "id": 26120125,
+      "id": 26120216,
+      "category": "WORLD",
+      "title": "Гарантии безопасности для Украины: Зеленский анонсировал встречу с Трампом",
+      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "source": "Головне в Україні / Факти ICTV",
+      "time": "21:06",
+      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
+      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "statements": "",
+      "reality": "",
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 2.",
+      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0U1MXRQUGpab2g2Nkg1R2hwUFRFWU1wcjhMTDZib19HLTdwZFJXTE42UGtCdXl5V241SUdzOGJNckZtdzhueTRWeVBVcVdFTmFJSDk1cGZZSHRsZlU2OVNONVNBYnpqYXR2V1RFemFVU1FaR092elhXNVZURlUyRG9YcmxQMkJPbFFwbm1US0oyTDJEd19QRTZQeF9SSVBTUzRUQTlWT3h1SllISk5sV3NEMGhXUdIBuwFBVV95cUxPeTltRGw0d1ZJanZmREZNUnpYYlllRGx4dUJTbzB6TWc0RS10cGZ5OUExeW1Jd0J0cHVOV3lic09xd04weU9ZbVpYTVJVdWtrVVBKaUI3U25IZFZUUFRfZW1pYkFEUl9NYlZNcEs1aVI2ZndxVUZpT3JlNXFRSzR0cEtVUER3UEpjY0VaaE95aTM1QlF4Mkkwb0dIOE9EVGdwbW5tRHNWVDdMOVZUVFl6N0l2QW9lRTdmcUxr?oc=5",
+      "importance": 58,
+      "tier": "B",
+      "published_at": "2026-11-30T19:06:00Z",
+      "updated_at": "2026-12-02T07:43:01Z",
+      "update_count": 0,
+      "_sources": [
+        "Головне в Україні",
+        "Факти ICTV"
+      ]
+    },
+    {
+      "id": 26120217,
+      "category": "WORLD",
+      "title": "Страны НАТО по-разному относятся к идее сбивать ракеты РФ над Украиной. Некоторые опасаются эскалации",
+      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "source": "DW.com",
+      "time": "09:02",
+      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
+      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "statements": "",
+      "reality": "",
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
+      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdXNBTnhpNk5NblZQaWk2NWxwUElZdHZReHplRFZHb3JKV05IcHBoSU5Wd0JXMWg0Ni1maGRGWFB1dUM4anhRUUR6R3doR3NEOEFxSkhpR2Y3bGhxSGhfZzN3d0s3UGRZT1U0RHpWZV9aaVB4OE5IVGthWFFEeW5Dejl2cTNIYlIxa3VZaWw4a29TOXd0NVpBX0pTWEdud9IBngFBVV95cUxQYWV4SGtoZ0gzUElSY1J4b3Y4QXdjZVlVSWMxWG5Ral83NGs3bjFvLXVzRzltVmNMOHE0SEJtM2JRX0Zva2d3dS1yVTZ6aXplUGJrZ1hIMlh5MmtoOTMzWFp5NmRjd0ZrYThJVTZlTXJMRFV4SjQwUnJhWlQzdkVGNUdIMU9vOC1oLXRIVXFlcUxYamY0bHlCNlZfcnF2QQ?oc=5",
+      "importance": 57,
+      "tier": "B",
+      "published_at": "2026-12-02T07:02:45Z",
+      "updated_at": "2026-12-02T07:43:01Z",
+      "update_count": 0,
+      "_sources": [
+        "DW.com"
+      ]
+    },
+    {
+      "id": 26120218,
       "category": "WAR",
       "title": "Зеленский предупредил о возможном ракетном ударе россии по Киеву и другим городам: под угрозой находятся столичные мосты",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -615,7 +431,7 @@
       "importance": 57,
       "tier": "B",
       "published_at": "2026-12-01T07:18:45Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "Rubryka",
@@ -623,7 +439,30 @@
       ]
     },
     {
-      "id": 26120126,
+      "id": 26120219,
+      "category": "WAR",
+      "title": "рф атаковала Украину 77 дронами, большинство реактивные: как отработала ПВО",
+      "summary": "рф атаковала Украину 77 дронами, большинство реактивные: как отработала ПВО Українські Національні Новини (УНН)",
+      "source": "Українські Національні Новини (УНН)",
+      "time": "08:46",
+      "why": "Важно, потому что это может влиять на безопасность, ход войны, возможности обороны или положение гражданского населения.",
+      "details": "рф атаковала Украину 77 дронами, большинство реактивные: как отработала ПВО Українські Національні Новини (УНН)",
+      "statements": "",
+      "reality": "",
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
+      "watch": "Следим за подтверждением из нескольких источников и за тем, меняет ли это ситуацию на фронте или угрозу для гражданских.",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTXJTa2ZpWUpoOU54aU1XT1NnaXp0VXpUUTJmY2xEUWdjTlRaS2hRSnFaZUw4YkZnRnM1WDZDa3NCODJuUjhZM2VxbmFLSTZtSEhxMWpMWG9mR3hGZndieG9UWHlCX3EwTncxTHBwMEl4eG1rN2c3TFg5U0gwaS1LSzlod2FWX1N6eFVtNm90WDBqYWY0SWVRTWE3MWQ5QUZoTWNZR2Iza9IBpgFBVV95cUxNbVVlcGNUQ2JOckhuVFU5NlcyY21tUWs0MFVJSEV6RkprUGhyN0h0SmcxMmlwalVjNFl2dDhKdzVIWVNrS0xTMnJGSlo1SDRQZ1Vya096c2Y1TkNLVkJ0a1BUamlJNU1JR3pINGt3N25VQVl6MmlTeHFRcHVMeHhEQ1VMTTYtTnRQdlpfaWhIZXQ0M1o5d0VjSmdKZGZ1Q3pBamVQV2NR?oc=5",
+      "importance": 56,
+      "tier": "B",
+      "published_at": "2026-12-02T06:46:54Z",
+      "updated_at": "2026-12-02T07:43:01Z",
+      "update_count": 0,
+      "_sources": [
+        "Українські Національні Новини (УНН)"
+      ]
+    },
+    {
+      "id": 26120220,
       "category": "WAR",
       "title": "Удар по ракетному производству. Канада расширила санкции против России",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -639,14 +478,14 @@
       "importance": 56,
       "tier": "B",
       "published_at": "2026-12-01T09:26:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "NV Бизнес"
       ]
     },
     {
-      "id": 26120127,
+      "id": 26120221,
       "category": "WAR",
       "title": "РФ атакует Украину баллистикой, крылатыми ракетами и ударными БпЛА",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -662,37 +501,155 @@
       "importance": 56,
       "tier": "B",
       "published_at": "2026-12-01T09:20:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "Центр журналистских расследований"
       ]
     },
     {
-      "id": 26120128,
-      "category": "UKRAINE",
-      "title": "Правительство обновило правила лицензирования автоперевозчиков для продления \"транспортного безвиза\" с ЕС",
+      "id": 26120222,
+      "category": "WAR",
+      "title": "Летят крылатые ракеты и дроны: Украина под массированной атакой РФ",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "Українська правда",
-      "time": "14:43",
-      "why": "Важно, потому что это может изменить государственную политику, правила или повседневную жизнь в Украине.",
+      "source": "РБК-Україна",
+      "time": "11:07",
+      "why": "Важно, потому что это может влиять на безопасность, ход войны, возможности обороны или положение гражданского населения.",
       "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
       "statements": "",
       "reality": "",
       "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
-      "watch": "Следим за официальным текстом решения, сроками вступления в силу и практическими последствиями.",
-      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14NzMteEdnZnk3N3RzSHJmblRUTnEtWkE2clhza0tHNXUtX0pvMk5wXzl1ck5HdHF5WXJ6VzVYXzJ5d2Y4NmZrX25hUFowUVJlbmhISllodlFKT2NLS0Y5dGJzWkHSAXBBVV95cUxNRTB4OHZxWGI1djEySWtVQ1pkMFMyNkpYZWVQV1dBTi1yYVdQQVpzeDh5T1BZREZqNnprNEkxTllTellfMm50b0d4SFRqWl9ndWdUREE5Wi1ZdTdhNVliNWtFX242c29JajV5QXNPdlhf?oc=5",
-      "importance": 54,
-      "tier": "C",
-      "published_at": "2026-11-30T12:43:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "watch": "Следим за подтверждением из нескольких источников и за тем, меняет ли это ситуацию на фронте или угрозу для гражданских.",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNUJRS05qb0R0ZmNSVllwV2plcnJBU2Q2U0RfT0pHT3dGMjEwaGNlczIwZXMybF9STkNGWlFNMkdXSlNOdDdERFJ0ang2WTV6dm01NEtVeFVXVzFHUDNrbmV0ZzkwSjdIblFyd2tRUTJod0QyT2xqX3o4bVJuRnJsUl9EWUtabEVaQ2ozTWhhQlhNbzU1S3fSAZYBQVVfeXFMUDVCUUtOam9EdGZjUlZZcFdqZXJyQVNkNlNEX09KR093RjIxMGhjZXMyMGVzMmxfUk5DRlpRTTJHV0pTTnQ3RERSdGp4Nlk1enZtNTRLVXhVV1cxR1Aza25ldGc5MEo3SG5RcndrUVEyaHdEMk9sal96OG1SbkZybFJfRFlLWmxFWkNqM01oYUJYTW81NUt3?oc=5",
+      "importance": 56,
+      "tier": "B",
+      "published_at": "2026-12-01T09:07:59Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
+        "РБК-Україна"
+      ]
+    },
+    {
+      "id": 26120223,
+      "category": "WAR",
+      "title": "Дроны уже атакуют, в воздух взлетели бомбардировщики: Украине грозит массированный удар — детали (обновлено)",
+      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "source": "ТСН",
+      "time": "08:59",
+      "why": "Важно, потому что это может влиять на безопасность, ход войны, возможности обороны или положение гражданского населения.",
+      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "statements": "",
+      "reality": "",
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
+      "watch": "Следим за подтверждением из нескольких источников и за тем, меняет ли это ситуацию на фронте или угрозу для гражданских.",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSXlKZmhOWEdsVU9VUzJ5bjYzb003T1dBc0FUc1hVb1ZhSko1LVFSQk8tWmVleHNaNmJYT0EwLWJNX0pReHBiU2M4SkI2X0F6SG96NnRhX2V0RE9WVkxqbkoyRF9GaVNpb2VzYk9TNE8xZDl0dlZacEVQS09XNUtkZTZmUGJXdzBIWkxkczZUODRtWFlfOVBLb2otOW5oeXNzWVJYa3FsSUl1c2dFeklBaVhVTEt2aVFfTG5pTmhVRTlWajNMMUNkcURJUE1ia1R3Rlhja05Dc2NlRjNVUll30gHkAUFVX3lxTE1RUlJpeXNNdFNQdTZtUXJmUFJxSWRuUEswazRKUDVDTWd0MHZzcUxuLTlWckk3QS1DcHVQWm9TUW41N0MtY3FoOEtzTFI2X1BtaldJUzRjSUF1eDBwUkM5NGNyYXhBOEQ3N3pLNHI0YlNlNXh1M250amxUWmJJTEdJR3YyT1BnN21WNUtwbzZ3S2NNOER6ekI5ZUUxNEtuc0s4a093dFBDdU5taFNsOHhISVZ3RkZETEt4MGJ4SlVEZnpxMlY0c0FpaVcyWE5vRS1kME5rQ2V2RW1vWlM4NC1GeDRKeA?oc=5",
+      "importance": 56,
+      "tier": "B",
+      "published_at": "2026-12-01T06:59:50Z",
+      "updated_at": "2026-12-02T07:43:01Z",
+      "update_count": 0,
+      "_sources": [
+        "ТСН"
+      ]
+    },
+    {
+      "id": 26120224,
+      "category": "WORLD",
+      "title": "Представители ЕС и командующий силами НАТО в Европе обсудили в Украине гарантии безопасности",
+      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "source": "DW.com",
+      "time": "22:15",
+      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
+      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "statements": "",
+      "reality": "",
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
+      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcVRMVTJQQ3cxaE5RTXN6ZzFHdDdEMnhQTjl4OG5aZmpfeEU3QnBHb2JPRWYzQ3lTNkxudmFKb1o5MUVwUHQ4QjZfZHdDbU0tTDZpOElMNW1iZ3ZRVDM0OHJJYTk4WDBNTnNYSnUzXzhRdlRNTlkxLXlqVzNtUmRrRTlJX3A5MjJ0cFNN0gGLAUFVX3lxTFA3NDFpQ1VvclJCRHdSb2FWY3psbHI3bWlzUHBkNW1fX2tLdmRUMktCOUdxbHFKZ1hRN1BuajNOUnMwTFc4Q00zWVpySW5nbHcwZVlnYVRBdGh1QU51Nl9fOXRYaUkyd2RGU3lBUE1TRkJ0aXBNa0RraGNsTjVsRjNRRUhaUEdFVGJvWTA?oc=5",
+      "importance": 56,
+      "tier": "B",
+      "published_at": "2026-11-30T20:15:33Z",
+      "updated_at": "2026-12-02T07:43:01Z",
+      "update_count": 0,
+      "_sources": [
+        "DW.com"
+      ]
+    },
+    {
+      "id": 26120225,
+      "category": "WORLD",
+      "title": "Европа и Россия проведут онлайн-переговоры – Арахамия",
+      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 3 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "source": "Гордон / 24 Канал / РБК-Україна",
+      "time": "20:36",
+      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
+      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 3 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "statements": "",
+      "reality": "",
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 3.",
+      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2FBX05yZHpFZkNHRmpnTk5uR3FDWmVpVW03cVJlZkU3bnhsMUZ3WEh6VUV6SmZnelh1Q3lBSE5SMUZkcjByU2NCSUxhUnRvelNWZUlXd3VEanNxQ25lNTNhcWJqNTV2RHRSYTlEbmRhd09TbHA0QU42NFk5TlE4dXRtM2RGSHJyRmRwN2JjdVFZeFpWc05neUNESUoySnRwdHFJTUF1dUYxNkJyZUt0M0Zn0gGyAUFVX3lxTFBDYUFfTnJkekVmQ0dGamdOTm5HcUNaZWlVbTdxUmVmRTdueGwxRndYSHpVRXpKZmd6WHVDeUFITlIxRmRyMHJTY0JJTGFSdG96U1ZlSVd3dURqc3FDbmU1M2FxYmo1NXZEdFJhOURuZGF3T1NscDRBTjY0WTlOUTh1dG0zZEZIcnJGZHA3YmN1UVl4WlZzTmd5Q0RJSjJKdHB0cUlNQXV1RjE2QnJlS3QzRmc?oc=5",
+      "importance": 56,
+      "tier": "B",
+      "published_at": "2026-11-30T18:36:01Z",
+      "updated_at": "2026-12-02T07:43:01Z",
+      "update_count": 0,
+      "_sources": [
+        "Гордон",
+        "24 Канал",
+        "РБК-Україна"
+      ]
+    },
+    {
+      "id": 26120226,
+      "category": "WORLD",
+      "title": "Politico: В НАТО опасаются нечетких гарантий безопасности для Украины",
+      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "source": "LIGA.net",
+      "time": "08:55",
+      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
+      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "statements": "",
+      "reality": "",
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
+      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNamZ2R2xTOHR1djRjR3pRMEt1QmRwNE1uM2ZhWTdsN3NZVVdfSTA3THJNd3JmMjRZS1BHOGk3dW5fem1FLVRxWGg4b3BSUFJ1WVhrX0l2cGo5a3N0ajdydzVfTGZtZFhYQnU1VTkxeEVmLU9PeEdLcHltdXFkaXcxY2NmcExQLWkwWUN5bVBPSko1MmI4Zk5pR0tvYlVmU2dVWXowcU16bXjSAa4BQVVfeXFMTzh4MndvdEw4UXBqQjJmb2hwUVQ5VHYxd1hrakQ5Nzl4NDhna250dVZuU0JwUXNqSHNjSEJMcHBfMjc3cHdLekVWdnljVXRBc2VDQUk1YXVYRS1VQTBVcHZJZk9aOEQyTzJjcjRZMDVLNWZ1bUctcHUxT1ZlVzRxUFI4NDVBWDNJNEkzYTdvM1dCazdQeXFuZ1RNaHo3NUhrWGNyYzE1TWFrS0FLOWdn?oc=5",
+      "importance": 55,
+      "tier": "B",
+      "published_at": "2026-12-02T06:55:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
+      "update_count": 0,
+      "_sources": [
+        "LIGA.net"
+      ]
+    },
+    {
+      "id": 26120227,
+      "category": "WAR",
+      "title": "РФ запустила по Украине более 77 дронов, есть попадания на 12 локациях",
+      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "source": "NV / Українська правда",
+      "time": "08:51",
+      "why": "Важно, потому что это может влиять на безопасность, ход войны, возможности обороны или положение гражданского населения.",
+      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "statements": "",
+      "reality": "",
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 2.",
+      "watch": "Следим за подтверждением из нескольких источников и за тем, меняет ли это ситуацию на фронте или угрозу для гражданских.",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WbVY4WFBfVWdLSmRlZXlBVXZPZmJmT0UzOHBYUWZOZXFUMjctdHc1OU5LbXVtcExoQ0NkY2JrMXgxU3FvQVd1Q2oybkFfOUcyLWt1Qk5kZEY0YTdBeGFPc0tWR1DSAXBBVV95cUxPQ3pfOXdMZDBMSDJYd2J2TndLbUZXMjNVTFFiS3JybDdWYVBUNFU4WkcwdnExWXFCdU9uNm5KaW13UzhvdVFhb3FhVHJfNkk0QktfR19UNXoxdnF6VEtTQjJfM1pZWFpLaERsSXVUSWYy?oc=5",
+      "importance": 55,
+      "tier": "B",
+      "published_at": "2026-12-02T06:51:00Z",
+      "updated_at": "2026-12-02T07:43:01Z",
+      "update_count": 0,
+      "_sources": [
+        "NV",
         "Українська правда"
       ]
     },
     {
-      "id": 26120129,
+      "id": 26120228,
       "category": "REGIONS",
       "title": "TRT на русском - Россия предложила Украине новое перемирие для ремонта Запорожской АЭС",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -708,37 +665,14 @@
       "importance": 53,
       "tier": "C",
       "published_at": "2026-12-01T07:49:13Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "TRT Russian."
       ]
     },
     {
-      "id": 26120130,
-      "category": "REGIONS",
-      "title": "В Днепре из-за атаки РФ горит многоэтажка, ранен 6-летний мальчик",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "Українська правда",
-      "time": "18:21",
-      "why": "Важно, потому что последствия различаются по регионам и могут напрямую затрагивать безопасность и инфраструктуру на местах.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
-      "watch": "Следим за официальными сообщениями местных властей, инфраструктурой и изменениями ситуации на месте.",
-      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvQkozUmZCQ2M0Y0R4YmpfaHEzVlV1akY4eGtIeEtEYmljeHJLV3RrOVNBM2cyeXktZTFWcGR2dGNHa1NyTm93Sk5iUkNrTi12enV0X1phMHZLVG5pQVp0T0RxQlLSAXBBVV95cUxQUEFzYjFDaGdHSWw5VEU5N3ctUUM4b0JHWWVIbDJPclRILXJpT2lNRVhzQjgxSjZudEctUUk3di1IUUJ5MVZNdWVmX2hpOWJFV0pWTHphbGZkWWlGanpURFVSbHZmTTBwMEZ0RUNNQ2l0?oc=5",
-      "importance": 53,
-      "tier": "C",
-      "published_at": "2026-11-29T16:21:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "Українська правда"
-      ]
-    },
-    {
-      "id": 26120131,
+      "id": 26120229,
       "category": "REGIONS",
       "title": "Россия предлагает Украине перемирие возле Запорожской АЭС: зачем это нужно",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -754,37 +688,14 @@
       "importance": 49,
       "tier": "C",
       "published_at": "2026-12-01T06:26:27Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "Delo.ua"
       ]
     },
     {
-      "id": 26120132,
-      "category": "UKRAINE",
-      "title": "Погибшие и раненые в Украине, в том числе дети, пятеро погибших в РФ",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "Euronews.com",
-      "time": "13:22",
-      "why": "Важно, потому что это может изменить государственную политику, правила или повседневную жизнь в Украине.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
-      "watch": "Следим за официальным текстом решения, сроками вступления в силу и практическими последствиями.",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSzRwYkc5c1ZoS2pRVmgtRG8wTDhnMGFPRm5FaG9McU5iUnd2T0FiNUpVbUVxWV9xRHNmVmkyWUxNcmx0X2NuZzdzUTZxZndOMW1HSm5DOWQzU21fUnY5VG9JTWxoS0tTODE1UldHOU90Y09aOE8xSU5jOGY2SE5rWDNVODVNamxlUVRsU1RDYVJyeTdKYklFSmFDaDFPckJrTnpXRHlQbw?oc=5",
-      "importance": 49,
-      "tier": "C",
-      "published_at": "2026-11-30T11:22:54Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "Euronews.com"
-      ]
-    },
-    {
-      "id": 26120133,
+      "id": 26120230,
       "category": "REGIONS",
       "title": "Под утро враг атаковал Запорожье и Одессу: есть погибший и раненые",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -800,14 +711,14 @@
       "importance": 48,
       "tier": "C",
       "published_at": "2026-12-01T05:47:07Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "РБК-Україна"
       ]
     },
     {
-      "id": 26120134,
+      "id": 26120231,
       "category": "REGIONS",
       "title": "В первый день зимы россияне атаковали Запорожье, Одессу и Киев: есть погибший и раненые",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -823,14 +734,14 @@
       "importance": 48,
       "tier": "C",
       "published_at": "2026-12-01T05:36:42Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "ФОКУС"
       ]
     },
     {
-      "id": 26120135,
+      "id": 26120232,
       "category": "REGIONS",
       "title": "Россияне ударили КАБом по трехэтажке в Запорожье: дом разрушен, погиб мужчина, есть раненые",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -846,38 +757,37 @@
       "importance": 48,
       "tier": "C",
       "published_at": "2026-12-01T04:27:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "NV"
       ]
     },
     {
-      "id": 26120136,
-      "category": "UKRAINE",
-      "title": "Швейцарцы одобрили новые правила экспорта оружия: что это значит для Украины",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "RTVI / Українські Національні Новини (УНН)",
-      "time": "19:03",
-      "why": "Важно, потому что это может изменить государственную политику, правила или повседневную жизнь в Украине.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "id": 26120233,
+      "category": "REGIONS",
+      "title": "Удар РФ по Днепропетровской области: двое погибших, повреждены офисное здание и дом",
+      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "source": "Дзеркало тижня",
+      "time": "08:50",
+      "why": "Важно, потому что последствия различаются по регионам и могут напрямую затрагивать безопасность и инфраструктуру на местах.",
+      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
       "statements": "",
       "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 2.",
-      "watch": "Следим за официальным текстом решения, сроками вступления в силу и практическими последствиями.",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGg3WWw3QzlUeDZIeDN1bjVoS25jNlVkdUlnaTFWT1E0bGt6d2tJbVNHNWI0UVduVzhTSWVzZlBEWENpLWpoT0VvR0lYaElPWlpEelVfTXM5RzBQVlgxWm1RUFp3Y2pkWTlxQlIwbHVfc3ZWZGVMR2pwZTAwdDZZTmhiM3k1eUwwS3N0M3JfUklmSDJfMmJLXzBpVlRfVUZzRUdPVS1LTnlaUFh6OGJ3?oc=5",
-      "importance": 48,
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
+      "watch": "Следим за официальными сообщениями местных властей, инфраструктурой и изменениями ситуации на месте.",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbEZmRG9HYlY0NHBicXBpSHZuSC11bUMycDZCdXVGd0VxdWZLLU1kcGtabUxkRlhKSkM2QXhPQl9BNU9ydVNrSGQ4ZmIyX1BjNW1oSHFpU29LNExpMEgtcjlhN0I1TUlUR25vSVFLeGxPNmVHQmk5bEQ0Nm1VVFRORU1peFJZa050VlpOQ2F4NGxoOTNxTS1iTHE0VzJ0eC1VQXZQWm9EWXpMYXJvekZnVUxDQXJRRFI5RTRQU3NtTmNldnBvdExEeTVmamJpWXZNcVgtR2RJZDE1QQ?oc=5",
+      "importance": 47,
       "tier": "C",
-      "published_at": "2026-11-29T17:03:31Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "published_at": "2026-12-02T06:50:00Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
-        "RTVI",
-        "Українські Національні Новини (УНН)"
+        "Дзеркало тижня"
       ]
     },
     {
-      "id": 26120137,
+      "id": 26120234,
       "category": "UKRAINE",
       "title": "Победители выборов в Испании рассчитывают сформировать правительство до января",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -893,14 +803,14 @@
       "importance": 47,
       "tier": "C",
       "published_at": "2026-12-01T07:37:00Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "Українська правда"
       ]
     },
     {
-      "id": 26120138,
+      "id": 26120235,
       "category": "LIFE",
       "title": "Украина обсудила гарантии безопасности с генералом США и советниками ЕС",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -916,14 +826,14 @@
       "importance": 47,
       "tier": "C",
       "published_at": "2026-11-30T19:58:52Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "Дзеркало тижня"
       ]
     },
     {
-      "id": 26120139,
+      "id": 26120236,
       "category": "REGIONS",
       "title": "Новая атака на российское судно, один погибший в Запорожье. 1742-й день войны РФ против Украины",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -939,37 +849,14 @@
       "importance": 46,
       "tier": "C",
       "published_at": "2026-12-01T08:19:32Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "RFI"
       ]
     },
     {
-      "id": 26120140,
-      "category": "LIFE",
-      "title": "Украина ожидает в декабре открытие \"энергетического\" переговорного кластера о вступлении в ЕС – Ченцов",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "Інтерфакс-Україна",
-      "time": "20:14",
-      "why": "Важно, потому что это напрямую связано с жизнью людей: работой, жильём, ценами, энергией, медициной или образованием.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "statements": "",
-      "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
-      "watch": "Следим за тем, когда изменения начнут действовать и кого они затронут на практике.",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GRFpZckg2a3RCS2JhZHBTZmNWNjhJWDBCc3ZfVDNBQUJBM1hSaEF5MUljeUFub1dYRUIxaTZneDhWUjI3YkxDOGM0YUlMek1jTmVPek1odVV1ZEt5WXFwNlh30gFnQVVfeXFMTkU1MWF0cjdSUkVndWNaRXpfRmw5ajdjOHZJRmdYRHFOZnJsRUs4RkQzOUt6cjZuTFRIOFZjdjl5bjJLM1BTUElGYmRVSkliZkxXMGlpUUJ0ai1LeHpsN3BjTTNwU3hNNA?oc=5",
-      "importance": 46,
-      "tier": "C",
-      "published_at": "2026-11-29T18:14:47Z",
-      "updated_at": "2026-12-01T09:51:57Z",
-      "update_count": 0,
-      "_sources": [
-        "Інтерфакс-Україна"
-      ]
-    },
-    {
-      "id": 26120141,
+      "id": 26120237,
       "category": "UKRAINE",
       "title": "Зеленский предупредил о массированном ударе РФ в ближайшие ночи",
       "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 2 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
@@ -985,7 +872,7 @@
       "importance": 45,
       "tier": "C",
       "published_at": "2026-12-01T07:54:04Z",
-      "updated_at": "2026-12-01T09:51:57Z",
+      "updated_at": "2026-12-02T07:43:01Z",
       "update_count": 0,
       "_sources": [
         "РБК-Україна",
