@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T06:38:59Z",
+  "generated_at": "2026-12-10T23:52:39Z",
   "edition_date": "2026-12-10",
-  "mode": "morning",
+  "mode": "hourly-update",
   "policy": {
     "fetched_per_hour_max": 150,
     "edition_max": 50,
@@ -307,24 +307,25 @@
     {
       "id": 26121013,
       "category": "WAR",
-      "title": "В Краснодарском крае РФ дроны атаковали нефтебазу Роснефти",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
-      "source": "LIGA.net",
-      "time": "22:21",
+      "title": "В Краснодарском крае РФ горят нефтебаза Роснефти и АЗС после атаки дронов",
+      "summary": "В Краснодарском крае РФ горят нефтебаза Роснефти и АЗС после атаки дронов Факти ICTV",
+      "source": "LIGA.net / Факти ICTV",
+      "time": "08:40",
       "why": "Важно, потому что это может влиять на безопасность, ход войны, возможности обороны или положение гражданского населения.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "details": "В Краснодарском крае РФ горят нефтебаза Роснефти и АЗС после атаки дронов Факти ICTV",
       "statements": "",
       "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
+      "previous": "Материал обновлён в 01:52. Источников в объединённом кластере: 2.",
       "watch": "Следим за подтверждением из нескольких источников и за тем, меняет ли это ситуацию на фронте или угрозу для гражданских.",
-      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ0R0MHpvUDZpLS10NVZBcWVuM042WWtXcHQ5MTF6LU5wbVM4eWpXVU91S0IxYVN5YU02M0hJNzRMazZnbXZ0VGFPa2QzLVR6WU5xOWRKU0RyT2QwamR0OWt2a1BtTkZoMUhhaTV3bjNVYm4tcm4xQWJ6d25PZXdLSUU5dnpmVjRDbXpjNzBSOXFnM03SAZgBQVVfeXFMTkVvVkpXejQtTjFSUjV0X2w3aDhqdFpMejU1TDQtVXlVNUVieUExR2ZabkRpSXRHY19pOHluWXJYUVYxWm13SXVwUTBtU2lLOVJwNWcyd3NJZUZIOVd5UFExTC03LVZIMFJjNk9oazZGY1RkRzJKYlpyU3psMVIxdGtjeU5TdEhDOE5UZmVydGNZREtLd2VHaVI?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSU5xcDBLNHVfWmRCTlJUT0o2eVlIeUV0Umh6NGNOLW93S0dPcm9TR0IxR2hqeVZEd2FTRDh3NExGa0NYQmI0cUpDa3pDZksyam9nMG1FbVViQm90aEVCU0ZzUF9EcjF2cGpUZVkyWGVvMjNrQ3lQVjZNeGVPbkJZRWJXbnNyQVFPaWNZLW56UTE5Yk4tWGwtQ1pwR0R0NmVBSi1Xc1pHb1hyem9ENmJEdmtHTXdZUDdWZFHSAb8BQVVfeXFMTlBGYnZYcF9hQUpvaG1haEl1SWVReWhmbjFZaXMtWFRyUGk2YzBqX1U4eWx0WDVFTVhsOV91bzhPc2lxVmVZbTIwNlhuWm5uNnNkamt2WUdxWjVWaldheWZxdjVsNk9pMlROSWg4M3A1azRkblRUc2Q5UFlNNndFNWpBSU8xcEpfUE1DMFROX0piTTZtV3V4ZWhVSkxYT1k3WTZFMlcwa0dRRzFjWlJscEZPNldicElKZU9RT180dG8?oc=5",
       "importance": 59,
       "tier": "B",
-      "published_at": "2026-12-08T20:21:34Z",
-      "updated_at": "2026-12-10T06:38:59Z",
-      "update_count": 0,
+      "published_at": "2026-12-09T06:40:00Z",
+      "updated_at": "2026-12-10T23:52:39Z",
+      "update_count": 1,
       "_sources": [
-        "LIGA.net"
+        "LIGA.net",
+        "Факти ICTV"
       ]
     },
     {
@@ -970,6 +971,31 @@
       "update_count": 0,
       "_sources": [
         "LIGA.net"
+      ]
+    },
+    {
+      "id": 26121042,
+      "category": "WORLD",
+      "title": "Мирные переговоры по Украине зашли в тупик – Рютте",
+      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 3 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "source": "Багнет / Корабелов.ІНФО / DSNews",
+      "time": "13:27",
+      "why": "Важно, потому что внешние решения США, Европы, России и союзников могут изменить условия для Украины.",
+      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 3 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "statements": "",
+      "reality": "",
+      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 3.",
+      "watch": "Следим за официальными решениями, а не только заявлениями, и за реакцией ключевых сторон.",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXZqb2UxNHU0dUg3WlZrVVJjSzNhMUVXblZhOFZmWU51OW5QU1ptYzNORVJ0eUVHcUV3WElnWURBMVgtMXhwUmlVM3VQQzdfbVZMOTJLbWJ5b0VCOHlmRkQ5dUZYV05LT3Nqb0RmQVdiT3JNQUdWZ3dDeVVUUkh2N0RsZDJIZXlkdTJXUzlSLVA2TWFnakdmSHpURQ?oc=5",
+      "importance": 75,
+      "tier": "A",
+      "published_at": "2026-12-08T11:27:00Z",
+      "updated_at": "2026-12-10T23:52:39Z",
+      "update_count": 0,
+      "_sources": [
+        "Багнет",
+        "Корабелов.ІНФО",
+        "DSNews"
       ]
     }
   ]
