@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-19",
-  "last_run_at": "2026-12-19T07:37:09Z",
+  "last_run_at": "2026-12-19T13:56:18Z",
   "candidate_count": 320,
   "fetched_count": 150,
   "candidates": [
@@ -51,7 +51,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPajZ4OUxIOGNBSlJaZVcwVVQxRHNWMmxyYmN3aW96Z0Q1NlgzZHh0M0JEdTZYb1c0ZlVEVkh1RDBnYjgwYXk3UEQ0LXFJS0NXSUtsTC1wMHdXU3FiaVhocUhuekkzbkVyb1lGUVNHaUdCdDZkZjJHV2NBUm1YMGFrZFF5TnUxZUFnc0k5QUlHdTcxNl9hV2VIQkF3N3VjUktETE9mZmtjQdIBrAFBVV95cUxPaEpGRFFtZjlKdHQ4Q3BlNklsZWpvaUlmTG1zMEtVNlV2clJ4d0U4cXY0d0VzZ3FVRU1JNDRxdkt3b2RUaUp0eHctb2tZYXpIdVItRmIwY1NhVE5Wak1zYzRHSWNIUkxhTW5xbXUybzh0aW9XRk52NmpiU3BoUGNjMS1yOHdUR2FVUF9iXzlBOFpaVDRlVHdiSW9BWlJmdjl6angycWd0TjhaM0oz?oc=5",
       "published_at": "2026-12-18T13:42:14Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WORLD",
       "score": 100,
       "tier": "A",
@@ -75,21 +75,38 @@
       "query": "ukraine-core"
     },
     {
-      "title": "В НАТО заключили контракт на 2,4 миллиарда на ракеты для Patriot",
-      "summary": "В НАТО заключили контракт на 2,4 миллиарда на ракеты для Patriot NV",
-      "source": "Українська правда / NV / Факти ICTV",
+      "title": "Украина и Молдова открыли все кластеры переговоров о вступлении в ЕС",
+      "summary": "Украина и Молдова открыли все кластеры переговоров о вступлении в ЕС Euronews",
+      "source": "Коментарі / Euronews / Euronews.com",
+      "sources": [
+        "Коментарі",
+        "Euronews",
+        "Euronews.com"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kelhiRHltUW5NN3pCd0JBYTE0dTNyVmxJVlIyTUI5YmpsNF84VlJlWTRzMWtfR25sYVY0eWJlbHZBaVJUQjBzTVlPWUl6RWl0cF9TT013eUtUSGdfb2RqS0JGZmVSclExSUpXRXQxVE01NDBwUnVHRWJUM2trUQ?oc=5",
+      "published_at": "2026-12-18T11:54:23Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WORLD",
+      "score": 91,
+      "tier": "A",
+      "query": "sanctions-diplomacy"
+    },
+    {
+      "title": "В Запорожье россияне атаковали мобильную группу ПВО дроном с автонаведением — Флеш",
+      "summary": "В Запорожье россияне атаковали мобильную группу ПВО дроном с автонаведением — Флеш NV",
+      "source": "Українська правда / NV / Апостроф",
       "sources": [
         "Українська правда",
         "NV",
-        "Факти ICTV"
+        "Апостроф"
       ],
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSjIzMVRCdTJmR2FiaDlqNWptcVJ1RTZtTlBhb3B6c0J5b3g4eVRzc1g3SDV6YXhGNWdnVmxINDVCUkxhZFRCUE9pRmtfQjhIV3J4QkJ5YzlGaXg4TDhvWlliMnRzWnMzM1hQQlVKZWZkMzlVOXJoMlRVQjJldWlucUx5M0YxbGNCSWhxYktOTi1QOGw2c01PS0hQWHZwZ1NsdzFlOFpoTHdDQjdLMTZPYUxSaGhFUdIBowFBVV95cUxNcnZiODlhZzBnb1hHbk4zUThUQWtWNDdwNWlEMlpQa0VmZHlXTjNtM1FUMDRqbmdDQzY4TG5FZVcwd2tlZTlEeVNacmw3QnRrWEo0Tnd2aU9jM3NfR3U0dFUxd2F6LThvYlBzamlkN2ZjYTA3bDlNN0kxSHZZWmkwLTlPaEhHdHA2ek5zdnJVMkFSRmJPQVNQbjRxcHI3d0ZwQ0U4?oc=5",
-      "published_at": "2026-12-15T11:09:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 100,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaFVXb3FvWUtvVEx2YTNNT0ZXYVdSaldyOVMxNnZFcTRwN2lCTEpxLXoxR19OcHlfRkMxdHcybHd3YWFEeWVzd0pyVXRzdVpjMy1XUDIwc1hjZmxyWjR2Tm5MeEFqckVsdS1wRkREM3FQcW5pSGg0WVVsRWZuUkZScDRPRWFtRUJxQndtYWNBSTRHYjA0UkNaTXZFcG04SG1XeVVHSHcta1JQR0ZtcThHQTIxUEhwNHRaRVHSAasBQVVfeXFMT3VUWVhwVXBrUFoxaExMSzdjMWRTbFY0VjgyUXJlM2xwWDhlMkZGQUU0elFTTGJVdVJaYmktRTRCbWNmbEZMTmUyMTEwbC16MmxkaGhlTmNDTWZwTXVjY1RhN0lhOEM4a1o2aDJRYzJFWGc3NEhDMlJzRVpIUW5nM1dTSXVkcVpibTQ5Rk43Z1pnSVJ6MWRpUzdEb0M0SFJQZGNiX1k1V1NYUm80?oc=5",
+      "published_at": "2026-12-19T10:27:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WAR",
+      "score": 86,
       "tier": "A",
-      "query": "nato-ukraine"
+      "query": "ukraine-regions"
     },
     {
       "title": "Евроинтеграция: Украина и ЕС официально открыли последние переговорные кластеры",
@@ -108,21 +125,20 @@
       "query": "ukraine-core"
     },
     {
-      "title": "Украина и Молдова открыли все кластеры переговоров о вступлении в ЕС",
-      "summary": "Украина и Молдова открыли все кластеры переговоров о вступлении в ЕС Euronews.com",
-      "source": "Коментарі / Euronews / Euronews.com",
+      "title": "Украина выполнила обещание: все переговорные кластеры для вступления в ЕС открыты, - Зеленский. ВИДЕО",
+      "summary": "Украина выполнила обещание: все переговорные кластеры для вступления в ЕС открыты, - Зеленский. ВИДЕО Цензор.НЕТ",
+      "source": "Судово-юридична газета / Цензор.НЕТ",
       "sources": [
-        "Коментарі",
-        "Euronews",
-        "Euronews.com"
+        "Судово-юридична газета",
+        "Цензор.НЕТ"
       ],
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kelhiRHltUW5NN3pCd0JBYTE0dTNyVmxJVlIyTUI5YmpsNF84VlJlWTRzMWtfR25sYVY0eWJlbHZBaVJUQjBzTVlPWUl6RWl0cF9TT013eUtUSGdfb2RqS0JGZmVSclExSUpXRXQxVE01NDBwUnVHRWJUM2trUQ?oc=5",
-      "published_at": "2026-12-18T11:54:23Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
-      "category": "WORLD",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSC10R2RkbEJIU2YyeDdMekozd0kxczIwWmY2X3ZsQ0xNYkF6Z0pSbTJTLTV6VXNFeE1ER2p1Znh0T3NCMTM3VWZCVG5YZHFadU1RUnhqM2h1dmxhLVJ6WmlidFhyclBlNC1sUERlTnY4cnVaRzZxaHhTcG1DN0R4b2s3VDN6UHhRaG5QZ1RSZEN5TW9WWnRnNEJYSGdieFM4NHV4ejZia2dLZnFKbFd5S2FONzlGNzMtcHJNN2FmV2VDd283LThFaEN3?oc=5",
+      "published_at": "2026-12-19T11:46:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "UKRAINE",
       "score": 77,
       "tier": "A",
-      "query": "sanctions-diplomacy"
+      "query": "ukraine-core"
     },
     {
       "title": "В Запорожской области в результате российского удара ранена жена погибшего Героя Украины: ее 10-летняя дочь погибла. Фото",
@@ -148,8 +164,8 @@
         "DW.com"
       ],
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX0RtVkdKZmVTWTZfc0kwOE5CaTFvRGFESXRGNjRlbWpYRHBjVkk5Ql91M2x5eUFxMWNEM28zaW81NkVZaXByS3hsUVBaMWtHRF9kSm9PRVdqSTltUlplZHgzWXozQ3lmZXhuWDh2RE9HcXN1c25EOE5neTE1M011bXQ4YzRBTlc0UXBnZHg2SFppZ1dXZ0NGZktFcTPSAZwBQVVfeXFMUElTZlVGOFNCbEQxWWN6Uk52cVNSMHV2SjlhTFJGVTVxSDVoWTlQLUJIZ0ZNaG0td0Jab01BNWlwQkRDY0VNQjg2cm5FSUc0OE8xa1VjdGJYbXJfYTVES1JoOGQ5TW1Ld1RqcFZsa3pncXc5ZnpNejBaejhTc0gtS2NySTRmc3JTZEZ3a1lqaE1GU1BxV1ZZeXdUblBQ?oc=5",
-      "published_at": "2026-12-19T07:11:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "published_at": "2026-12-19T07:12:11Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "REGIONS",
       "score": 75,
       "tier": "A",
@@ -188,6 +204,22 @@
       "query": "ukraine-politics"
     },
     {
+      "title": "Видео. Europe Tonight: Украина преодолела ключевое препятствие на пути в ЕС, TikTok оштрафован на €1,91 млрд",
+      "summary": "Видео. Europe Tonight: Украина преодолела ключевое препятствие на пути в ЕС, TikTok оштрафован на €1,91 млрд Euronews.com",
+      "source": "Euronews.com / Euronews",
+      "sources": [
+        "Euronews.com",
+        "Euronews"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS3JUS2F4RlFoODhGcjNVVDNPWEdGYmVDVGdsY2RMUzU3eEN6ckJvRDJucm8yb3F0Ni14SG5Nc1c1cmJXYWdKRl9pOFZyYXdLQW1Va0NkZzZzODJlanRlXzhxX1VfUTRxdTY3c0VOOE9TaF9aak9uNXhDeWVCNWEzdG5CZ21qaFM2eS1oZ2lYbmlUVlFJenRNdy1hVlVVcjNIZ1dTWlBHU2tMZmllVzBJbk4wMlIwSGg4T1lHQldfR2owUnN3eEl4WTdfTQ?oc=5",
+      "published_at": "2026-12-17T17:02:35Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WORLD",
+      "score": 73,
+      "tier": "B",
+      "query": "eu-ukraine"
+    },
+    {
       "title": "В ЕС назвали дату открытия последних кластеров с Украиной и Молдовой",
       "summary": "В ЕС назвали дату открытия последних кластеров с Украиной и Молдовой Українська правда",
       "source": "Українська правда / Європейська правда",
@@ -219,20 +251,20 @@
       "query": "ukraine-war"
     },
     {
-      "title": "Переговоры Украина-США-РФ: обсуждали гуманитарные инициативы",
-      "summary": "Переговоры Украина-США-РФ: обсуждали гуманитарные инициативы Центр журналистских расследований",
-      "source": "Центр журналистских расследований / Цензор.НЕТ",
+      "title": "РФ атаковала Украину баллистикой и дронами: сколько целей сбила ПВО за ночь",
+      "summary": "РФ атаковала Украину баллистикой и дронами: сколько целей сбила ПВО за ночь РБК-Україна",
+      "source": "РБК-Україна / Слово и Дело",
       "sources": [
-        "Центр журналистских расследований",
-        "Цензор.НЕТ"
+        "РБК-Україна",
+        "Слово и Дело"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1idWRkcHJwcVlMU1pVY09YbjBqbTRQMVZvTHhvN2IwMm16VkE0aEJ1V0IyendDRzBOYU9jQUQ1OXNyTktxcmJ0NWdfQTlxaEx2U21Eay1BM0tEdXdscWxVZDYzWk0xZWM?oc=5",
-      "published_at": "2026-12-16T13:28:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 71,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUEpBc2V3X3UwRFpjaUlfXzVndUdLYjJKQm1IUFp2TG5yaktZaU84a0YzYzJ1RGhwUUFmb0lKTGJqZWFuUWdkX0QxQjJ2b2ZGd1NNOHFIdWhGd0lRUU0wblFvRzhoQWdFeHdURjNfOUVkS2xHUXY4UjBudUwtNmlMR2lqdEdXMUJVRVg2WmRxSlhxd9IBlwFBVV95cUxPVWxRNG9jaVI3QnVLa2xGV2RCY3RpUXpLNlFRV2Zfbzc4MWlIRnVQVFFCa01wTUpIN0ktVFVFZmR5ajRVWk84QmxxUTZKZGxvN0VPaVAwZGF5NEFOS05tMEZQNDh3cWZVY2w0aDVIcGFhWkplQjU5b3hKZFlSdVhOcW5UQW52UTBNcy1vTHU4WTZidGUtSVZZ?oc=5",
+      "published_at": "2026-12-19T06:26:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WAR",
+      "score": 70,
       "tier": "B",
-      "query": "us-ukraine"
+      "query": "ukraine-core"
     },
     {
       "title": "Российские энергетики передают военным данные для ударов по энергосистеме Украины, - МИД",
@@ -249,6 +281,22 @@
       "score": 70,
       "tier": "B",
       "query": "ukraine-war"
+    },
+    {
+      "title": "Украина предлагает большое соглашение между НАТО и Россией – Арахамия",
+      "summary": "Украина предлагает большое соглашение между НАТО и Россией – Арахамия Гордон",
+      "source": "Головне в Україні / Гордон",
+      "sources": [
+        "Головне в Україні",
+        "Гордон"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN3RSaDNkQURLbHVZR28zaXBLUXAwOFdrblVLaFdOR3B1bnZkYmhvQnJiZ3c3Qkp1c2s2eW5IYTltenY0aXJfMWdmTzMtYjlXbGlXT3FkOEUtVU96VTR1NG5IcFRUOUV6STBxa0JNb2RNSjc0LVQ5Z0h1QnZhdjFMYnJaM2tuZWRUOGQ1WF8zaU9NSVlRR3NBLWxSRHN1NWp6akVxQTZ2cG5laV90ZGdRRlRKOE1wTzluZ0lwNUtaVdIBwwFBVV95cUxPNkUtNFB3d1dxclZiYmN1dXhwWjJXSHVKYjJkeFpOSnJPN0FnS0VRR3MxZ0pmbDlxTnYtcHc1MWVuck1aaENJblFiaGY5SFkya1lXXzlYMllNSF9kNGgxWnhJeUtlVXAwNmc1MHJ2VjF3aHMtMGtxcEdscUZMNDJndGxUSV9tbjN3bWU1SEZrR2JSdEpSM3A3SE9BcElfYnBKckY5S2NSTVRxcHF0QXg3MmRDajNvUDB5Y0RFWDBCamJJMEU?oc=5",
+      "published_at": "2026-12-18T21:52:17Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WORLD",
+      "score": 69,
+      "tier": "B",
+      "query": "nato-ukraine"
     },
     {
       "title": "Зеленский: Обсуждается полное прекращение огня в три этапа, включая Черное море, Украина будет действовать зеркально",
@@ -314,37 +362,6 @@
       "query": "ukraine-war"
     },
     {
-      "title": "Видео. Europe Tonight: Украина преодолела ключевое препятствие на пути в ЕС, TikTok оштрафован на €1,91 млрд",
-      "summary": "Видео. Europe Tonight: Украина преодолела ключевое препятствие на пути в ЕС, TikTok оштрафован на €1,91 млрд Euronews.com",
-      "source": "Euronews.com / Euronews",
-      "sources": [
-        "Euronews.com",
-        "Euronews"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS3JUS2F4RlFoODhGcjNVVDNPWEdGYmVDVGdsY2RMUzU3eEN6ckJvRDJucm8yb3F0Ni14SG5Nc1c1cmJXYWdKRl9pOFZyYXdLQW1Va0NkZzZzODJlanRlXzhxX1VfUTRxdTY3c0VOOE9TaF9aak9uNXhDeWVCNWEzdG5CZ21qaFM2eS1oZ2lYbmlUVlFJenRNdy1hVlVVcjNIZ1dTWlBHU2tMZmllVzBJbk4wMlIwSGg4T1lHQldfR2owUnN3eEl4WTdfTQ?oc=5",
-      "published_at": "2026-12-17T17:02:35Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
-      "category": "WORLD",
-      "score": 66,
-      "tier": "B",
-      "query": "eu-ukraine"
-    },
-    {
-      "title": "В Киеве после российского удара погибли семь человек, ранены 12",
-      "summary": "В Киеве после российского удара погибли семь человек, ранены 12 DW.com",
-      "source": "DW.com",
-      "sources": [
-        "DW.com"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcXhEWWlLMzlxMkxoNmlPOUpvZHNzNW90d1dKZjBvTzczQUo0eTNWQVZMWVMyTUJqNHl6YWtsWWJvRW4zQUotTnZFVzZoMFZLamVuU3JUWm9NMVFxaHd6QTA5a3puTUg2NEp3THoxNHB4MzFGMGVHLWxoamNsZ0RIc3M2VVJkTjhUVUdRVXhhNzJNWUxsV09r0gGXAUFVX3lxTE9aY3VYWWJ5WGY5VV8wa254SkZxa1FVTUxuWldUYWMxN3c5RTZneE9TekNiU0FybVc5ZnRVN3R4Nkwxejh5Q2FhLVRlWG40dEJFcmN3NlhKZEdldGZWNkZVZWd2V19JWDdqNXBYOHhLOS00RnppZ2FfbUtkazlMck9wb2ZwTm9uanZTRHA1R0hhSzdMaVJJdHM?oc=5",
-      "published_at": "2026-12-16T16:55:04Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WAR",
-      "score": 66,
-      "tier": "B",
-      "query": "ukraine-war"
-    },
-    {
       "title": "Журналисты установили имена более 300 000 погибших в Украине россиян",
       "summary": "Журналисты установили имена более 300 000 погибших в Украине россиян DW.com",
       "source": "DW.com / Крым.Реалии",
@@ -373,22 +390,6 @@
       "last_seen_at": "2026-12-18T04:43:01Z",
       "category": "UKRAINE",
       "score": 65,
-      "tier": "B",
-      "query": "ukraine-core"
-    },
-    {
-      "title": "РФ атаковала Украину баллистикой и дронами: сколько целей сбила ПВО за ночь",
-      "summary": "РФ атаковала Украину баллистикой и дронами: сколько целей сбила ПВО за ночь РБК-Україна",
-      "source": "РБК-Україна / Слово и Дело",
-      "sources": [
-        "РБК-Україна",
-        "Слово и Дело"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUEpBc2V3X3UwRFpjaUlfXzVndUdLYjJKQm1IUFp2TG5yaktZaU84a0YzYzJ1RGhwUUFmb0lKTGJqZWFuUWdkX0QxQjJ2b2ZGd1NNOHFIdWhGd0lRUU0wblFvRzhoQWdFeHdURjNfOUVkS2xHUXY4UjBudUwtNmlMR2lqdEdXMUJVRVg2WmRxSlhxd9IBlwFBVV95cUxPVWxRNG9jaVI3QnVLa2xGV2RCY3RpUXpLNlFRV2Zfbzc4MWlIRnVQVFFCa01wTUpIN0ktVFVFZmR5ajRVWk84QmxxUTZKZGxvN0VPaVAwZGF5NEFOS05tMEZQNDh3cWZVY2w0aDVIcGFhWkplQjU5b3hKZFlSdVhOcW5UQW52UTBNcy1vTHU4WTZidGUtSVZZ?oc=5",
-      "published_at": "2026-12-19T06:26:09Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
-      "category": "WAR",
-      "score": 63,
       "tier": "B",
       "query": "ukraine-core"
     },
@@ -440,38 +441,6 @@
       "query": "ukraine-politics"
     },
     {
-      "title": "Под новые санкции ЕС попали разработчики российского аналога Starlink – СМИ",
-      "summary": "Под новые санкции ЕС попали разработчики российского аналога Starlink – СМИ Українська правда",
-      "source": "Українська правда / Головне в Україні",
-      "sources": [
-        "Українська правда",
-        "Головне в Україні"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XcTR4VVdyV1JwR21zRVJfZmFaa1RkaXUyRHZVcXc0RVpteTN3WWhIeENnVlRaZzNISGhWandabXJlVXNtMWxCdGh4THV2ZnBjX3dDTjctTG1NMlNSRnlKUk5HcUnSAXBBVV95cUxNa3lvcksybEVLU2RSVW9GdE9mR2tTS1pocUJwUTFpWHVNRGdSOVRPVlh3UF93SjRwZHdLU1pWUHFUNUxUOEpTNjJfc0wtaF82UGZmcGY0TTJnLURWOTVmM0JVcFV3Y3BrTm1LY3BjUHVE?oc=5",
-      "published_at": "2026-12-15T10:44:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 63,
-      "tier": "B",
-      "query": "sanctions-diplomacy"
-    },
-    {
-      "title": "Украина предлагает большое соглашение между НАТО и Россией – Арахамия",
-      "summary": "Украина предлагает большое соглашение между НАТО и Россией – Арахамия Гордон",
-      "source": "Головне в Україні / Гордон",
-      "sources": [
-        "Головне в Україні",
-        "Гордон"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN3RSaDNkQURLbHVZR28zaXBLUXAwOFdrblVLaFdOR3B1bnZkYmhvQnJiZ3c3Qkp1c2s2eW5IYTltenY0aXJfMWdmTzMtYjlXbGlXT3FkOEUtVU96VTR1NG5IcFRUOUV6STBxa0JNb2RNSjc0LVQ5Z0h1QnZhdjFMYnJaM2tuZWRUOGQ1WF8zaU9NSVlRR3NBLWxSRHN1NWp6akVxQTZ2cG5laV90ZGdRRlRKOE1wTzluZ0lwNUtaVdIBwwFBVV95cUxPNkUtNFB3d1dxclZiYmN1dXhwWjJXSHVKYjJkeFpOSnJPN0FnS0VRR3MxZ0pmbDlxTnYtcHc1MWVuck1aaENJblFiaGY5SFkya1lXXzlYMllNSF9kNGgxWnhJeUtlVXAwNmc1MHJ2VjF3aHMtMGtxcEdscUZMNDJndGxUSV9tbjN3bWU1SEZrR2JSdEpSM3A3SE9BcElfYnBKckY5S2NSTVRxcHF0QXg3MmRDajNvUDB5Y0RFWDBCamJJMEU?oc=5",
-      "published_at": "2026-12-18T21:52:17Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
-      "category": "WORLD",
-      "score": 62,
-      "tier": "B",
-      "query": "nato-ukraine"
-    },
-    {
       "title": "Крымский мост снова атаковали ракетами и дронами. Сообщают о попаданиях в железнодорожную арку",
       "summary": "Крымский мост снова атаковали ракетами и дронами. Сообщают о попаданиях в железнодорожную арку Forbes.ua",
       "source": "Forbes.ua",
@@ -518,67 +487,51 @@
       "query": "nato-ukraine"
     },
     {
-      "title": "Восстановление под огнём: как искусственный интеллект меняет будущее инфраструктуры Украины",
-      "summary": "Восстановление под огнём: как искусственный интеллект меняет будущее инфраструктуры Украины Slavic Sacramento",
-      "source": "SlavicSac.com / Slavic Sacramento",
+      "title": "Видео. Украина намерена завершить переговоры о вступлении в ЕС к 2028 году",
+      "summary": "Видео. Украина намерена завершить переговоры о вступлении в ЕС к 2028 году Euronews.com",
+      "source": "Euronews / Euronews.com",
       "sources": [
-        "SlavicSac.com",
-        "Slavic Sacramento"
+        "Euronews",
+        "Euronews.com"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FNk9NQXVxWGgxTjZDUnNPNTM2X0RIU1FqaWhCM3hqZlJ1aEZjX3RTVTNQUkhmaEJodE8yQk12MzdjZGxBTjRzVXUwc0xlV3ZwUnE5eklXX3hJZlRO?oc=5",
-      "published_at": "2026-12-16T18:36:56Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "LIFE",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQck1lZkZ6Rk41cW1wLXh3al9pTHhIY1FncHFQWEkyNUNuQlNoMzBDejBRUWlwRi1odTVhR3Z0d0lqYWlSaExmRTdkMnlvLXNDWEI0cUtSblRUNG9rbkJhbnFTVlJWaXg2WHROd0tWSWNLbC1ZNHcyUWxoWGN0Vl9jamRnTUhGVlBmbVRLV2lSNFM5eGtDdzJqbFlkWU0tNThJWHdJREM3UzAxMUgwVnAtUA?oc=5",
+      "published_at": "2026-12-18T11:24:10Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WORLD",
       "score": 60,
       "tier": "B",
-      "query": "ukraine-economy"
+      "query": "eu-ukraine"
     },
     {
-      "title": "Рязань атаковали БПЛА, сообщается об ударе по объекту железнодорожной инфраструктуры",
-      "summary": "Рязань атаковали БПЛА, сообщается об ударе по объекту железнодорожной инфраструктуры NV",
-      "source": "NV",
+      "title": "Беспилотники атаковали Ростов-на-Дону: вероятно, под удар попал авиазавод \"Роствертол\"",
+      "summary": "Беспилотники атаковали Ростов-на-Дону: вероятно, под удар попал авиазавод \"Роствертол\" Українська правда",
+      "source": "Українська правда",
       "sources": [
-        "NV"
+        "Українська правда"
       ],
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkZSVjdHaVRZZ290WFZrMnJDbkU4MHNNbFZUTm00bmZNeUNscU1qUUswanhfc1dBdHM5a01YNkdCT0NScVc1c19kdVFOdjhfMHlIUFVBVldSNmh4N1NVTlNabndVNU1ibHI2MGkwRE9WQlZDc0hTREZTTnd3aTJyVWdPR3RnaUhyM1A2SXJycVQwTGhfQ0lmTlltT3lGWEZfanZ6bEg5eFFzRWNVX3pjX1ZWNXJ6NFE4Y2hTTExMWDBuekNjOURr0gG3AUFVX3lxTE5IQVYxNUlCM3o1MTNodUdZYXE2cDZNMDhDc21KNFpsV2tEZUZKWWNRRjFiN25PWUR2N3B5WHlPcWFHVWRuMnJuU1lyZnlGZ3ZXVHM2cW13M3pRYUc0azhXeVN4NE53LWNHVzJNUmZ5bk15VldpRzdlRTFHdU81dmZOdDlmb2tyTGRqMTRoWDVmUnl4RFFwSVdBZlFmUmlQZ043V0k0eXpPdU9pZzA3d1NrRUtlWFI5bw?oc=5",
-      "published_at": "2026-12-17T04:17:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFYnRpVUpTRGpnX01vcG85T2RfMkZkclJRLWZOQXp0WWVNeW5jQ2lNWTNaTnJ4MURCTXhuOGZYdTBMRzgzZ2thV0p2TXZIWWoxbXd6ZEVNalFxZjNkdkN5aTFXdGbSAXBBVV95cUxPamM5bGFhVm9IUUtUMkd4b1ZDdlE4cG1NVms3eUptVVc1eU5rMmJMaFlBdnJybHRrZWRsMlZReVctY2UyaVM3Tm8tN1FyRVBxV3VIZmNMWGladWhJZUJ6ZEFPRXNkOHRJSmJNRVVNaXlP?oc=5",
+      "published_at": "2026-12-19T04:42:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WAR",
-      "score": 59,
+      "score": 58,
       "tier": "B",
       "query": "ukraine-war"
     },
     {
-      "title": "Россия перебрасывает войска к НАТО, отвлекаясь от фронта в Украине — ISW",
-      "summary": "Россия перебрасывает войска к НАТО, отвлекаясь от фронта в Украине — ISW Версии.сом",
-      "source": "Версии.сом / Korrespondent.net",
+      "title": "В Запорожье дрон «Герань» с автонаведением атаковал мобильную огневую группу - Бескрестнов",
+      "summary": "В Запорожье дрон «Герань» с автонаведением атаковал мобильную огневую группу - Бескрестнов Центр журналистских расследований",
+      "source": "Центр журналистских расследований / Дзеркало тижня",
       "sources": [
-        "Версии.сом",
-        "Korrespondent.net"
+        "Центр журналистских расследований",
+        "Дзеркало тижня"
       ],
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY1pidDFqdVFaWDB5QUJFbFFndUdTcWRYSFllNURsdUxDcy0wUXA5RjV1RGk5bGRGQ0J2LUp0N1RBOHFuN0psbDZHSWpOOWJ4SkZTWW5WZzRTc2lkTEEyOW14YXRmVHlDdmxQeTVUWENxWHhqNDBxTDFMMGtHZXRXMUg4eEdHcnZNZl9zMEpGc01GcnJBMk5jc1Y5QQ?oc=5",
-      "published_at": "2026-12-16T16:02:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 59,
-      "tier": "B",
-      "query": "nato-ukraine"
-    },
-    {
-      "title": "Украина сообщила ОБСЕ, что в российской ракете снова обнаружили уран",
-      "summary": "Украина сообщила ОБСЕ, что в российской ракете снова обнаружили уран Українська правда",
-      "source": "Українська правда / Hromadske",
-      "sources": [
-        "Українська правда",
-        "Hromadske"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LNFgtYjNqSGFqd18tTWloN3cwQWxaSGNQZXJaTlBzdWU4UGg0Qmd5bzk3S1VSWVRhOE1TcG1lcmtCRmRGeDUzLUFNcTg1b204a0htY3JNT19ZTm84SzZhbDFqTEzSAXBBVV95cUxNTDd1TE9zMGNEblVnaXFBMktSQlNtTFA2SEZhMU5USm1zOGFSdHVQVGZ3MW5DVlFleVZBcnBRN3ZDYXJmLXM1Y0FmWnJ5SGx6MGRBUGlnNGZSTXQzRFkwaUlzcEcwQ0NRRjlDYWwtZGk1?oc=5",
-      "published_at": "2026-12-16T20:53:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iaVgyNjBSbEk3V2RDTmQ3MFl2eGhsREQ4R2t1S0Z6Nk13V2FnX0M0NlJORWJ0VVlfMEM2bDNYZ3B5TkV6cnBOQkdNUEtldmRu?oc=5",
+      "published_at": "2026-12-19T12:11:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WAR",
-      "score": 58,
+      "score": 57,
       "tier": "B",
-      "query": "ukraine-core"
+      "query": "ukraine-regions"
     },
     {
       "title": "ПВО ночью сбила 126 российских беспилотников: есть попадания в 14 точках",
@@ -589,11 +542,27 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FTUVQMkZPbGRoNTFLMWxwd3drNDR4RnNtUmFpaEZyVHRCQlRkY3NkWHBWM3VRUHR2aUZ6cHFUbzdNYXVtOEhDUXU0S2lXSFJhZXlqVHRLUVRncHNPVDU2QWx4bGbSAXBBVV95cUxPclJKeEZTbmRURUx2dDdOdlpvMFpnTEJNeGJ5X3J0S1lfZDFUM3NEV1RCejNqMmtINHo0Um1JSzRFOE9lVnR3TVBGdWRQdXVsQllNemtnUVVMVXRFLW56ZFNiQWdNWC1OUVdoeGVjOEtR?oc=5",
       "published_at": "2026-12-19T05:52:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WAR",
       "score": 57,
       "tier": "B",
       "query": "ukraine-core"
+    },
+    {
+      "title": "Удар РФ по Запорожью: поврежден многоквартирный дом, есть погибший",
+      "summary": "Удар РФ по Запорожью: поврежден многоквартирный дом, есть погибший Дзеркало тижня",
+      "source": "РБК-Україна / Дзеркало тижня",
+      "sources": [
+        "РБК-Україна",
+        "Дзеркало тижня"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ3E1U0wydm9mempVTzUwQVMyM3JTV04zYjQ1UGZxdmwxeDd1c2ExYmpRR2FVRE9aUDRqWGZjSnNpR1BxN1NUb0NnQXBKdG9CRmVITVdSNW9VTzdYMHYtY2JuUWFXcVdMSkEtOXY4M1VPN2l1dW9rWlcwMHdzb2JxSGd1aFVzSGtDX2djTVBzTS1rTXPSAZgBQVVfeXFMUEIyRDVNVWp0MVM4T2xPdHFwM0ZCVWpEN0hlVUkxNExrZkJYbDhYeURIUmt3M2Y1ZWtiRTdLMUJxOFg2c1ZFdUdSQWpFbkJlb2p2VUQxTlNHbmhDQzFwdFJhdW95M0VUYUdqRW1zTmgzWnFUS015ZkpSQzVjSXBzeTNnaFQ0b09UdXA4X0o5akVCcTFKd2EzZ2o?oc=5",
+      "published_at": "2026-12-19T03:20:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "REGIONS",
+      "score": 57,
+      "tier": "B",
+      "query": "ukraine-regions"
     },
     {
       "title": "Словакия и Венгрия разблокировали два последних кластера переговоров Украины о вступлении в ЕС",
@@ -655,37 +624,6 @@
       "score": 57,
       "tier": "B",
       "query": "ukraine-life"
-    },
-    {
-      "title": "Украина и Молдова приблизились к открытию всех кластеров переговоров с ЕС",
-      "summary": "Украина и Молдова приблизились к открытию всех кластеров переговоров с ЕС Euronews.com",
-      "source": "Euronews.com",
-      "sources": [
-        "Euronews.com"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcXRDVVdUdXJkSU9wQ212WGtWVEFFSWxOTEdrMG04b0JzX0UxQ1piTHlHX1U4OTRMYW04SG1GbTlJeS1SQ29OZVFFcmU0TzV3V0V1dkpEazJtaHlFeEctNGNzMmZpcVUxVG5EVGRjRWRhZnhmOG9pRjJqSVctUVVObzJJQnZCYjlVX2NIS3dLSFBCQldtdE9Hc3lOSGNzNnNER2FISE9uRHYxOUxmdUhiRWtXTWJzZHdkdWRFODBnTFIyZw?oc=5",
-      "published_at": "2026-12-17T05:45:44Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 57,
-      "tier": "B",
-      "query": "ukraine-core"
-    },
-    {
-      "title": "Зеленский прибыл в Брюссель на переговоры с европейскими партнерами",
-      "summary": "Зеленский прибыл в Брюссель на переговоры с европейскими партнерами Українська правда",
-      "source": "Українська правда / 24 Канал",
-      "sources": [
-        "Українська правда",
-        "24 Канал"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hUnJ1VTE0LU1WSms3Ykc5T1Uxbml6UWRjUzNwQ19rWmlPTFJkY2hFQ2pRMDRNUy1PSnV5TGc3eUJVeDlkN3NYVkRmdDFaMWRCdVpaUlhtTnpXWmtONTNfYVNsOE_SAXBBVV95cUxPYzNScDNVdG1PR1I4akdWVDBQR0hQOGR5b3ozQVVyTUhkUjZyek45RWJ0cm5iTlVBRXBfUy1NWWQyalpzdlNWNmhqVENrZkw4MERTY0M0U240anJJRHZra0xPUmZadkRXWVZTWk5sbTJa?oc=5",
-      "published_at": "2026-12-16T19:25:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 57,
-      "tier": "B",
-      "query": "ukraine-politics"
     },
     {
       "title": "Ночной удар по Украине: россияне запустили баллистику и дроны, как отработала ПВО",
@@ -786,7 +724,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZOGZJOGxTUEppSGlJYm1fYlgydjlwSUthUUIya2otZGZfbkttdzl4dFpXaXEyVWcyMGlUU0hxT2Q1UzIwTkM3V25DZzhtTnU2dm95QXE5UkFNZmhmWjMweGxQZnTSAXBBVV95cUxPaDRfX0VlWWE1aTY5bzUtTndiMFBuS2JyTHZpVjlfM01Jd3o5Zmh4Mk9WcDI5TzhXcjI3TFlIX3NNcWFNcTJvNW5zem5IempRbG1ySXBwdmhkWFd1NnUwMjRZTGw5Z2xTU3BBcUZubG9N?oc=5",
       "published_at": "2026-12-18T14:48:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WORLD",
       "score": 56,
       "tier": "B",
@@ -907,27 +845,11 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUDBXbDhfY1NwT3dXckdhYTdadVo0TG9XZndxSmFGWmo0V2VhTlF3ZUdReTVfY0lhQndfOTRCVWhlT3ZiamJiQUJaZjU0NEUyb0djQjAxN3pqS1NDVUNXMFVGNXJ6LWJrQ1h3amZjVUpzdkEtSG5NUWtnLTFVQlpPd0NkemNVZTk3dVNTNmEzbmVCQXZzUXcxRmM1ZjZweFY5aWNKU0RnOVlVN0QxX3VvS3QwdWw4VFF6T29DQVRudG9DWUo3dmJPanpB0gHPAUFVX3lxTFBMV0tDYllRQVY4Sl82S0syTmtDSGVDY3k3VzhRbm1Gck1iRGdrZmhUNTJZWkpNd2Jrekxfc1hiSDR1UkdhZnZmZEM2TGFLVkFVOVBiTHZQaHFjNXdKaVRlVlE3NUtTQmVYMV9TS1ZkUjgxbjBpVEw2RFpyakEzSDFqcWNlMlkxbS1rYTZDRDAtdmtGQzZTWk01bFdpMHRRSXY1MjRuSlhVQkIySk9RWjZTUnBKR0IxRGdDRVlYZm1qVVZMdmE2RjJMYkV2T0hRUQ?oc=5",
       "published_at": "2026-12-18T17:30:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
-      "category": "LIFE",
-      "score": 53,
-      "tier": "C",
-      "query": "ukraine-war"
-    },
-    {
-      "title": "Видео. Украина намерена завершить переговоры о вступлении в ЕС к 2028 году",
-      "summary": "Видео. Украина намерена завершить переговоры о вступлении в ЕС к 2028 году Euronews.com",
-      "source": "Euronews / Euronews.com",
-      "sources": [
-        "Euronews",
-        "Euronews.com"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQck1lZkZ6Rk41cW1wLXh3al9pTHhIY1FncHFQWEkyNUNuQlNoMzBDejBRUWlwRi1odTVhR3Z0d0lqYWlSaExmRTdkMnlvLXNDWEI0cUtSblRUNG9rbkJhbnFTVlJWaXg2WHROd0tWSWNLbC1ZNHcyUWxoWGN0Vl9jamRnTUhGVlBmbVRLV2lSNFM5eGtDdzJqbFlkWU0tNThJWHdJREM3UzAxMUgwVnAtUA?oc=5",
-      "published_at": "2026-12-18T11:24:10Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WORLD",
       "score": 53,
       "tier": "C",
-      "query": "eu-ukraine"
+      "query": "ukraine-war"
     },
     {
       "title": "ЕС призывает Киев не сбавлять темп реформ для получения новых траншей",
@@ -1006,34 +928,34 @@
       "query": "ukraine-war"
     },
     {
-      "title": "ЕС планирует открыть все переговорные кластеры по вступлению Украины до конца 2026 года",
-      "summary": "ЕС планирует открыть все переговорные кластеры по вступлению Украины до конца 2026 года Парламент.UA",
-      "source": "Парламент.UA",
-      "sources": [
-        "Парламент.UA"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWDNWUHFrUml2NlptYlZrQ3FsMVloaG5LME5PdkUzSDVWZ0JBQzB0XzRHcnlIMUdhUVRINXIyZlFuel9uaVdxVFlvYXBNelhzcmNfY1pWU01MXzhtYVB6bTM2c0pEQUJfQkNsQkhaUElQQmotNWt2cWo1M0NpcjZfMFk0VlpZUGlaSUF0VUFYY0hNUXJVSEdqOTFvVl8tUUwtU1dodXpMRVZubG5fVDd5ekpoV2lnc3VTclHSAcIBQVVfeXFMT3ZZUFJCMjRqaXpILWE3OUMyU3pjZU5Dd1N3S0NiR2lRVzhzWlpLaHlzQ3BMcVg2TTJUWTV3LUtQSk16TGJ4bXowZUhXbjBZdUlrM21oNllJYkNtSGNYR0FLQkhvdFR0WDlRb1ZtS243Nm1oTDZzaGxFUFF2VHp2Y3BrdS16SGJMX0JiYzVoeThVMnhsa0F5TnhEeWFuc09IR0o0SGRwcmhFV0QzTkxKMFNHU2lpSUZCckNWQ005QS1vQnc?oc=5",
-      "published_at": "2026-12-17T06:12:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 53,
-      "tier": "C",
-      "query": "eu-ukraine"
-    },
-    {
-      "title": "Украина продолжает реформы для вступления в ЕС, несмотря на российские обстрелы — Матернова",
-      "summary": "Украина продолжает реформы для вступления в ЕС, несмотря на российские обстрелы — Матернова Дзеркало тижня",
+      "title": "Россияне обстреляли два района Запорожья: один человек погиб, есть раненые",
+      "summary": "Россияне обстреляли два района Запорожья: один человек погиб, есть раненые Дзеркало тижня",
       "source": "Дзеркало тижня",
       "sources": [
         "Дзеркало тижня"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaTVlckpkTV80SVZKU3RzNlpsS0JzZExJOE82WHZvXzB1RERWSjVLem9na1pyeHNRS3JnaW5tOFJBVVRTOTBqNUs1cjNKY05BYkl3YjVvaDRnT2M1S0FyUlg4Ul9ELXlXbDhUTTdNU3NuaHNrVmNOQ0pSSUpfYW9QUWZFTjJld1I2NU5pMnJxRmVpWDhxS2NQZGo2alhiVGJHd1R0SmFjSGp2Smc4LU55MzFSQVZxUHRiamE0?oc=5",
-      "published_at": "2026-12-16T23:09:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WAR",
-      "score": 53,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR2lUa2NOaTJyRmZ0VXJTbFI2M3ZzZXdmMUR5WEhleVRValF6YS1YUGZaa1hTZGhnR0RpbXB0M3JENjIyS1cyT1NoMjM0VW05SGJGbzQ5NEp4amllc2dfOXY2Mk5pYmJQV3F0VEN3Ti1RQjdDTHZ1RmZhNDBGejJvSEJzRU43eE1NNWRaU2ltNnB3bzZkNzFaSlRKeHVlNEXSAaQBQVVfeXFMUGRKN0xDN2lpMF8tMlFCYlFNbEsySlpEQ1ZvYlp4b1h1Q184dGVvTURzbjd3TjQwbFJWSmwtMC1JcHNTVGVGOVp2WDJCSlEyLXgwRGdVVS1kWWJTZFZfZmdvQUVTN3oyS2p5bnZmZE5YWHphdWlpSVN5S2R2UzBWMWg5dGQyN1E5endsNGhMNVJfb19FbzVvZEJHMllaaFVpM0w1OGk?oc=5",
+      "published_at": "2026-12-19T12:31:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "REGIONS",
+      "score": 52,
       "tier": "C",
-      "query": "ukraine-core"
+      "query": "ukraine-regions"
+    },
+    {
+      "title": "Россияне атаковали Запорожье: погиб человек, есть раненый",
+      "summary": "Россияне атаковали Запорожье: погиб человек, есть раненый РБК-Україна",
+      "source": "РБК-Україна",
+      "sources": [
+        "РБК-Україна"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ0tFT25tRXY3V2M2NUVrOTFPdGlZWHkxZjNCRVdGdkRWelFpdWM1Z2dudXJPV1JSVlpkVVh6YmJwN214cVZPNVdTVUFmejVxQmZMQ0Fta2RiQ1pSOFk1N2gtR1dPOXJraC1jbVFhZ3h5RTR4UngtR3BWdl9qT0h4QnBUWkl0R1lSV0pzVdIBkgFBVV95cUxQam9fOUNXcXhvM2c1NnNXUzJYMmNhUWVIMTlWMGE1R2dORmdfaUd6NTJFTU9PakhTNnJzakcxRUxPVDZYOUFiWWdVdjkzWExOTFNIR2RNYUhCaDVPMWt6ZUM3Rm91dVF2SWROOF85Um9OZ3d2SlNPbzZ2SXJSQWVzMVBLb1pURExMTl9IMEl6SVY2Zw?oc=5",
+      "published_at": "2026-12-19T12:30:48Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "REGIONS",
+      "score": 52,
+      "tier": "C",
+      "query": "ukraine-regions"
     },
     {
       "title": "Армия РФ ударила по жилому дому в Запорожье: есть раненые и погибший. Фото",
@@ -1156,37 +1078,6 @@
       "query": "ukraine-war"
     },
     {
-      "title": "РФ атаковала Киевский район Харькова: есть погибший и раненые",
-      "summary": "РФ атаковала Киевский район Харькова: есть погибший и раненые NV",
-      "source": "NV",
-      "sources": [
-        "NV"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSm9HV3l3TnE3bzI4YWEtOHlDOTZqSzVweXA0ampTcHJxVG0yUHpJUFBwTnhzRU9nMkJMTmRHX3MteGJEZmFLa0pVeU9BNXpqamFSd1BQSWFNR3kxdXpCX3ZORGxSMlJuTVVReFZRSE1zcmduX05LTVdEazNmYkxkNVVsVFBiakY2UGpLT1BJN0lXdmNjeU1RZ2U2Zy15N2g0VGlvU1FDLXRrM3RU0gGeAUFVX3lxTE40YW14OGlDaTNUbGw2VFBEWmQwMmM4YU9aWFRfempoZTdqM0ZQYndpaEN1TTFlNjk0akhudk41aWM1WnM3ZnlyY1Vmck1XZTRJNFVHMmZQQzY2SEZBZHZIbUxldDRvalZwQ192Z1ktTTBXLWVRVUdwV3ZNeTBEYmNOVUU1cEs1TjdWeFhNV1VocGRnVjN4SUpBX0dpMF9R?oc=5",
-      "published_at": "2026-12-16T21:57:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "REGIONS",
-      "score": 52,
-      "tier": "C",
-      "query": "ukraine-regions"
-    },
-    {
-      "title": "Макрон призвал 12 стран передать Украине свободные ракеты-перехватчики",
-      "summary": "Макрон призвал 12 стран передать Украине свободные ракеты-перехватчики uatv.ua",
-      "source": "24 Канал / uatv.ua",
-      "sources": [
-        "24 Канал",
-        "uatv.ua"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV1E0a1R4LWl1cnN4dElSU0R0SU84OGlSYmo4VG10V3ZQaU9xOXpOVGNqU01mWE1XTnVKN2JmLUdTM1I3Q3dXcmRPcEY2U25EX2lEZURMTjREZWcyWHVvYXcyT05vUWFfcHJMWVIwLVRxNEpvbkFVbXJjMjM4aFF3emZWZFY2WG50b1JvNGpvUk8?oc=5",
-      "published_at": "2026-12-16T21:27:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WAR",
-      "score": 52,
-      "tier": "C",
-      "query": "ukraine-war"
-    },
-    {
       "title": "Утром РФ атакует беспилотниками: в городах на западе произошли взрывы — где сейчас есть угроза (карта)",
       "summary": "Утром РФ атакует беспилотниками: в городах на западе произошли взрывы — где сейчас есть угроза (карта) ТСН",
       "source": "ТСН",
@@ -1263,20 +1154,19 @@
       "query": "ukraine-war"
     },
     {
-      "title": "Удар РФ по Запорожью: поврежден многоквартирный дом, есть погибший",
-      "summary": "Удар РФ по Запорожью: поврежден многоквартирный дом, есть погибший Дзеркало тижня",
-      "source": "РБК-Україна / Дзеркало тижня",
+      "title": "Дроны атаковали торговые суда у берегов страны НАТО: Румыния подняла истребители",
+      "summary": "Дроны атаковали торговые суда у берегов страны НАТО: Румыния подняла истребители Головне в Україні",
+      "source": "Головне в Україні",
       "sources": [
-        "РБК-Україна",
-        "Дзеркало тижня"
+        "Головне в Україні"
       ],
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ3E1U0wydm9mempVTzUwQVMyM3JTV04zYjQ1UGZxdmwxeDd1c2ExYmpRR2FVRE9aUDRqWGZjSnNpR1BxN1NUb0NnQXBKdG9CRmVITVdSNW9VTzdYMHYtY2JuUWFXcVdMSkEtOXY4M1VPN2l1dW9rWlcwMHdzb2JxSGd1aFVzSGtDX2djTVBzTS1rTXPSAZgBQVVfeXFMUEIyRDVNVWp0MVM4T2xPdHFwM0ZCVWpEN0hlVUkxNExrZkJYbDhYeURIUmt3M2Y1ZWtiRTdLMUJxOFg2c1ZFdUdSQWpFbkJlb2p2VUQxTlNHbmhDQzFwdFJhdW95M0VUYUdqRW1zTmgzWnFUS015ZkpSQzVjSXBzeTNnaFQ0b09UdXA4X0o5akVCcTFKd2EzZ2o?oc=5",
-      "published_at": "2026-12-19T03:20:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
-      "category": "REGIONS",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUpnUmxYa0NiZWxQSUVJNjUzdE1KLS1XQjVSY0tidi1IcDNYNjNrUURfcS02YlY0Z1RNcXpIUlM0cF9Nd1BBRFBrNVlpaW5lQ043eklzOVV5Q2FydGVEbl9VUjB1cVdrQ3VVanVwRVlXRURQZmptSWg3NXB6TkRic0tqeWxkWXduLUV3N3MzdE9UYnljdmU1VTMzMHR1NV81UGszWjROMjBLeUhaTUI1RGZzWkXSAboBQVVfeXFMTzYtejA4b2tRTGlMWFF1LUVaNUhzRTdidi1faFNQaWZxaDJ5bFljNTJBQ1Mtbml4YW52TGRsWG9tazBNSzBQSDEwQ0xEZjI2UUM4TXoxRmRpVkpMdldneWFwVVgyaXhROHBIRnZwMzRhYjlScWRwNWFpZW9DNFdmZVVMUklJT1FFTEVmNlV1a0M0QnZFaDI1akJJRUhNNkdjSWdHMWpKTDY2cUFNMlBsaFpxNTdJdWoyVmln?oc=5",
+      "published_at": "2026-12-19T07:36:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WAR",
       "score": 50,
       "tier": "C",
-      "query": "ukraine-regions"
+      "query": "nato-ukraine"
     },
     {
       "title": "Еврокомиссия выделит ещё 3,2 млрд евро кредитов на оборонные проекты с Украиной",
@@ -1370,21 +1260,6 @@
       "query": "nato-ukraine"
     },
     {
-      "title": "Стала главным поставщиком. Украина втрое увеличила экспорт в ЕС одного из товаров",
-      "summary": "Стала главным поставщиком. Украина втрое увеличила экспорт в ЕС одного из товаров NV Бизнес",
-      "source": "NV Бизнес",
-      "sources": [
-        "NV Бизнес"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUHhxc2l2OHY5Q0puMXVVU3JKcS0xQTYtRmgwbGxkRTJKcF83a0ZtYWtGU1pDZk5zY0ZQVERLSTJtWGV5VU1EcXprZHpQR3NFTzRodlNzY3doNWd6bHVKRXVNWWRRMkN4cTNBVVBwSHB4MnJza2hiQmdnQ2QyNFE1ekpLeE9PNUtwd2ZrWWJGOVAzUmRVUkJmR3IxTklkQ0xDeXdTbHp5ZVdJSkJDbEFrc3ItbDdWMExwTXNGNmZOQXRMZDZZWVFz0gHCAUFVX3lxTE1YYU82UU9YLXlpb05KTGgwWUt0NzhsWGJXT1Z3OGEyVmhTc1dJODNlVlhLdV9CY2M5eVU1NDZORlllZnZ1UmhhRUxsX2pEa0RCMjVYeThrRzBOeTg3U29vTFR3dEM0TGdpcEZpQVJxdG5weXpfY3NRam5lSW9ZMEM2YkhPVUVBYjlKaXZKMHBybFZQZ2VhS1g4R1ltQ0ZTSW82ZkRHUWRmbHl4R29hQUx1TmhDWXYwTlNLQ25UclhtRUh3?oc=5",
-      "published_at": "2026-12-17T06:29:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "UKRAINE",
-      "score": 50,
-      "tier": "C",
-      "query": "ukraine-core"
-    },
-    {
       "title": "Сенатор США хочет расследовать возможные \"риски для контрразведки\", связанные с Кушнером и Уиткоффом",
       "summary": "Сенатор США хочет расследовать возможные \"риски для контрразведки\", связанные с Кушнером и Уиткоффом Українська правда",
       "source": "Українська правда",
@@ -1400,19 +1275,34 @@
       "query": "us-ukraine"
     },
     {
-      "title": "ЕС готовит 22-й пакет санкций против России: банки, теневой флот, визовые и спортивные запреты",
-      "summary": "ЕС готовит 22-й пакет санкций против России: банки, теневой флот, визовые и спортивные запреты Дзеркало тижня",
-      "source": "Дзеркало тижня",
+      "title": "Переселенцам приобретут дома в 11 областях: правительство выделило дополнительно почти 18 млн грн",
+      "summary": "Переселенцам приобретут дома в 11 областях: правительство выделило дополнительно почти 18 млн грн Судово-юридична газета",
+      "source": "Судово-юридична газета",
       "sources": [
-        "Дзеркало тижня"
+        "Судово-юридична газета"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWpRVXNGSmdoWFYzdUFENnNzTS0tSFgwZENEOGVlalIzZTBKNHF3dTZMYXRRRFlKLWFmMzZFZnQwMS1RdzFvai1ZclZ1UmpyZjFWYXE0QTRVR1VBS05lWEwtRU42WFN5ZHBiSmRma21ydmFRclBydGVLSUo3ZEcybl82VjlFSkJjVkpZeFEtSF9YeWNTOVM2aWhJYlBNX1ZsY3pwa0szWWxGalc3d3lCM1hHSnFvQVVwekE?oc=5",
-      "published_at": "2026-12-16T17:59:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 50,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX0d1OEhzYlNLWG5Wa29vUEp2VXFlNU1qU0JHcW10NmxndFc4NDJDSU1icjFDY0NXQVBGLU9BLVpaMGhYZWtTZTdpblRSNHZ0ZUVVekNCdExJSmh1WEpadDUtemdjOUZ2a0prOFVCU3NEN0RjZHlhS0FwNkJjd0p1TlNaN2tMQ3BLbE1ReWlxaTI4Um1HY2psQkFBRWdBeFpOM2szdU1WbGViYnZDLTllNXlDMU8tWGs?oc=5",
+      "published_at": "2026-12-19T11:53:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "LIFE",
+      "score": 49,
       "tier": "C",
-      "query": "eu-ukraine"
+      "query": "ukraine-politics"
+    },
+    {
+      "title": "100 млрд грн мимо бюджета: Гетманцев заявил о провале борьбы с теневой экономикой - Экономика и бизнес - StopCor",
+      "summary": "100 млрд грн мимо бюджета: Гетманцев заявил о провале борьбы с теневой экономикой - Экономика и бизнес - StopCor StopCor - информационный портал",
+      "source": "StopCor - информационный портал",
+      "sources": [
+        "StopCor - информационный портал"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVjFQWklSNVRzazZNbTcxMVJMdmxDNkswWF8xQjJxajJ0c1dwdDE0TUlncW5HWmpLYW45VktxR3dXQWJCdzg0ZGU3MWsxNEhpT2ZzTGVUaFhqZ0Vrb2JkT0NLb1lfeUFmX2k1UUljTUc1UFlOMC1JbXF2R1dxcUkwckFORkRkR004R0JhckRraVRTRkRQS21YTW1mUGZuVlM1RXVoUXFmVksxVTRzWnkzTWVHMDZMQ2lHZEF2YWE1bm1pRUZJbXMya0lYN09JdVA1NXExTGJZYnlESWFSRVlLVtIB5AFBVV95cUxQS3hfdlRNN1JkYjZpbmtHMVdZWUZ2aG9qYmVTUWc0cUdRRGV3RWt2QU0xVG9uLUhxOXFZekltdUpFdmtpbUVkYnE3RGowZmsyeGgyN0xlbVpKcG13bFd0QThVbHpMMTUyeThBVGlPTEhaWXJzVm9aQWxzVGlybmVjVE1jRFFLRTBRNVBWRkJIa0tsVkxGeDUyc3M0dUFsV3U2X2NnWkRzQXR2Rk10WHQtRTk2WHE5bFNWeGE2eVNwZXlZQ0loX3Jnb2tTLXZ5VFRLbDNKSFRVUHIxMG5XWEtKM25EMkM?oc=5",
+      "published_at": "2026-12-19T10:17:31Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "LIFE",
+      "score": 49,
+      "tier": "C",
+      "query": "ukraine-economy"
     },
     {
       "title": "Появились спутниковые снимки последствий атаки на железнодорожную часть Керченского моста",
@@ -1506,19 +1396,19 @@
       "query": "ukraine-regions"
     },
     {
-      "title": "Государство направит средства из бюджетов оккупированных общин на жилье для переселенцев: что изменится в 2027 году",
-      "summary": "Государство направит средства из бюджетов оккупированных общин на жилье для переселенцев: что изменится в 2027 году Мінфін",
-      "source": "Мінфін",
+      "title": "Кандидат в президенты Франции обвинил Трампа в том, что тот поддакивает нарративам Кремля",
+      "summary": "Кандидат в президенты Франции обвинил Трампа в том, что тот поддакивает нарративам Кремля Українська правда",
+      "source": "Українська правда",
       "sources": [
-        "Мінфін"
+        "Українська правда"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LRzVvMmdROHZocTZxanFHeU1QNzRfaGYtX0dwUko0VlFUNnZaeXhUbzNJTDBXLTVXNXBBdkRabHdqbW1YeGprNkpxTl9Vc29ZTnFaTmFR0gFbQVVfeXFMUG9OS0RyTmJmeFh5cXRzX2xPZks0RnNfWWt0U3FIeGtDbV92SFViY3p6dElVSS1xQi1BalplX2g4ZzJ4VW5SRlo4YndGTV9GdHdfUjlGc09LbFc3WQ?oc=5",
-      "published_at": "2026-12-16T12:55:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "LIFE",
-      "score": 49,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqSGVuRloyUWYzbWM0SzJlRWlQWGtIWTRaTlU4Z2l2Y0tyWTE4WmFVa1BJZTA1bkVFbHFNVDMteS0tU2JXbERESTN2akd2NktBOXFfeFlDeWFYdUNOMmRpSzhJeUvSAXBBVV95cUxPQ3hLeFBLdDZwQllsaXI2eFNFS3YtVUhpM2syY3RYNmNjQk9lWFpBZDVpYi1uM2NTX0dfcmdIWU04c3V2RXZGbURfcUVrODgxaDl5UHRSSkZFRTU2b1A2aW0wU0UwXzByUjBRRm95bXRW?oc=5",
+      "published_at": "2026-12-19T11:20:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WORLD",
+      "score": 48,
       "tier": "C",
-      "query": "ukraine-economy"
+      "query": "ukraine-core"
     },
     {
       "title": "На фронте произошло 115 боевых столкновений – Генштаб",
@@ -1536,15 +1426,15 @@
       "query": "ukraine-war"
     },
     {
-      "title": "Дроны поразили три судна в Черном море, одно из которых направлялось в Измаил",
-      "summary": "Дроны поразили три судна в Черном море, одно из которых направлялось в Измаил LIGA.net",
+      "title": "Дроны поразили три судна в Черном море, одно следовало в Измаил",
+      "summary": "Дроны поразили три судна в Черном море, одно следовало в Измаил LIGA.net",
       "source": "LIGA.net",
       "sources": [
         "LIGA.net"
       ],
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVNLNS02NUdTYXRLczJVVDhqbjdJblBFYXZlQTVQTGZ5T25WcGRSLVA0VEc2T0Zma3dSTVNWQjAwd0RXUmhDYUh6SHN6MGVGQmFoUDJheERNbVlrbGFWRWpLN09mN1gzTkhBTi1ISDRDa2oxSGFkektxWmpoSXdfeE90WVFJbC1JTUt5NU42SmhIMWR1RWVVdmFId1FWMklUSFY2Z2xoRjhrTThMNzFwZ3Jn0gGyAUFVX3lxTE5pU0s1LTY1R1NhdEtzMlVUOGpuN0luUEVhdmVBNVBMZnlPblZwZFItUDRURzZPRmZrd1JNU1ZCMDB3RFdSaENhSHpIc3owZUZCYWhQMmF4RE1tWWtsYVZFaks3T2Y3WDNOSEFOLUhINENrajFIYWR6S3FaamhJd194T3RZUUlsLUlNS3k1TjZKaEgxZHVFZVV2YUh3UVYySVRIVjZnbGhGOGtNOEw3MXBncmc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVzM1VTFBU2YtY1g1UkJtMDJqRjFteWR6ZklHZDBvSE5jUDl3SFdzdG5tT3dheEViWlhBck1CdHNzQWhkcHE3UU8yLU1aSEJhZjM4NWF5VmNxR09Jb2tVZlhOVHFVajRNLXprZ0ZjSjdPblV3cHJKYkU3SkNZNGRZM0IzMUNBX2Q1eTlEOW9tWTRBbXNnTllfNUtyQmVWLWNidF9sZVltU2ZXUEVT0gGyAUFVX3lxTE5pU0s1LTY1R1NhdEtzMlVUOGpuN0luUEVhdmVBNVBMZnlPblZwZFItUDRURzZPRmZrd1JNU1ZCMDB3RFdSaENhSHpIc3owZUZCYWhQMmF4RE1tWWtsYVZFaks3T2Y3WDNOSEFOLUhINENrajFIYWR6S3FaamhJd194T3RZUUlsLUlNS3k1TjZKaEgxZHVFZVV2YUh3UVYySVRIVjZnbGhGOGtNOEw3MXBncmc?oc=5",
       "published_at": "2026-12-19T05:29:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WAR",
       "score": 48,
       "tier": "C",
@@ -1574,7 +1464,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ3Z1RTlpVklKNExCOVRPMkxnY1dQYWpESnF4djlVQkIxcFZmdGUxWm1adDhNRVlRM2xBNGQyRlRJNEMtc1hfZnp2MGhMbWcwcmJyTFFNcUJRR05jZWZzZW04ZEI1eGc5ZjZnTkx0QmpFd04ycEpDbmROekZQTHZuRjhpUEFEZTlIaGNhWVpQM2p6enhQeGh1Vm5Qc9IBoAFBVV95cUxPbmJfOEVYeERsZkdsbWoycmN4TVJya0xlWkNZNHlxcEU2YWJLZkprT0dleFFvbXVkVWs0cnF5ejVIWl8zUjlPVlRDTlN0SmkzS0czVGY3d1kwX2hZV3FXcmRaZlBXR2R3TDZwanZmUVpDVk1LS1JwWHh1Q2d6XzVVTTNUcDBiVUxsNi15TUNsTHZhMngtSV9DR2plQ1M2TGxn?oc=5",
       "published_at": "2026-12-18T15:01:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WORLD",
       "score": 48,
       "tier": "C",
@@ -1620,7 +1510,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUDF1S19yekNhRzFXMmRaQjhzOTZXOHZQRWhPTWQ1STYwYkxTRld2UWs0bEdxb3dwdTdHNGFwa2hFUUJKcW52cHpnRWpIQy11V2VCRThqQXVLQm9BRXNlcklfVnhqakpYY3lGcjVLUkwzYlZMcThGbVV4NVhVaXVfTnVESmpYdUlDUXlWczdwMVdHZllrUlVLcG03M1pLckh0S3RGazNJZ2JWTEI4dncwUTlCemkycGdoLUpaZmNyZzZER1BKdUUzZ9IBzgFBVV95cUxPLUNPeTlsUVlvb2w2b29JTDZDUFQtT3BieTNFVVRDbFN4ZmM1b0hpWXFOWWRfcFJYcFVyWjNqOHYzTlFYMzVRVlhXdU8zYk1PQldKbkdmUmNET2FGcVZQeFkxbkdkU0UwcVlzZzJyMDFneXlqMUkyRGN1Yy1zRXladkNRd2Z5MmN4Q0FnX3ozVERRcmtuMVQtU3M2VDNua2k1bGFZMWh4SEhZMWFnZTFaUk9xZ01UX1F6c3MtWExORC15QW02MWdrWUxoS1NxUQ?oc=5",
       "published_at": "2026-12-18T05:52:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WORLD",
       "score": 48,
       "tier": "C",
@@ -1717,19 +1607,49 @@
       "query": "ukraine-core"
     },
     {
-      "title": "Трамп призвал Зеленского и Путина встретиться для мирных переговоров по войне в Украине",
-      "summary": "Трамп призвал Зеленского и Путина встретиться для мирных переговоров по войне в Украине Euronews.com",
-      "source": "Euronews.com",
+      "title": "За счет чего Украине удается контратаковать на самых сложных участках фронта, рассказал Грабский",
+      "summary": "За счет чего Украине удается контратаковать на самых сложных участках фронта, рассказал Грабский uatv.ua",
+      "source": "uatv.ua",
       "sources": [
-        "Euronews.com"
+        "uatv.ua"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02OHBIT3pJVU94YktueG00alkxVHMzWDM4UkVzTV9KaklOV3p3SWpEZHF2TjhKanp1VXhFYVpEeGFiRF81cTc2S2lseG9MNWxVTjhHUGFVLUhsb1lPU0Q2UFkzZC1pZ3EwekFEc1JFNnRpQVd3RDN1QWRB?oc=5",
-      "published_at": "2026-12-15T19:05:40Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 48,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYXpIU24xaXFVbWR1Q0R1ellmODFRem1OZExuajdQMzNNVVV0amxJblA0b29YQ3NQSHVWR1JQb19BU1NZQjZoZ1BXVHI2YnVkemRfak5ub2xZdGtTcmJHVlFkVTVoRWZTTXJlbUoxS0NiZWY0dDFtb2lIRV94V2NLblZFbXQyVEg2MVFpb1g0d09Fai0xVmRGTlFXMDhFeWhJZG9xaXFfNkFWMlVFZmc5R1cxdHJtSEk?oc=5",
+      "published_at": "2026-12-19T13:24:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WAR",
+      "score": 47,
       "tier": "C",
-      "query": "ukraine-russia"
+      "query": "ukraine-war"
+    },
+    {
+      "title": "Украинские дроны атаковали производителя тяжелых вертолетов Ми-26 в Ростове",
+      "summary": "Украинские дроны атаковали производителя тяжелых вертолетов Ми-26 в Ростове Forbes.ua",
+      "source": "Forbes.ua",
+      "sources": [
+        "Forbes.ua"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdkxPY1BtU0h2bERMSVZDWjBiTFlHUE8yN2l1dkZpSDZWdDVZMmxrcS1NLVVYRWJXNndNLUx0UGw1Y2o5cW9UQXdBVlAzNGFoenEweXJhdmtWT1N1d2d2cWZEcXJvaFUtMTlTeWY0cXpoOEZuSXRLWWlZWlJrNE0zcFNldmx2U21KQmY3SWJQZXM4ZWNiODhBbk0yMHU3eFBiQUVlZThVLVNjZzlYamtTZWNR?oc=5",
+      "published_at": "2026-12-19T13:10:03Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WAR",
+      "score": 47,
+      "tier": "C",
+      "query": "ukraine-war"
+    },
+    {
+      "title": "“Наше единство доказано”: Зеленский прокомментировал открытие всех кластеров в переговорах Украины с ЕС (ВИДЕО)",
+      "summary": "“Наше единство доказано”: Зеленский прокомментировал открытие всех кластеров в переговорах Украины с ЕС (ВИДЕО) uatv.ua",
+      "source": "uatv.ua",
+      "sources": [
+        "uatv.ua"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa1ByTVVITEFfLUV1Y3FaSk5JaFpoSklEZE01OVRnNkR1UDVCeVBUYmRxOW0xX1ZsUy1fS3RyZXpZTlN3RDJYY1VDVGxfcElkXzFySEFqOFlrTHRjMjQ5QndCVUJnVll4aGhxSEllNy1YUl9NTmd3dk1HWUt2ZUZIc3o5Y1pHS0FUUWxaZ1l4LVlzVEM4b0dtbENaYVNJTVpaUU1neHB0d1BWTDVDWGRBTHpjdlpUUk9uRVllaEw1a1dEQQ?oc=5",
+      "published_at": "2026-12-19T10:58:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WORLD",
+      "score": 47,
+      "tier": "C",
+      "query": "ukraine-core"
     },
     {
       "title": "Россия запустила по Украине 155 реактивных Shahed и 3 баллистические ракеты: сколько целей сбила ПВО",
@@ -1740,7 +1660,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNG9LZUJsYnJBRzc1cW51TUg4cWtQU0gyaWZmQTJIUDdoVTExTElXY21oc3lyWDg1VlNZVnNNNU0zdzZFdHFUalZla0RaRkNrYkI4S0E3cXNoM2kyb0QwOWJRTkhScHZ6TFpUWnZ4cGZiYzU3dC0wbUc1LVBjUzk2TnJPVzVaTVNGakNoNmtaY0tuZ2luMkstQWM4TG5NYktZYmNJNlBraFNGX0lhWXcxeUtTZUlQa2o3TTZ2SnV6cVIzX2gzaTFoUG8yeGg?oc=5",
       "published_at": "2026-12-19T07:16:28Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WAR",
       "score": 47,
       "tier": "C",
@@ -1755,7 +1675,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHVsU1hHSkRZMnA5NzZaTkQ3ZklkdzFtaTRmSzViOW1RdXdva0hVMDVzUXRzU1dWcExXX0RVQm94Wm8zSXliODlyc08yRDV4ODNIZENjYXo5RWlMdmxKSEFyNGptMWhPVGtFMUtCY2pxd3ZGOWVnZTBaaVMwb1A4b21ZalRveXI0WWpOYUxaQS1VWWtkeTNwc0RvMUtIOEk?oc=5",
       "published_at": "2026-12-19T06:56:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WORLD",
       "score": 47,
       "tier": "C",
@@ -1785,7 +1705,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbmNWakxUY3NPVmpfUTg4TXluMER4M3I3LXZiY0JjWGFEYlFnMjA1TzhUVjBzcjRRd2J0N196T2NJdTJOdnB1NHNINTJBX25xeHVYaXRBaWNJSTJTcWZzaHo2aVBJUGRMOHRMRnVReUlzZ1g2WXZqVjZjSE5TT0hPem1HMUVkOVVUaXJTZEE0N05UX19NRjlwTGpBVVhSR0RoU2h4U08ydVY3Ql9uVkV6Zm53X2lYSE1VU0FQUkNxbGtjcDI3MWwxeDAyQdIB0AFBVV95cUxOZ1RvbV9SblJSX3JTOUI2VjNYbFFWNVZMY0xoSEI3RWFkUzRlZFlRcm82NlR2QXhxcWxfZ0VidS1xbnNmRHZJZW1Hb1B1TVh2NnV2RXZCWTloOU9BdHRWLUVycnpoS2lMOHd0TXVmWXl1ZEFWRlNWbXNUM1p2bUg2UlpZMXMzUTQ0bHJJa0RjbUNHQjVlLWdGY1ZiWnBTT04ycE9XbGE5alhsZTI1WlZjYnBEaHVtbk5YdzNETEhITlNqdmNvbE1JVjBtaFV0Zmxn?oc=5",
       "published_at": "2026-12-19T06:04:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WAR",
       "score": 47,
       "tier": "C",
@@ -1815,7 +1735,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZVlCVmdQbUhNU09oV3lQNDZ0dHdRZkM5YzlRWS1sWWc4bmJ5QzdjSkNXZjE3bnN2QWZRYS1pMEtRR1hNdjVLSDI1WmdDSkl3TzNpYTFCaFk5MGhfTUR3eXhFNEtqc0JIelVKeko4eDdJTjktRW1PaVk5NjdHYTlkcmpCek1yVk42THhUYi1R0gGIAUFVX3lxTE5VQlVlRjNuTkN3VTYzYURVNngtYXB4MHNwelplRTJxUFItZUhwckR3UGtvbHZ3VGJhMFdXQjV2Q3pxemZ6b0p0cEVQZUxTTTNNQmRKV0xtbW9qVE9aVFhYUXUtdjZnbHJSQ3ctak1nMTJfV3lPOTBaOUhEbVRVODMzSm5RZ1NJZTY?oc=5",
       "published_at": "2026-12-19T04:56:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WAR",
       "score": 47,
       "tier": "C",
@@ -1830,7 +1750,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcXVHZXNxTldFdTFsVEk1QXloLWJnUUUzR1YxaWpIcWREb0V2QzBSY3VabU8wUld2blhUTXBPNFA0RDdoeHVmaG5mY2dwZVpQbXdhVUFyNGFTOHpJcmlHS08tU3FXY2o0clFkbFJadDRBNkVHc3JtRXBZR01YczhJa2xMTkRmZ29DMmVvczZmdWhUVlVSeVlTZjg4YnZnYy1pODRaS0UzRVpOdC16Yk43MGF6dEk3ODVfOWV6d3lybl9uX2g1MnfSAcsBQVVfeXFMT1VoQVIzM0hTd25TMnZZRVQ3dWxLcFI5RDhUbXNHenF6WG4zZXhkcUZ6XzNfVHB1YlpZSlRxRkpXNXRlNXBnb3otVGVmdEJWeVhMOHBnb2RWaHpZbXBJeTRMRXZjUTdLdnBnWnBDS2hockZRNVFSbTkxX05TZ3pWc2VNZVUtOVkyNC1pT3hwOWc1bnNxbnVBZi12U21tQUllVnNSWEJaT0NJVjZyd3VGVTlabUV2V1ZsN1E4WHhEVW5Fb05MV3FSS1l5Tmc?oc=5",
       "published_at": "2026-12-19T00:21:23Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "REGIONS",
       "score": 47,
       "tier": "C",
@@ -1845,7 +1765,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdER5ajVIaG5FelVNMk5DQ0Z0Ny1SZWNRRkMzX1dBV3hoWDJTUXZWcDhtNE1pTWVfdzFyWFJFVXJ3Z1JwTkRsUERPTVhyRkhVejR3RWdNSmJnaDg3MHo1MnVCWTJFZWJoTVhfb3RLM0VoVVdlQjQxeURhcUpFQmZmZ3oxaks3MFExTnZJQ0VERy1pMWtqOEpyY1I5VTN2NGxkN0dIV3Q1SkpkZzljRl9DTzNZaEo0U1E?oc=5",
       "published_at": "2026-12-18T23:25:03Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WORLD",
       "score": 47,
       "tier": "C",
@@ -1860,7 +1780,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFYxb2gwR09UQUlnU2NCNXZqRnNoMjRpeExuNkVtdFBnM3ROaEdaQ2R1ZjNIc2FRSVdqZk1XZWNidC1hTUUzR0xBYW5WeGtkY0ZWVlNvNmFnVF9XbUtVMUQzWXRaS1FyZV9WNktQRHBxSE42S1M4VFg4ZUNLVTFFaDVpeE9LbXhVUy1WX2pLa2swUW1qTHBTZ0FqTXI2RExBVmZiMmc0NzFCQ21QckRLVkV30gHqAUFVX3lxTFBTSHQ4Tk9STm5idGVyQlRxb28weUVnemR6ZV8teTR6dnlCYmR6OWlwZlF1R2hnb2s0aWVtMlJDVUNnZmRoZUUzUHc2WFplM3FMTnNhSER6WkVNRkxZU2JTZlMxU3g4ZUlEdUlVWVhQeUl6X09pekxTUTJwYjlNM2lTX2NZRXZ2dWFIX3ZkNG1BTVJPbUVlNFM3QlZWcDJRRXJtMF96SXlVQjVsV1FfLUtMam1tNmVCVHdmYXduazBucTJpRlJRVURKTktUcXllTHlFLVQ1RHJ2aHRFWFBYWUQwSDhXTHR1azdYQQ?oc=5",
       "published_at": "2026-12-18T20:01:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WAR",
       "score": 47,
       "tier": "C",
@@ -2123,36 +2043,6 @@
       "query": "ukraine-war"
     },
     {
-      "title": "РФ атаковала Украину полутора сотней дронов - уничтожили три четверти реактивных",
-      "summary": "РФ атаковала Украину полутора сотней дронов - уничтожили три четверти реактивных Українські Національні Новини (УНН)",
-      "source": "Українські Національні Новини (УНН)",
-      "sources": [
-        "Українські Національні Новини (УНН)"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFJpRzNtYlNnSjF4S0V5VzB5WXRMNVFXMU9TNDdpNFZadEtQd2VRVHB0dEFrTE1WclViSjZGY0hBTktpbnQ5OFBVVUdwOUI3bldHQm0ydzVvdmk2U1JVNm8tR1JtN0ZibTFVNlA2ZC1jak9ickQybWZQLU5nTHNxWUZKa0FfV1RzMDI4RXloRFRiWHNFSWV4X3lqOVFxMFl1WXppNm9mc2YwUWPSAaoBQVVfeXFMUFlOMXZrUk5uOXpQOUFTVU5PMHBJMkszUm1YcVN6ZWtOSE5hVzBGc3FvUzd0OTV4ejdwQ3ExdVROYmYwU3RoU2hwVWRiaUllVHJCdlgyWnBLcVBXNkFkX1pxVzJQMjZpYXdmcGhBUlJnUkRJTkVadnFJVUVOaXlDODJUVHBtVjRHR2t2R3FMSXZack9yNDBzYmVGX3k2YTlPbHBQUVZmbGplMlE?oc=5",
-      "published_at": "2026-12-17T06:44:55Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WAR",
-      "score": 47,
-      "tier": "C",
-      "query": "ukraine-war"
-    },
-    {
-      "title": "РФ выпустила по Украине более 150 дронов, большинство - реактивные: как ночью отработала ПВО",
-      "summary": "РФ выпустила по Украине более 150 дронов, большинство - реактивные: как ночью отработала ПВО РБК-Україна",
-      "source": "РБК-Україна",
-      "sources": [
-        "РБК-Україна"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOTZWLWh1cTlBN2pYTzhJX0txRzdFV0pCOG1OZGpGQ29UdTFIYUY5YW1uSDhkSDJ6RTlVb2lxZGFENmNuMFRIazhzQlRlWFdxcXlnV2J5amtlZlZhZndObnhLaTIzbzBRZEdFSWFBaTBUUWg1S082cGtUZjVraXh1MFRpTVozREd1M2NPVGhhdkhmUEc5SGfSAZsBQVVfeXFMTTlWUl9iLUtsd1VNXzM4emprRUJtRHRoVXZXMmkxSE0wWjQ2dzhnZDRod2ZoNWhKV1lGN29ndl9ldW1mdDBncXdtTDBGYXFNajR2LURpcWw1bS1wd05ZVko3QkItR1VVQVF5Y1Z2UVI5aWdXRXpFN0FORmRtTzllQ19DTmJJTGZLdklPOTdPaHBqYzZEMExTTFA4Y1E?oc=5",
-      "published_at": "2026-12-17T06:41:41Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WAR",
-      "score": 47,
-      "tier": "C",
-      "query": "ukraine-war"
-    },
-    {
       "title": "Дания выделит Украине 655 млн евро: средства будут направлены на ПВО и дроны",
       "summary": "Дания выделит Украине 655 млн евро: средства будут направлены на ПВО и дроны Цензор.НЕТ",
       "source": "Цензор.НЕТ",
@@ -2183,51 +2073,6 @@
       "query": "ukraine-politics"
     },
     {
-      "title": "Решения саммита ЕС по Украине: гарантия сохранения поддержки и новые ограничения для РФ",
-      "summary": "Решения саммита ЕС по Украине: гарантия сохранения поддержки и новые ограничения для РФ Європейська правда",
-      "source": "Європейська правда",
-      "sources": [
-        "Європейська правда"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ieWxrdksxdG1RaDlUdlU1ZTRnREdUekZ3dTh1LW9CekpkMUcyNjFLLWMtQ1lubmprRFN2QUdXaWtoV0hNb3pkNDMzYnN3eVJzVHVwZk92WGNoU2x0NktGSzBtZWdRRV9YbndUZzNsQTk?oc=5",
-      "published_at": "2026-12-16T23:02:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 47,
-      "tier": "C",
-      "query": "ukraine-core"
-    },
-    {
-      "title": "Всемирный банк выделяет Украине 525 млн долларов на поддержку железнодорожного транспорта",
-      "summary": "Всемирный банк выделяет Украине 525 млн долларов на поддержку железнодорожного транспорта Інтерфакс-Україна",
-      "source": "Інтерфакс-Україна",
-      "sources": [
-        "Інтерфакс-Україна"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yNHhEblZMaDhsYTJWX09IdE9rbHBoaVowRHFsUFFsbXhXQW4yX1UtM3BXWWtHSVlqazhkdjBzblB6M0RqamdDRnBaMW51SnFUT1NxZDctRDlQWElHRGpKdWR30gFnQVVfeXFMT1lpTW1lUFQ0TW13VzZGMkwwam42Q1BjWUJURmk5V2c1T1dPaDc1ZFFqVHR4SDdhc1AyQ0NNal9zb1U3WDZhMmVNVGZvUnJwZVJYWFp1TjVzN3JFNlo2ZDRZTmJSMENLYw?oc=5",
-      "published_at": "2026-12-16T22:41:02Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "LIFE",
-      "score": 47,
-      "tier": "C",
-      "query": "ukraine-economy"
-    },
-    {
-      "title": "Зеленский вечером 16 декабря выступит перед лидерами ЕС в Брюсселе",
-      "summary": "Зеленский вечером 16 декабря выступит перед лидерами ЕС в Брюсселе Українська правда",
-      "source": "Українська правда",
-      "sources": [
-        "Українська правда"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Tc2Vsd0VOTUpFcjdEUWV5RjZ6Sll2dFhOSk4tdll4cnYza1kzZDEzdkpmWjZ2WGtDLUJGZnVxYTkyTGF4RTdxR0hNckRPd2tJeUt6ZkE3RmdqSTNqTnVScmktbnbSAXBBVV95cUxNUnFrcUlpbGpKZ2lqNk5qYzVhV3lCYzJNQm9xN28wcXZkeDZURk1ETWcyeUkzX3AzVmZYZ3I5TXR0X3hIQ3RqOWN2aUd0ejRMQlRYYTNCWUVQMXlKbWY3WDA3Y3ZUbEFHQ2xlMEk4b1l2?oc=5",
-      "published_at": "2026-12-16T17:48:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "UKRAINE",
-      "score": 47,
-      "tier": "C",
-      "query": "ukraine-politics"
-    },
-    {
       "title": "Украина должна выполнить 255 экологических задач до 2027 года: ЕС открыл переговоры по вопросам окружающей среды",
       "summary": "Украина должна выполнить 255 экологических задач до 2027 года: ЕС открыл переговоры по вопросам окружающей среды Судово-юридична газета",
       "source": "Судово-юридична газета",
@@ -2236,7 +2081,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdVFPR2t1NVVFazhrWnI3VXloZW5MSERwWnk5dW1ILTFEQmJrU3ktUlJVUFd0MFhxWGMwemFTVHdrUV90dGZiM2tOdEdkVEJwVE9Pa1VyRjNjUjZzOXpieDFydzVJQXVxZmZJOVNEbnF4ODNyWXZ5Rmt2dFA5MktZdl9aTVNxX09OeldzcEdMX2VfTHY2TnkzcXJaaGUtbThrdnh0d0F4LVpYNTdwZVM3c0tWZ3hrX0hvQVlfVzl4aU1TeUtvcEw4d2hwWk5xNmc?oc=5",
       "published_at": "2026-12-18T18:34:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "LIFE",
       "score": 46,
       "tier": "C",
@@ -2408,34 +2253,50 @@
       "query": "ukraine-politics"
     },
     {
-      "title": "В Хмельницкой области – аварийные отключения после атаки России: какая ситуация в энергетике Украины 16 декабря",
-      "summary": "В Хмельницкой области – аварийные отключения после атаки России: какая ситуация в энергетике Украины 16 декабря OBOZ.UA",
-      "source": "OBOZ.UA",
+      "title": "Эстония хочет отдельно обсудить будущее украинского агросектора в ЕС",
+      "summary": "Эстония хочет отдельно обсудить будущее украинского агросектора в ЕС LIGA.net",
+      "source": "LIGA.net",
       "sources": [
-        "OBOZ.UA"
+        "LIGA.net"
       ],
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMlFJVVZCVU9id2w5d3N6c2lHc1c0Y1ZadDNkYVlzRHNEdUlyX0NnNjROUDMzbnZrSnZoU3NhZksyRnl1a0d3MUJtYUtVSjFpeG9EZE1PUXltRndSN1F3aDhnbXVObmctaDNMbHVVQ2MtTjZNVm5qSm9faUxGa1ZCUnpNX1ZwTFdTMDlmcjRmeUNzSjA1UG83NHF2VHlWX1BFVWJSMDNGQUlpdEoyTmo2ajhCZW1rZXpwMkx3dS1TS3pjOWZrQWhaam1HU1RZeFFVWmlRQTgtTWlPcmk1RXFuVEdNSGVGakhzQjdQQmZlNEtDUjkxbFJxaWhjd9IB_wFBVV95cUxPVURzZlBWTVI3ZXNTZE9CT2FCTFd2Q2dXS2dyWm1zdVU1SFJHSk5sV0NjMXFtcXQ2dlhESTZVdWpGd0VMU3p5VF9xMGcyQkxBLXJyMTJycHpTcDZBSWVhNGRmbnJpWU9nVTZJV3Rra2ZDa25ldzg1emZ5eDFKTnNleTQ1VjNnQjR4bVNDbGppdUEwaVg3bUJra01fMm9rOUI0ejY2TDFyQ3FRRGg4bWlZRHYtTjYwNVd2RUhydG1WYl90Mjk1bUd0eUwtc2d5dUdGZzF0Q3lJLXN3OGpNOEI3YnpoUEcyTGZzaWlNd1lOdXRHVG4yWUlpWEtHV2Rfd28?oc=5",
-      "published_at": "2026-12-16T17:53:47Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaERZalV2NEV3dHFucFVpc0JCRElBckNmSkRINE04QkpVbmhxQi1CZ3VCNUIyRjVQN0ZCUDdHX19pMU1QOVRhMEtqUlFEVTlVMm9OVy1xZEp1aEJOZzJLNmFVa3IzRDh6c3Z4YTBzX1RWcGdKdW5jX2Z1ZFZXaHFoQkZhZzY0ZWJPbU9qa3FUWHRPU3plVHhJNG5kbVIxUHJBdEJCQzBfR2VBUdIBrwFBVV95cUxQbDVYYWp4MnRVUDlid200SUdadUJIUG1uZHJGU0lUdmU5aTFpWVJxeFFuM3Y5b3RNZG9HblpRQzVZWGJNQ1kteUE3ZUR0dlVScy03eWJYQmx6aGl6V1cySGRSNl90Z1JGVzlSVDluSDJDZ2hmQk94eFR0N2h0ZzBNUlNSSTJpaVBTbTlNY0xFQUpCNzlKWnU2S1BlbzREQnJZTk1yb1RmY3d0YldGTndJ?oc=5",
+      "published_at": "2026-12-19T12:32:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "LIFE",
-      "score": 46,
+      "score": 45,
       "tier": "C",
       "query": "ukraine-economy"
     },
     {
-      "title": "БПЛА ВСУ ударил по крыше Запорожской АЭС: под угрозой уникальный тренажер реактора",
-      "summary": "БПЛА ВСУ ударил по крыше Запорожской АЭС: под угрозой уникальный тренажер реактора RuNews24",
-      "source": "RuNews24",
+      "title": "Колумбия обратилась к Украине с просьбой помочь создать систему защиты от дронов",
+      "summary": "Колумбия обратилась к Украине с просьбой помочь создать систему защиты от дронов Гордон",
+      "source": "Гордон / Дзеркало тижня",
       "sources": [
-        "RuNews24"
+        "Гордон",
+        "Дзеркало тижня"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeXRodXNpNXowYkxYTUZyMTkwOW9SV0lWOEJZVmdvN1FtZVJnajlQMURxdzVsMXZvazZwVG00U3BveTVPcWxTbFp1NUVhZzhGMktzRG52VmZQM2pwaHB2dURWa1BGUXZ3cjM5UGFKOEFyajdOTGZWeGdINlFMcVgzeWtMb0FMNkUyb3EzalZ2Sndad0Npc2RoLXpxdG5hQXliaVlVOWI2N3JzUnBPX0ZKMUlOVnNUbVVWLUt5dGgwaGJscFU?oc=5",
-      "published_at": "2026-12-16T11:27:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcXVNalAyM2tEcnN3TjVNUXdDeHZqNFZuZU44ck1zX0w0LTR2VTY3UUZHWmo0OERuREswU1dJdWplMlBXbVRGclVnVnhnTXdMalBOZHRaWnNnZDgzQkV3V2h2ZEx2REpya0wwQnpFVGJIUkRscm13Z1phbkx4Q0ZJQ2JrTUNGWU14Z3kydGpPcERoc1BXbjluNDNmV0l5V2dYQnhXMkc5OEtONnF0dWR6VVBqekNIbDQxeDBSZFF0VkRqMDRBaElyOUNTZnlxbm5l0gHUAUFVX3lxTE5tUGsxOTJub2RUWlpEbTEzMzlTWVJBMS03cXI5SURDVWoxVmhfclcyZzJudTlxeG9NenhsaHVnNzZsN3FycnN4dHo2VWhKTzFJb19HZTJzaUNBTE4tcDlmS1ZIN0FocEJFaWpRVnR1SG1wblBDbDh5cFhTYXB4ZkxkdElabEVSREVLblBuWkJaMko1dkFuYWZWNlNoTFhXby1TS0ZvN1huQUQtbHhnQ0NXZ212bWtXMWM1LWlKQU5QbDQxUE5VeE0wRUpkdGxGQ0NwdlI0?oc=5",
+      "published_at": "2026-12-19T11:59:17Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WAR",
-      "score": 46,
+      "score": 45,
       "tier": "C",
-      "query": "miltech"
+      "query": "ukraine-war"
+    },
+    {
+      "title": "В Совете Европы просят не считать некоторые регионы Украины \"безопасными\" и сохранить защиту беженцев",
+      "summary": "В Совете Европы просят не считать некоторые регионы Украины \"безопасными\" и сохранить защиту беженцев Українська правда",
+      "source": "Українська правда",
+      "sources": [
+        "Українська правда"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQN0lidXFZUmtta0xBU0p3MHlhc1VtS2NfNHc0WlJIUGlNcnFFVElHWGVnbDNmV2hSMWRmY2FweDFtbXNrRnZob2NkQTVQU3FVNGdwdndWYkxxbDR3aXY2bGNBYVXSAXBBVV95cUxPVFJPdjgxY1VJWFp3VHdFN1k5SWtuRzNaU2hVb0U4V3JpQXVFU2JmcVBJcmNvb1ZVOUU0YVc3SlctMUIwOTZocUJIdDZfRDRpM19BSFA0Q1FieFlLVkdEUlQ2N3JDWU95a0NWSVU4Q2g3?oc=5",
+      "published_at": "2026-12-19T07:49:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "LIFE",
+      "score": 45,
+      "tier": "C",
+      "query": "ukraine-core"
     },
     {
       "title": "Арахамия ответил, есть ли тупик в переговорах о мире",
@@ -2446,7 +2307,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNclhsa1ZlaVdoNW9ZTzRRSjAwWDByNXR2WWlkbTh5ckFnRU90Vi14aEJick9LZmI4eHlpWnJzNGZ0V3QxdmpOajFsMUJKa2lZYWZHZC1VSFRHUWNmamdJRGRXYlJnaDMtenlvVkNHV25pOWVXM01nWEh6M0RFYjdHcGJQdGduNGxUaHVnN0l5ZUF1QdIBkgFBVV95cUxNclhsa1ZlaVdoNW9ZTzRRSjAwWDByNXR2WWlkbTh5ckFnRU90Vi14aEJick9LZmI4eHlpWnJzNGZ0V3QxdmpOajFsMUJKa2lZYWZHZC1VSFRHUWNmamdJRGRXYlJnaDMtenlvVkNHV25pOWVXM01nWEh6M0RFYjdHcGJQdGduNGxUaHVnN0l5ZUF1QQ?oc=5",
       "published_at": "2026-12-18T19:38:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WORLD",
       "score": 45,
       "tier": "C",
@@ -2506,7 +2367,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTmt3cTZlWTNIenZqNVlHV0QtTTlRZXRUWUdUNEtzb2VFeUpRUHdHdXdkRm91MFVocDlhSUZxcFJuTDUzb0hUemdlX0VJTlA5SVpYWk0xYTg2bmpldVFpZi0zOWthdkZGcXlnN0hsUWp5YUR1V3R0bG1vV1h2eXJoSzI1TjVJNlZSX0dsVDNzZDVNNlh3UUVQYURlWjlNWWFReXpsclN0T3pRcThuXzdvbjJ3V3RITklKVGdGb0h0VEFXb0s1WGNnaV9lb9IBygFBVV95cUxNVElLZXlVY3Rteklfd0FmZzFpMlM5TktzUzRYcVlXRmlQYmo5MFBJQVFOenJCeVV4bVlsQVZBZkttd2Z5M2k2VHBJNnNnaFJPdHFjRTB4cTM3ZUZGUTJTYzJ1TFM2eGZ1WDUzT0pGdV9hY2JiV1czWVJMeTl6WmxPbEk2NVFpby1pSk9yRDRacDl3RXhZcy1JSU5VMnUwVXI4R1BxaU5mdnhxZktkYktVWlZ6MHN3OURyOXNKdm11S2tJQ1k1ZUxwWlVB?oc=5",
       "published_at": "2026-12-18T11:42:59Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "OSINT",
       "score": 45,
       "tier": "C",
@@ -2612,7 +2473,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmajlhNzFhRmFYelFhbVMyUHR1QlRwYlJob1A5Q2pOMDZYWU1fS0FQWGE0Ym9VRlNyX0lCbDhHbUl2bUZCLVZ5MVZ4WGIzcUFFU2tiald2VW5iYlhQMi1FZTlCcE5YVUhCN2dOZ0llemNQZkdqamc?oc=5",
       "published_at": "2026-12-17T16:42:55Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WAR",
       "score": 45,
       "tier": "C",
@@ -2634,49 +2495,94 @@
       "query": "ukraine-war"
     },
     {
-      "title": "РФ накапливает танки, БМП и артиллерию, которые может использовать в войне против стран НАТО, - правительство Германии",
-      "summary": "РФ накапливает танки, БМП и артиллерию, которые может использовать в войне против стран НАТО, - правительство Германии Цензор.НЕТ",
-      "source": "Цензор.НЕТ",
+      "title": "Япония предоставит Украине $3,5 млрд поддержки на государственные бюджетные программы - Зеленский",
+      "summary": "Япония предоставит Украине $3,5 млрд поддержки на государственные бюджетные программы - Зеленский Центр журналистских расследований",
+      "source": "Центр журналистских расследований",
       "sources": [
-        "Цензор.НЕТ"
+        "Центр журналистских расследований"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYW9GNC11MmYtdXhlUWcyNzZnSVNGeVo3Z0dQekJCRUt2cl9FcVlIRWVnOTV4aURTZ0tVWDd2Q2NJWTRLMVUtVmM0YmdfZUI4MGVtQXB5c2dkRDJ5dmNSbDVIWkdJMVRjSmdaQUVrdVJwWWUxalpWbkVYSS14c0h4NUkzVDVwTlBnRVU4Z0h2QmpaYVpDdUJvdGFFOHZVMTdVUnVzZHZ2R2x5bGh6X0hhcGdJajB0aDJTS3dUb1RBN0x4aTQ?oc=5",
-      "published_at": "2026-12-16T16:00:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 45,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TVlQ0MGNjaHpPcEEyNFZmNHNHWVJKZENLcndVX1F4VEg1ajYyaGlucjVZMkZ5WWs0ZHhINDBlY2pHdUdCcVJGM0tQYVRCUG5reDhkV3pQa0Z0TDNqQlVvQi1rbno4ME0?oc=5",
+      "published_at": "2026-12-19T13:39:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "UKRAINE",
+      "score": 44,
       "tier": "C",
-      "query": "nato-ukraine"
+      "query": "ukraine-core"
     },
     {
-      "title": "На границе с Беларусью завершились трехсторонние переговоры между Украиной, США и рф: обсудили гуманитарные инициативы и дальнейшие обмены",
-      "summary": "На границе с Беларусью завершились трехсторонние переговоры между Украиной, США и рф: обсудили гуманитарные инициативы и дальнейшие обмены Rubryka",
-      "source": "Rubryka",
+      "title": "Украина переходит к новому этапу переговоров о вступлении в ЕС – Зеленский",
+      "summary": "Украина переходит к новому этапу переговоров о вступлении в ЕС – Зеленский Новини N",
+      "source": "Новини N",
       "sources": [
-        "Rubryka"
+        "Новини N"
       ],
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQWTlzZkl0SlNZajRQV0tVOUZrNDFEQnFpOWlpZFVNdUYzVGhDY2lBZTFhXzQwZTAta3NObnlLM2xBV1RlbEFKRGpyMDdwVUxFNi02MEZFUkJuZFJHZWx5Ql9UT3J4aUY2SWxfeENCck93VjJ6WEpvR2x2OWFHbGZiYU1OWWhlakVvWnZIQUFjRWlLZ2U5ZVNzVXI0bGN0Z21hODdtT1kwbHpkcEk0VHlFTjI2ODBvNnRiVHhmM1Q2a0xNY3BGZmhwOWRYMk1EZGRZSGd2MzRHMFROQU53VV94VUVnNGNYVHlhbi1ZbXRGVVZvZXNZaHU1RC14a1V6cVdD?oc=5",
-      "published_at": "2026-12-16T13:38:33Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGNLQVRPclk0TjZIUV8tMEtiT050aXJKeW5RdXdHWTF5R0xJZDRDOWt3aFBpR1RqNjhqTFl5NER0QkZXakNuTFNHMzRBdjVfLU9oV0FDMDMxcnp6ZEZjeVJBbUJMYktyZFo5UFhSY0l4MTFWbTczR1IzM1RJZXJBRFdiSmRCaS1rSGw2YW4yeW1sUDN4QzNZejFQczlydl9weC13OXNNVjY2QQ?oc=5",
+      "published_at": "2026-12-19T12:28:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WORLD",
-      "score": 45,
+      "score": 44,
       "tier": "C",
-      "query": "us-ukraine"
+      "query": "sanctions-diplomacy"
     },
     {
-      "title": "Трамп заявил, что Путина «очень оскорбили» требования Зеленского относительно Крыма и вступления Украины в НАТО",
-      "summary": "Трамп заявил, что Путина «очень оскорбили» требования Зеленского относительно Крыма и вступления Украины в НАТО Парламент.UA",
-      "source": "Парламент.UA",
+      "title": "Япония предоставит Украине $3,5 млрд на бюджет через Всемирный банк. Что известно о новой помощи",
+      "summary": "Япония предоставит Украине $3,5 млрд на бюджет через Всемирный банк. Что известно о новой помощи Forbes.ua",
+      "source": "Forbes.ua",
       "sources": [
-        "Парламент.UA"
+        "Forbes.ua"
       ],
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUFo4NzdfYTMtLThtYXczTW5IREppZEh5Um9NclhtU0Q2MEFkUGZ1N0hZeEF6YVlJcnhzTzVMbTJoXzMtdkR4bmJfTVhLY2tzUXRwZ3BzbWhfTjdpX1hnaEJENF9qVDdzSTByVmZYWGhKMFJmQXAzZ190bEJodDUxR1VTWUdKdmFyRzh4YVp5R0pad2RYVlJvUjZNWk1lcU51d3VkX28tYUdGS1JCUkJwX1c4RnZheW9MT1N0bzFXMEQxOFlDWWNVZHdWSm5YNnhrUTRObnpmVU3SAeABQVVfeXFMT3NLYVRSLW8zejhqWUxmbk1qU2NDczlSdGhzMFhxdWhzdUpkT1U1RXFfdVdNNG54VHBQcmcweUZ1UFZXV2dFZ21HMlBZVEdQZjNRY0htTUZYSE1ESWlOc2tOcWs0dXFuSWdvWXZ5SFZpX0FMVlRmZ1IxSHBvNHZVdFhKem00WmxwQTUzSjJiYVlfamZWSjhORVd0RGVnTjNIOUJDUWNEVmRzRHE4TmpVMFNQZ2ZuUG9pLU1CSWIwUEJDb29paHZfak9HVzhFNTZtVlRVTnJpRk05MzhwWGNHZGs?oc=5",
-      "published_at": "2026-12-16T06:44:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 45,
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYmtJZVhtYzVCOGZuUGtDMV9ucmEtN2ZYX0RsMElyYnpKRFNnOWFMN0cxcUFmV0J0UTRxZzIzZUx1MVYxWDJQS0l5Zm5sY2hGc2UzY0pFUGh3X004RkRnYlo2ZkxWbUdDNHBUWl9ST05HcjlGSTg1SVIxc1BpcVptOXRRZVpxbkdueHdaaXhLNDNoampheXNSRXlEaWZCMWx1MndMNXdhMF9IU3lTQ2xpcjZVYnFzdng4cW5abFR1UGItR1hKbVFxRWExQzJmYi1Ndl9B?oc=5",
+      "published_at": "2026-12-19T11:04:51Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "LIFE",
+      "score": 44,
       "tier": "C",
-      "query": "nato-ukraine"
+      "query": "ukraine-core"
+    },
+    {
+      "title": "Украина поможет Колумбии создать противодроновый щит",
+      "summary": "Украина поможет Колумбии создать противодроновый щит LIGA.net",
+      "source": "LIGA.net",
+      "sources": [
+        "LIGA.net"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT0t1NUxLcTBtVTQ3bGw1blRPaWprRlFEQ3d2T3R5RkdhQW13Ylhpb3lHRk9yM2E0SE5aRlZFVS1lenZNR2FWYkdjWkJha1NrN1QwZExhLUVmaE9IYVVWaE1JZ01RcUFFRDFMMDFXa2NQVjBrdzQxRzlncWxnTVY0WUZuVmFUMWFLSERkNGhJRl9GR3dq0gGaAUFVX3lxTE85Qm1SVVJ1em1EX2E2eFFjQUtPTWlXVHBJR1FKMG5LZHQ5Vzk5QWxBbk1rUnhNNmpFMFlveEx1dzdDb01OVGVtQ2FmbTdBYUJIVHNQWXFQQ2JHLWY0b0VqSW5UN1Fia3lONE5ocHBLTGxUSDh3dTlSMU1nTHJ0aE1DekhLMzBEbFp3SG4zQURtbUM5NG1meUhfMHc?oc=5",
+      "published_at": "2026-12-19T09:40:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WAR",
+      "score": 44,
+      "tier": "C",
+      "query": "ukraine-core"
+    },
+    {
+      "title": "Атталь в Киеве назвал возможное избрание Ле Пен президентом Франции катастрофой для Украины",
+      "summary": "Атталь в Киеве назвал возможное избрание Ле Пен президентом Франции катастрофой для Украины LIGA.net",
+      "source": "LIGA.net",
+      "sources": [
+        "LIGA.net"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeHRQWXROYXJnWjhDclhEOUpTa2FKNWtySmkycTRiaHNleS1WUVhJdzlsc1pHRWhHNzFUVF9HNUhvR2xTN0pYay1aSlFlVVlQakVNLWRmZXZfclk3MHRvR2Z6WUxwNlRwc2RUak1XYk5MTUhsbE5PUWR4TkJJNVZuZkZuczVfN3RTbTlsOEZISHZxV0NKSWEweDhfOGtKemQzcFFac1A5VEJUd0M0ZzVIS1J1cnNYUUNURDl5Nk9ZWlNoaEpt0gHKAUFVX3lxTE9BWjRFbF9URTBjUWdIVGNoNlpld0FYWkhVTXRDNjlVMG1GbEo0cGFUQnF5WTZnOHN4WGhydlR4cldYaUxzV2xuelRUVzZzel9FVGljaHNSUFdReENkOXVrZnhtbnRvZVJleTFiTzAwQ1Z1S2o0eVZxOEhIRWEtV19xZ0hkWGpCdXZxV21lNXRfRnBOYzlSMVZRS1NIRF9lbU9fWmpXZ01xNnFKcXAwTFdfVVduaDNvQVVRU2pDRmRxQjZLdzlubEwxZnc?oc=5",
+      "published_at": "2026-12-19T09:15:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "UKRAINE",
+      "score": 44,
+      "tier": "C",
+      "query": "ukraine-core"
+    },
+    {
+      "title": "Украина и Молдова приблизились к членству в ЕС: что дальше?",
+      "summary": "Украина и Молдова приблизились к членству в ЕС: что дальше? DW.com",
+      "source": "DW.com",
+      "sources": [
+        "DW.com"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT2p5cXl5WDFOYjBHcEpVSGRJbjlndHNsUWNKcVNmYWZxZmMxLXJQZy14MWNocExMT2JGMkYxUDh4YVdodDg5dXV6V0J5b3phRVEyWWJlZU9BTzRFYWotNXZVWHdSME5meGR4QmJSNkhCdm1sTVVOeHNSOTBibGdiS1lKR2dPRmNiU0NOczRvVEY0QdIBkgFBVV95cUxOYWdwRUFjam13VC1ad3c5bDI5MzBuem9jdXZQTXF2SG5Md3RxTEdnUGJCZFhwMDV4ZXJoWGxlbldZRGI1STNRdUhCWldlRkI4UWRHX01xcENaODRXVndIVEkzajVSM3NLUmtabUQ2ZzFUT2FKaUdYWUR5bTB1amxCYkN4LWZ6MGRsSF9QRlI2YjRkQQ?oc=5",
+      "published_at": "2026-12-19T06:26:28Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "UKRAINE",
+      "score": 44,
+      "tier": "C",
+      "query": "ukraine-core"
     },
     {
       "title": "РФ ударила по большому областному центру: возник пожар — горит транспорт",
@@ -2702,22 +2608,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWkVzaTl1QmdDNXAtNWhGTllNbWpKeTdHT1VTeHFHVHdRdTcxVjEyeG1GektJN2gzRmhtNWMzOWhZdjkzZUZ0VjJ4eGE1bjdVMjJSeEdMTXdNVlRZME1XbXNmSnptNGZPV244aTMxQjBGbWprazVHOFlIS0V2RXlqR0pHVEQyTkhDSkZyUWI5cUJ0NmxRZzFFd3QycUNMM2p0NUdHTzk3aHpZQ0Z2c2FHNHFpTW1vRmpzOFc4WFoxRkJCQ0d3Z1hjdUNSVE1ud0YteS1GNGhpOVXSAdABQVVfeXFMTzZHSnVJeWVnb0hNNVh4MC03R01sODNGNXcxYkc5REdLUG1KSTl2dktLbGR3WmQ3SERsb2hJR0gyWFZNb0ktWG40ZkxLR2pLeGR6YS1wUFhoWlR4MXpCRjRnWHZfTmdYVEppRnc1V0liVWRmZWFZMmN1SGVzSldsUFlBdlFWUzlmcTdLZVBFOXdXMkxGT1N5cWdYTFhBLUQyUFY1M3ItYkFpb1VjRVV4VkUxVXBkVkp2MWthckdLRWE0ZUVDQ0tldEs2eTNMYVppbQ?oc=5",
       "published_at": "2026-12-19T05:24:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
-      "category": "UKRAINE",
-      "score": 44,
-      "tier": "C",
-      "query": "ukraine-core"
-    },
-    {
-      "title": "Украина и Молдова приблизились к членству в ЕС: что дальше?",
-      "summary": "Украина и Молдова приблизились к членству в ЕС: что дальше? DW.com",
-      "source": "DW.com",
-      "sources": [
-        "DW.com"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT2p5cXl5WDFOYjBHcEpVSGRJbjlndHNsUWNKcVNmYWZxZmMxLXJQZy14MWNocExMT2JGMkYxUDh4YVdodDg5dXV6V0J5b3phRVEyWWJlZU9BTzRFYWotNXZVWHdSME5meGR4QmJSNkhCdm1sTVVOeHNSOTBibGdiS1lKR2dPRmNiU0NOczRvVEY0QdIBkgFBVV95cUxOYWdwRUFjam13VC1ad3c5bDI5MzBuem9jdXZQTXF2SG5Md3RxTEdnUGJCZFhwMDV4ZXJoWGxlbldZRGI1STNRdUhCWldlRkI4UWRHX01xcENaODRXVndIVEkzajVSM3NLUmtabUQ2ZzFUT2FKaUdYWUR5bTB1amxCYkN4LWZ6MGRsSF9QRlI2YjRkQQ?oc=5",
-      "published_at": "2026-12-18T19:16:48Z",
-      "last_seen_at": "2026-12-19T01:04:12Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "UKRAINE",
       "score": 44,
       "tier": "C",
@@ -2904,124 +2795,109 @@
       "query": "ukraine-war"
     },
     {
-      "title": "Трамп разгневан на Зеленского из-за ударов Украины по энергетике РФ, - The Wall Street Journal",
-      "summary": "Трамп разгневан на Зеленского из-за ударов Украины по энергетике РФ, - The Wall Street Journal Цензор.НЕТ",
-      "source": "Цензор.НЕТ",
+      "title": "Кабмин разрешил хранить до 300 тонн пестицидов в одном помещении: новые правила будут действовать до 2027 года",
+      "summary": "Кабмин разрешил хранить до 300 тонн пестицидов в одном помещении: новые правила будут действовать до 2027 года Судово-юридична газета",
+      "source": "Судово-юридична газета",
       "sources": [
-        "Цензор.НЕТ"
+        "Судово-юридична газета"
       ],
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbzhDZ3FyVFpIQ05YOU1oTnJkNDV5SzNhekptRDZ4QzkxaEpIeEpPLTB1aDBfVmczX0Fta084amRWRXhVZ2VreE5kNUpSUFV5Q2tCS2Itb3dUTzhDMDVTSmdvdWRrVWhTNWN1bnJycUwzTndNQUlacDZoSGZPWi1iXzVELTZNUVNETjJLcVpQRHNmaGFQTnFTQkEyU01hRjV1ZVh4ajNuZzdKYVBkeXFxbzJrOHVieHh6Y2otTDNEb195eE1P?oc=5",
-      "published_at": "2026-12-17T06:19:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WAR",
-      "score": 44,
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR3Viekk5SUl1Wm1vVks5S0Ztb0I2TDNUc3BwYnpzTXRNR0pxNmFCYl9fTDh5M1l1enU5enNSSVFWcF9iWUZKeGtZYWF1QmxGZ01XaUlzNmdXWmRDdlhoZ255aEdsSXVlYkpQTEhSMmRjRVBWc0RzTDNRSmlxMjFSclNQa2VTM0RfenhBN2ZkcXJCWXVQTFUyLXhVdlhpdUdmZVQ4WFJLN25jdTduRFdHbm5GV3FkWFprWTZtUjQwY1U2T1pXWnhfMzY2S2hrVnF1VVpvN0o1MnNvUzZIeDlJ?oc=5",
+      "published_at": "2026-12-19T12:11:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "UKRAINE",
+      "score": 43,
       "tier": "C",
-      "query": "ukraine-war"
+      "query": "ukraine-politics"
     },
     {
-      "title": "Украина и ЕС: Венгрия и Словакия разблокировали переговоры",
-      "summary": "Украина и ЕС: Венгрия и Словакия разблокировали переговоры Коментарі",
-      "source": "Коментарі",
+      "title": "РФ атаковала большой областной центр: занялись автомобили — есть погибший",
+      "summary": "РФ атаковала большой областной центр: занялись автомобили — есть погибший ТСН",
+      "source": "ТСН",
       "sources": [
-        "Коментарі"
+        "ТСН"
       ],
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaEM2dDdjQ1dwTlBzYmUwR2VtWXotaVNINkthUVU2bFdib29rZlY0eFVhZVNLdGExRy1FU0loTG1YR2Vrd09CbkxLd05oX0dLcUJDa0dUT2REYlFQbFVxNE9oOUsyU1JuSGVDcEhXTlIwTGNsN2I3azRGeHdUMnc4bGh1ZnlNLVFaeXlXM21XcDF1XzJ3WDJTMkZqRXBKM3EyS3JGVG12bVBvRkxNNkxyd0RLUENkcnNaVUtKbkZ0aEJaM2g4LXFQNXN4QjZDOV9k?oc=5",
-      "published_at": "2026-12-17T05:39:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 44,
-      "tier": "C",
-      "query": "sanctions-diplomacy"
-    },
-    {
-      "title": "Эстония выделяет 4,5 миллиона евро на восстановление железнодорожного транспорта Украины",
-      "summary": "Эстония выделяет 4,5 миллиона евро на восстановление железнодорожного транспорта Украины MY.UA",
-      "source": "MY.UA",
-      "sources": [
-        "MY.UA"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcmRLMFBzTDJHMTNaTE9DODhqVWdnN1MzZHBQTHJLNzhjQkZIdlc5M2xRYkhLNG9wa2dFSWNJbEFfZ2M0cjBlSjdtQl80eHRBOUdPWkJNRVpCenY5cUptbTdWRTh4X2tBUldlWGZVOVg4eVBXaGlwUHg0bHFRVm9LTEprZjB3NW81RE14dWRTb3BDUVJPRkNfTmQwTkpDdWE5RzZkVVVPdFRSeXZGSjlSUHJ2VDBoc1hYWW9DZVlYQ0dhdGZod2xURdIBzgFBVV95cUxPRld3ejhQZ2kycjV1YmlfTU1fNWJabDRkaXFaM0VZa0ZNa1U1UDlSR2lfaXE4UXBKRVlfTlA2NTNpOElNTzZpb2lsN1RjX3JreGVJalNma3pJVXpSYy1RSS1rb3hEU05Od2EyZUNRZV9MOG9tcUJYVnAwRkVHbkloZS03TXBYSnA4OWF1NXVDYy1qdmRRQzRTU2FEQW1rcm40RnRubi1HdTYxLXpWeDA2NzdxZGt2OVhnWWlEbzhTMFFia0J2VzZWaWxvSzkwQQ?oc=5",
-      "published_at": "2026-12-16T23:08:29Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "LIFE",
-      "score": 44,
-      "tier": "C",
-      "query": "ukraine-economy"
-    },
-    {
-      "title": "Лидеры ЕС рассчитывают, что остальные переговорные кластеры с Украиной будут открыты до конца года – итоги саммита",
-      "summary": "Лидеры ЕС рассчитывают, что остальные переговорные кластеры с Украиной будут открыты до конца года – итоги саммита Інтерфакс-Україна",
-      "source": "Інтерфакс-Україна",
-      "sources": [
-        "Інтерфакс-Україна"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80UThhLXVxR05QcEdMdXNUdW1POUZqQjBBc0lCNFFzd2x2bDZUMjNpcEdvaTdycFdueWpyVk51VTR4WUdtaTlPVXNULVRQdXFISUVadTN1NTNBbGpSUjZwU2RR0gFnQVVfeXFMUGhJQXhvVnlVZllDcU80WFlQMFpjRlRVNktYQUNWcG9LY3RkV211TlNMQTFTLWJGMXBKdkNteUZKcXhJQVVZX1JNR0pfUlhaT2pGcjJvemZSY0dWY2NTQmk0dlVCakx4Zw?oc=5",
-      "published_at": "2026-12-16T22:53:32Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "LIFE",
-      "score": 44,
-      "tier": "C",
-      "query": "ukraine-economy"
-    },
-    {
-      "title": "Россияне нанесли удар по Запорожью: среди 23 пострадавших — двое детей",
-      "summary": "Россияне нанесли удар по Запорожью: среди 23 пострадавших — двое детей Українська правда",
-      "source": "Українська правда",
-      "sources": [
-        "Українська правда"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYjN4U0tiYy1PMGplTHB0bHh4OFlpTGZ1dXppWWJpWUdZbG44bGsxTjBzZVpaTVlLRHFiWWFsemdjZ042SFllOVg5TERfaWxsSmhqS3hwWW9mVGRtdTBfNjl6NFHSAXBBVV95cUxNUDJtNWdsblg2Y1k0aDNZV2tLc3VxYzdzSmt3WlRXYkl0MTlzZXk3UlZhbVk2ODREUDJtbVBEbkZhM2NadDYxV3M0TDUwbG02VjE5dUI3ZzVnYWJ4TXlucjV2dEszR2JlX0ljUjkxOVFo?oc=5",
-      "published_at": "2026-12-16T22:10:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2NQa19UdWlzRVVpeG5yR1VjQ05sYUxfeVFOaWZfYzZKdWtjR0d5T0pGbUVsU0IxV0VvUmJLZnVTQVNUV1plYVB6U0NFclBvQUdlT1ItSzVBV0ZCaUpaWm9HNWp2VlZkNjQ0MkNOel9VQXFBYXRhUl9ja3BZaWR2dlc5VElmd1d0TWFqZWRjM2VIcFhKUFBOMkxfeHJHSnRPMEZqWi1xaHNpdHV4S1p0SdIBtgFBVV95cUxNUG9RNmZOY2ZFTm0tSXZLajVxVGZzblgzZ0JFaDdHTHg4NzFsLWNGeHgzc09UOWc5X3lmQXJYQktpNjJnUlZnR09nX21zSThQX1NMZU5DMk1zU1JBTzdHbmZlUVowZDZtcGpaZ1pkekhKdE1adk8wT1c5Y2xnQVA5em9SWWVnOEZaSXg1ZWRoN3N0YzNrWkRDYzNXZHhMaTdwMGRBMXVsbXlOSkN6aVJEdDZ3V3Rtdw?oc=5",
+      "published_at": "2026-12-19T11:53:17Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "REGIONS",
-      "score": 44,
+      "score": 43,
       "tier": "C",
       "query": "ukraine-regions"
     },
     {
-      "title": "Атаки ВСУ на НПЗ в РФ: цели ударов и их последствия",
-      "summary": "Атаки ВСУ на НПЗ в РФ: цели ударов и их последствия DW.com",
+      "title": "В Черном море дроны атаковали три торговых судна: два направлялись в Украину…",
+      "summary": "В Черном море дроны атаковали три торговых судна: два направлялись в Украину… Delo.ua",
+      "source": "Delo.ua",
+      "sources": [
+        "Delo.ua"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVm9YYnk4eW4xdUE0YjdfdE5TblBmUTc3ZHdLZ0pRZTg4XzBNTkNILUVFRkxIRDFueXhpQU9OWnJDM1B0eHVRNzdrdVBDcG9wcDlrWmdEOUlSUW5nN1R3V2dYN1NKZG5KZm9jQlpCblk5bGdCckpla2lma2xqX3RONm00bFFCRjFGTlAyRzZlTmtFdmdNMGFUTkdOc0dQR1Q3NUJ5RjdGYWR0THc?oc=5",
+      "published_at": "2026-12-19T10:01:22Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WAR",
+      "score": 43,
+      "tier": "C",
+      "query": "ukraine-war"
+    },
+    {
+      "title": "Украина: в Запорожье и Черкассах при ударах погибли два человека",
+      "summary": "Украина: в Запорожье и Черкассах при ударах погибли два человека Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "sources": [
+        "Anadolu Ajansı"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxQeGtuTEYzM1FELUJRYmNPQ3oxUlBUQzNkS09FUDBIRVEwbXBQQnBpa0pHaE1VOXl5TUUxRTJiN25xNnJVLXhRQzJFejF0Y3VWcHRydjF3ZmlVeHdSUUtZV1hlREJmc1E4TTRyM29YZ09UeW93Z3RRWjdRMEJURmtQWGZYOXZKOENJdHBPNEgyNXdSb1pSeUpxVXlhMGVvVWQ2NGRMQmlTWm9XOWVya0I0bWhxM0JNSjhxYlJScWFzNmFVV0M4VXEzY0dDaGhoZXRQeVNqd2FlUEplNU9KMDB2NHliZ0YzQ2loRVlWTjgyTVpqVFlBNl9Sb3ZxUHdjelJpRVZBS3VGdUFEb0swbEVaaENWWEZuUHg3ZDMybUFwSnJVTVpWMWFkWkg2WGlsMDUwZXRzSWJsOU4zRDR5Z2hWdmxwRkZvWkVUZXZIeWRQd1NEUkhndUdVZ2QtVFhFSGxWU1Q4dThMODlwcUVGX3JOT0c1cW5WVnBTYTlKcF9iMG1sTUxrUkQ2MmNSYk1MQXBNUWNrMUhrMjdXLWgwWmVDc2VWR0V5Tm9lejRSd25lZ1FoRU54N09EcU9yOGZFd0xBcFlGM0pMOHBFLWN3SlNBaXVwQVJqSHlielphTElxSTBmWXlFajFnV0lieDVPaXJPSnE5Z0pLM3JOcTc2dVU4MVplYzFZZlRDcVVES3JzT190YTAxbURrdkdjbnN5UQ?oc=5",
+      "published_at": "2026-12-19T09:56:34Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "REGIONS",
+      "score": 43,
+      "tier": "C",
+      "query": "ukraine-core"
+    },
+    {
+      "title": "По меньшей мере два человека убиты, 18 ранены в результате российских ударов по Украине",
+      "summary": "По меньшей мере два человека убиты, 18 ранены в результате российских ударов по Украине Настоящее Время",
+      "source": "Настоящее Время",
+      "sources": [
+        "Настоящее Время"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZUczUTM4SGtTUXBBVDFoZ0NlOFBuTDI2MDMwRE1kMmdsNHhLMzZDQ3FTSnh6TUJhUVp4UGg5My1fNEVDcUdxVURnc0hvMzBqYjNzeVZ2NWlEdWR6VVVydGRUaERqZUp4WlM0bENnQnh3LVFNOEphWjl1UDEtaEVVOXBR0gGEAUFVX3lxTE40MU9CSi00bDZuU3RQZWVlNTFqblBFNWQydjJ2bzg5b3d0UExSeUh3UjhzWE9MYksyallnWHpqYjl4aERNSWdvMG5jbFY3VlRfNGhBX0dSeURQOHA3aGJTMUtRV2tJSnozeThZd1F3WWxObGwyZHdjT2VxaHp6MWVNVWJBSQ?oc=5",
+      "published_at": "2026-12-19T08:26:13Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WAR",
+      "score": 43,
+      "tier": "C",
+      "query": "ukraine-war"
+    },
+    {
+      "title": "Летела баллистика и дроны: Воздушные силы раскрыли детали ночной атаки россиян",
+      "summary": "Летела баллистика и дроны: Воздушные силы раскрыли детали ночной атаки россиян УНИАН",
+      "source": "УНИАН",
+      "sources": [
+        "УНИАН"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNelpOeGhlNnBxR1FBQ2pIV0xBZFlYQl83VTRLanFRN09nNGdEZVp1SDZSeEh3eXAtOGlwcERzUGlDWnhfNTNRa3VHNzR0TUFkWFJSSHpHTEtQUndoMWlGUnRCSzZjWjNQYzkzSzRwSnBwdTVNYkl6RTNXdXNSeWpKeGJuY2JTb294Q0Z3ZW9zc3JtWGhXWUVVRm5OakFyUnNEcWhRazBaal_SAeABQVVfeXFMTUlURk1ZOXlwcm9qWkFpX2hPaloyS01BVXZRS1ZLeXhWQlVTSFcyWUk1SUQzR1pRa0I2RGg0X1FnUEpvWkc3Q0ZfMXhhVHljdmJ1MG4zNEdSM01TWk45Ymd4bmZrME80MlZZbWs5dU02dXdrYUx3VDR6dEZNS0RYajl3Ym9RalN0dkxidHkyOWRkeGgtblBTWGtOMzRxcWx5MkQxYnpuWnZ3cTlDekdFN3ViMXBnUXJPVHZtTmRwdkRDRk9UQlk2VUJ3WlhLT2tsbkNvTGlpUUdLY1hyaEFGQTA?oc=5",
+      "published_at": "2026-12-19T06:26:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WAR",
+      "score": 43,
+      "tier": "C",
+      "query": "ukraine-war"
+    },
+    {
+      "title": "Зеленский предложил перемирие на все зимние праздники и обсудил с Трампом его продление",
+      "summary": "Зеленский предложил перемирие на все зимние праздники и обсудил с Трампом его продление DW.com",
       "source": "DW.com",
       "sources": [
         "DW.com"
       ],
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTN2OEVDd003bDEyaUd2X3FuZGRnOE03NkV4bkl2XzVHczNUeHkzSzlsMERGUXFNZXNydDRldmp3Z2VLNjRfaEFCYTBiWVdOcUFSN1pZcmMxcHI5TzRDWkVPRUh2RTVRbXNrNkt2NThxdFdPUDY3dlJTNHNDcXRlb3I0ZXJJVE5JZk5uZFk5V2Q?oc=5",
-      "published_at": "2026-12-16T17:50:22Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WAR",
-      "score": 44,
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTU1hOGtTcDNpUjlpSjFad1QwZDctVEpyeVduZ1M3cDhVVGFtN0lyRlkwVXhkZlBLaGZKZ1BwaHlMQS1ZTHdXcXM0RC10WG1LVkM3V05HMG54QThBWXZUVHQwRlFZNFE5QXVybldqSjBmUm5oUkJ2ejZfU0ZLeFJkUWFjQU1NcldaNmx5OGlsQVNTRUR1elJvdHg3ZzbSAZwBQVVfeXFMT2pfYXFjb2NGODAwa2tueEJhUlEyS3hYQy1TN1dzREsydDVzanhOUG9mUlJBNlA0QkxhMGhkRlBLdnY1T0hQcDQyU29pNUVEckdySVZoUWNCN1NRVThoUW44bHpkcTEyNnhUX181c01EaW9qVUtaU2NDWmNrVHJMQWFRMkt5WVdNaHFwQlIyMlRaU2w1SHYwVXdQV1Bf?oc=5",
+      "published_at": "2026-12-19T04:48:42Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WORLD",
+      "score": 43,
       "tier": "C",
-      "query": "osint"
-    },
-    {
-      "title": "ЕС ужесточает требования к Украине: от каких реформ будут зависеть миллиарды евро помощи в 2027 году",
-      "summary": "ЕС ужесточает требования к Украине: от каких реформ будут зависеть миллиарды евро помощи в 2027 году Мінфін",
-      "source": "Мінфін",
-      "sources": [
-        "Мінфін"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JZURtMFJsbGlNTk1BZHluY3VVVHFXbTgxeEw1NmNJTUYxSmt2ckhOcklrT3VoRHhZeUpaZ1RyUUk1NDBMT0NpV2hDd3BYM29rdGlNVHB30gFbQVVfeXFMTWQwd2hLTmlBbno2cXlHOGwzMlBlZGhyOU9oajc2Y21zR0RrSUc0RkMxUU40eGktTHNmSTIyOGFiT1J5aFVtbjZKNmpXbFpFSTZGTHZobnlGeHlySQ?oc=5",
-      "published_at": "2026-12-16T16:32:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "LIFE",
-      "score": 44,
-      "tier": "C",
-      "query": "ukraine-core"
-    },
-    {
-      "title": "Соглашение по недрам: какие проекты Американско-украинского фонда восстановления стартовали, а какие буксуют — разбор NV Бизнес",
-      "summary": "Соглашение по недрам: какие проекты Американско-украинского фонда восстановления стартовали, а какие буксуют — разбор NV Бизнес NV Бизнес",
-      "source": "NV Бизнес",
-      "sources": [
-        "NV Бизнес"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWnduOXZ5WVN0NjJTNkd4TGpKRUUyM2RfbVZCNERmWTR1d3NKX3ltcDY5SklncGhRNTF1OGVzTTRjTFdUQzFTMXZxRDJxRHcwRGNTV3BsZXF5VDQzQmZxdmo4dXFCbDYtYmhmbTJlaTRqT1ZHLWNqQ2tYdFN5MnR2a2tLd05MaVRyMnU1Y256Snk3VE9vaFp5TVMtQlVVRFhYS3VKeDdmUEt1QUlOQ2xMNDJSMWE4SnpONTRiM2lmbG1xNncwYWhCV09idk9pdW_SAcoBQVVfeXFMTVlYY0Y0ZjM0OVNjcXdhUlRZSXBOM1IzTTlaRmRrc2NWRmtEZUxyUGk5YlJWSUk0dUJoZXRGbmpSTXE5RjMwX0xLMmQyS3k2WS15bXZBb3pQNUlMcG1yYklMckdLQnEyaDBnYmhFb1dock1LMWhBNmFXcFM1a0ZZNG1feXVZdHE0Sm5NUzB5djFCWEUwb0RnYUpOcVN2M1hmSFF6b0haM2g0V0VVSFdVTXBJNWZkeURqMndOaHpHd296R3NfMzdGR01qZw?oc=5",
-      "published_at": "2026-12-16T04:50:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "LIFE",
-      "score": 44,
-      "tier": "C",
-      "query": "ukraine-core"
+      "query": "ukraine-politics"
     },
     {
       "title": "С чем связано то, что Россия усилила обстрелы Запорожья? \"Удары объясняются невозможностью захватить город военным путем\"",
@@ -3082,21 +2958,6 @@
       "score": 43,
       "tier": "C",
       "query": "ukraine-core"
-    },
-    {
-      "title": "Зеленский предложил перемирие на все зимние праздники и обсудил с Трампом его продление",
-      "summary": "Зеленский предложил перемирие на все зимние праздники и обсудил с Трампом его продление DW.com",
-      "source": "DW.com",
-      "sources": [
-        "DW.com"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTU1hOGtTcDNpUjlpSjFad1QwZDctVEpyeVduZ1M3cDhVVGFtN0lyRlkwVXhkZlBLaGZKZ1BwaHlMQS1ZTHdXcXM0RC10WG1LVkM3V05HMG54QThBWXZUVHQwRlFZNFE5QXVybldqSjBmUm5oUkJ2ejZfU0ZLeFJkUWFjQU1NcldaNmx5OGlsQVNTRUR1elJvdHg3ZzbSAZwBQVVfeXFMT2pfYXFjb2NGODAwa2tueEJhUlEyS3hYQy1TN1dzREsydDVzanhOUG9mUlJBNlA0QkxhMGhkRlBLdnY1T0hQcDQyU29pNUVEckdySVZoUWNCN1NRVThoUW44bHpkcTEyNnhUX181c01EaW9qVUtaU2NDWmNrVHJMQWFRMkt5WVdNaHFwQlIyMlRaU2w1SHYwVXdQV1Bf?oc=5",
-      "published_at": "2026-12-18T17:47:25Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
-      "category": "UKRAINE",
-      "score": 43,
-      "tier": "C",
-      "query": "ukraine-politics"
     },
     {
       "title": "В территориальных водах Румынии дроновой атаке подвергся танкер, шедший в Украину, он загорелся — СМИ",
@@ -3354,21 +3215,6 @@
       "query": "ukraine-politics"
     },
     {
-      "title": "ГСЧС показала кадры по масштабному пожару после ракетных ударов в Харькове: кадры с места",
-      "summary": "ГСЧС показала кадры по масштабному пожару после ракетных ударов в Харькове: кадры с места dumka.media",
-      "source": "dumka.media",
-      "sources": [
-        "dumka.media"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNalg0cGpSZ0tKNmhkc2FzZzR6c0NZTTJSSDVCaWVOWV95X2Y2dTZzTDRZc3hncnBHZDJkR0ZINUtqcmhVXzUwSGZScFhVT2RQZHJlQnhRN05IMnhXazE3dE54VjdoX1ljMnJFUWpfY1dGQ045dGJFYUJVN1ZyRDNsbE1WdEF4czlobE5seHdocTJMU2VXWFFPRlpnR245eWVMaFRpdmpJcU4zS3ZSLXpUV0E2X0tFYmpIa00ybU5PczVJSnEtRHlwaQ?oc=5",
-      "published_at": "2026-12-17T06:07:27Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WAR",
-      "score": 43,
-      "tier": "C",
-      "query": "ukraine-regions"
-    },
-    {
       "title": "Блэкаут на Украине и эвакуация у Днепра: как складывается обстановка в зоне СВО",
       "summary": "Блэкаут на Украине и эвакуация у Днепра: как складывается обстановка в зоне СВО EADaily",
       "source": "EADaily",
@@ -3382,21 +3228,6 @@
       "score": 43,
       "tier": "C",
       "query": "ukraine-regions"
-    },
-    {
-      "title": "В Конгрессе США предложили Путину отдать шесть регионов России под контроль миротворцев",
-      "summary": "В Конгрессе США предложили Путину отдать шесть регионов России под контроль миротворцев LIGA.net",
-      "source": "LIGA.net",
-      "sources": [
-        "LIGA.net"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWERhajExYnhvUk5ZOWhDS3dhbVBHY2dXdHhwZVp6WU9CSzJQODdOVTJobWNtVm1CbktKZE5ScEw2SlRYRXBZZ21MZXhZTDRoYzFfbFVjWnBkY3FLT0tZUW9DcHJVQWhlMkRncFpla2JRMGw3SHdmUW9iWE1raTRIVkw4a3Ewblc1WVlGSXcyR2NLSmVhZGZDZE5UdFBXRjRjOXAxbktrQUJrM2hzQ3c4eVFHSzV0c3ZSWU1z0gHAAUFVX3lxTE44d1pTVEl5M2hRWENqQkc4QVBQWEpUdFBDcDh4NG9INk1yZDJFNnF5eEJSUzFMRWJXVDdGc3Q2WllfNm51S01JdzRXc05xU2NBVkF1aHBYSUtlSUszWnlwVUNZazBIUzRQXzB2X211dzgycEtFYklZUXVjY1ZwUEc4dUVXeXc0VUNVVlNjdi1iV3dFaUpNQTFVOWIweG5hUkxHQ2hNSEY0VndNb2wtVTNxM2tnaHRfVnAwRTlPN2Z5bg?oc=5",
-      "published_at": "2026-12-17T04:57:31Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 43,
-      "tier": "C",
-      "query": "ukraine-core"
     },
     {
       "title": "В Запорожье десятки раненых, в том числе дети: что известно о последствиях ночной атаки РФ",
@@ -3414,34 +3245,49 @@
       "query": "ukraine-regions"
     },
     {
-      "title": "В российской ракете в Сумской области обнаружили ядерный материал",
-      "summary": "В российской ракете в Сумской области обнаружили ядерный материал Дзеркало тижня",
-      "source": "Дзеркало тижня",
+      "title": "Пострадавшие и разрушения, горели грузовики: Россия ударила несколькими волнами по регионам Украины (ФОТО)",
+      "summary": "Пострадавшие и разрушения, горели грузовики: Россия ударила несколькими волнами по регионам Украины (ФОТО) uatv.ua",
+      "source": "uatv.ua",
       "sources": [
-        "Дзеркало тижня"
+        "uatv.ua"
       ],
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRXdMT2dBVURLYkpjWXh6eXVPSDdrZTVyZWY4YlhEX1pvTHZ3RXo1OFFXNWFrRUJLTVQ5YV8zOXRPQ1FYV0cxUGlzNE9HSXV1M1YtNzd1Um1xeEttclp5Tmw5bEFlYWkyNjVCM25HN1JpZy1QX2tFSmZYaFpZRTVOMWJjWnZNVWlXcnpZRDYxd1J1Znc0?oc=5",
-      "published_at": "2026-12-16T18:50:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV0Y0XzZnM2lDWlZJT193UDlwMmpmY0NtMDdhS0hHNVhBNzZrVW85dHFXN0ozSjVBa2ZkSzNLY1c2THRQd3VkNU9VS1hsdXZISkxKQ1JjSlNGRTZOOWhwd0pkSXo3OXlXcVZuYW9EYlBLanlqU2FjSU1ZVGxSdGJrUEdQbTVSX2hFa1p5TGt2ckpTZG0wV3h1RDVGTG1HeDVMSHkzMDR0NnItbHdod2JMN0xqalpXdzZwSjh0UGJEOA?oc=5",
+      "published_at": "2026-12-19T12:53:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WAR",
-      "score": 43,
+      "score": 42,
       "tier": "C",
       "query": "ukraine-war"
     },
     {
-      "title": "Согласится ли Киев на нынешнюю линию фронта: условия Зеленского для перемирия",
-      "summary": "Согласится ли Киев на нынешнюю линию фронта: условия Зеленского для перемирия Дзеркало тижня",
-      "source": "Дзеркало тижня",
+      "title": "Взрывы на сербском заводе Prva Iskra: новый вызов безопасности оборонной промышленности Европы?",
+      "summary": "Взрывы на сербском заводе Prva Iskra: новый вызов безопасности оборонной промышленности Европы? OBOZ.UA",
+      "source": "OBOZ.UA",
       "sources": [
-        "Дзеркало тижня"
+        "OBOZ.UA"
       ],
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnpLYlZfTlY0Tko2UXB1ZXNUZGFwRWg0OUs5dDItSGxGNmxzQlg0d3ZFTFhEQ1lHZ0xPNEh4RVdvOG5iazhnalMzeHRmblVVT3RVc21kOHJFX3c4VnlLVFJHVndNTEtxaVVKOG96RnFIWTdFc1oyS3U5MVBjTXJZd1VLWjdzeGZZNFV4UlpjNk9NQU9rQ0ttcmtZbFdDcW1TUTJWU3RNSnZwcjhFQ3EwZDl3?oc=5",
-      "published_at": "2026-12-16T14:46:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WAR",
-      "score": 43,
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPangyX1RkNU1RTURqOHRnN0FNZXpiVnkwdnVTSzJ6VmdQZUNpNjZTQVlBa19ZSDBVenVMV2xOMDIyUHJwejY4bnZVNktOUG45LThOdVptS2NiZGFFNS1ZNG55MHRxWGlpbGhOcFFvUURpck85bEM5ZVFoam1HMHo4UTJHdElEdkRmWjlOZjVwS29CYmJmZkw0aWJfb2trM01VeHRObXZybmhPdjRyaEQ0U0habTBDckxVZk1Tb0s5QVJLWHBrWGVOOHQzQTJSVUtKaFFsXzRJTi16T0hhQWlfVWpZZjNVLTk3RXNGQ2xuRWF0TEhReDYyRTln0gH-AUFVX3lxTE5GVTlmT3VSZm9wU1RVMXFYeG5TRU8waS00dUtpNURnM2NreXZkdU1YamozZUp6eXF3T2Z1UWZmZHpZWWJ1cXlTcDdWYjRJOFpPYVJ4aWMzRTYwUHBQVFoxV29jVVJienBlcFE3UVYyUnp3b25IUlowLU54NzFhWi1TT1lDZDhPdjRwMWpEMDA4MlNxZVZweEx0Qnl1X2Zlb1oyYzduUjIwNk56UHlOZXpMLU4tal8zZFJEQTRzLVZ6RS1OdEV3dFBoejE4TVRvbmZJeFg3R044c3dKWmlpUmhHeVNnVXU5ZGZhOGJ2VzA5UjN3VnVFbDhkMnJaZGFn?oc=5",
+      "published_at": "2026-12-19T11:05:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "TECH",
+      "score": 42,
       "tier": "C",
-      "query": "ukraine-core"
+      "query": "miltech"
+    },
+    {
+      "title": "На российской авиабазе \"Приморско-Ахтарск\" горит пожар после атаки дронов: спутниковые фото",
+      "summary": "На российской авиабазе \"Приморско-Ахтарск\" горит пожар после атаки дронов: спутниковые фото OBOZ.UA",
+      "source": "OBOZ.UA",
+      "sources": [
+        "OBOZ.UA"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM19wQ3hMdjFaLVdfMWE3MFVIblhzaW5jVE9PVy1rWlNLcVBwTlpCcm9zVHdDYXdiQTROanNZdFJhSjVzQkp5T2QxNVZaOHN0QUtlVTM5bHZySVNDSDA3RzFYMDhVdzFjcjN4WnBnMDhnT1d2bjZoVWRpQ3RQYURQZnRyV0JTbEN4NG5RMW53V1FzTG9BTnpJWkdCNF9EZVBIMzhwdXJ3Tno2bmVEaHpUOUVoMGFwdGEyUlNyTHc1X1lNRS1XWkNhSVRYVU01N3BUcnljN3ZMTG9GMGlrdXo3QzhCRDBkVE9ORmNMS1dzUEjSAfQBQVVfeXFMTjAwMUdzUlIwWWVlWGxnS3FVVkNrd0hGR1pzZ2tqU0ZfWXlENXlycEd6Ynk1ZlNOOGFWay1KX1JOdXZXaGtLTTBxRTk4V1Q2MFJYVmVRZkdmYzhSQlpxTTVLY1EtakM2NG1YMDh6aU1ocEtzMVllNTltc1JndGZpOWtVazJSVlRYR3FhNzgxOGRmRXBGbWpOTDJfVWc2VVBGVVdaMFNYLXVMcWdOSGhqT3FFZTgxQ3p5Q0hIVm5VSkVnaEg2VjA3SXQxSmNGQlpKdjVrNmlvbHN3U0NHRzZOOTBLOGtiTEZEUHlEcFRHaDhyT053cQ?oc=5",
+      "published_at": "2026-12-19T09:04:20Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WAR",
+      "score": 42,
+      "tier": "C",
+      "query": "osint"
     },
     {
       "title": "Россияне атакуют Харьков шахедами: в городе зафиксировано как минимум четыре попадания",
@@ -3594,19 +3440,49 @@
       "query": "ukraine-war"
     },
     {
-      "title": "В Беларуси прошли четырехсторонние переговоры о дальнейшем обмене пленными",
-      "summary": "В Беларуси прошли четырехсторонние переговоры о дальнейшем обмене пленными Українська правда",
-      "source": "Українська правда",
+      "title": "Доля переработанной продукции в агроэкспорте Украины растет 5 лет подряд",
+      "summary": "Доля переработанной продукции в агроэкспорте Украины растет 5 лет подряд AgroPortal.ua",
+      "source": "AgroPortal.ua",
       "sources": [
-        "Українська правда"
+        "AgroPortal.ua"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fYlVnRGlYUS1FLVptemJiX3I2VWxmNUFoYXBzT0lIV2laTkZPSE5lQ1BVSEt0bFdQVlJsajdkdk54aDFLdW5UWGEzNE4tVENVTXhTd19lWXI3UUdDaW1oUUk5b2_SAXBBVV95cUxOd2lDbGw0dlBNZWRGOFNIVHhqNThicy1FRVEzU0M3YVNPZUFJa0NGdUhkNGMtbFp4Yng2TDl3SUVsd0dfbmRUU1FxYmNuUlZ0ZW5ydU42cHVJVUZiV0tmZEp4N18zR2VjMF8zUW1hcUFf?oc=5",
-      "published_at": "2026-12-16T12:30:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 42,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOazhPQjdFWVhvYk01dDkwRHg4d01POE1VSXlxS2owRTBZWjVwVzh2ZTFQTHdZVUVSNzlfT19NdHppOG9IWVlXS2EyOExBVFR5NlZsNXBHWUgzZ2FyY0hsOEJjVU45cnBqbUZTREh1UDhlSnFmT2hvRU9GTDIxUjVVLUVhb3JiWENvRG8wT0xjMUNqUmlPSV9aX0hFMzJ6cEZCQ29PN3NCaWZFblM2R3AzMTU0eks5OGV3NFE?oc=5",
+      "published_at": "2026-12-19T12:35:25Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "LIFE",
+      "score": 41,
       "tier": "C",
-      "query": "us-ukraine"
+      "query": "ukraine-core"
+    },
+    {
+      "title": "Россияне начали бояться собственной войны: как ядерные угрозы Кремля открывают путь к коллапсу энергетики России",
+      "summary": "Россияне начали бояться собственной войны: как ядерные угрозы Кремля открывают путь к коллапсу энергетики России 24 Канал",
+      "source": "24 Канал",
+      "sources": [
+        "24 Канал"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjNDSWdMOUd2dVpvaWc1RUs1eHNDMGZpRm5kZ2M5WG9DZXkyVDhLY0N1M1Z6d3BtSnV1UXY4bnNTVzVsUWNPMVlScVFTaHRIVElGUWVMWUJrNGM0S0RickVVaUsxNUU3X2hUQlJGbjVVeDB2Uk83QXlsYjJ1cjgyTVBUazlzR0RRX2RGbm1XaVFOYmPSAZgBQVVfeXFMUGRkWERhdWlsNEdDSHJYRTFzaGQtSWs0ZzNvQ2k1cDhMR0NaNzdfTmFrTUVWMWFwRzlXODVoMGp5NHUxYzVFWmNUa21ZRHk1dG0wbHhHREVEc253YTFUcXgyMlltMGw0OHZ4aUtNQzlxQ29fekF5MHYwcEpJOUN0Yl94ajNkNTJveGh6YmU3RVRHcDBHZXRHc1E?oc=5",
+      "published_at": "2026-12-19T12:00:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "LIFE",
+      "score": 41,
+      "tier": "C",
+      "query": "ukraine-economy"
+    },
+    {
+      "title": "Ночная и утренняя атака: повреждены энергетические объекты, порты и жилые дома",
+      "summary": "Ночная и утренняя атака: повреждены энергетические объекты, порты и жилые дома StopCor - информационный портал",
+      "source": "StopCor - информационный портал",
+      "sources": [
+        "StopCor - информационный портал"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUk5GSEd5eGFEb1dHM1EybjN3SElUd0lMLWVqUF9CejNtOGlEejRBQS1FbTAzYkpEVHRmdTZua29ZS052bDc5MmF1X2ZkdlZNY0dXX3dzZ084WUVrV3Z5UkxnSzlBYUVMLTBQZm1pOWZlYW1fekgzUnBGSGhCcFlMMF81NGNtaVZpYXEyN2IyamdRVFlYVVVrWjF1WllTV19IQ3FyT2Nlc04xQ3Y2ZkxHeGs4Q1lScGhNdzd5dl9MMDJjdFMwOFJVWGNqbWRCUmFtRlJVSTJTdS1VdnPSAd8BQVVfeXFMTzc1UjF6WWN2X3ItdG50cVh5bnRjWUV5X3FadTZBMFlJazg4dGg2c0ZaWW16SjAyZTB5RWJOb2NSNFAxbURoNEViS254RHVIcWEwRUt2ZkEtMlBBRVdwUWt4cVk5bDAwMEZ4aEdHd003c1lTanE0aVdVLXJycnVMZmpEWTdNQWtGX1ZNeHRHSWhOZVVkZDFvckpWbWJvb1EwcWF5UGRfNkZiRGpkM19UalVxZzNJdmZQZkwwOHhIa3VRd2FlUmpFdlV5ay0taXREcERTSjhLOTRqeW93TE1KWQ?oc=5",
+      "published_at": "2026-12-19T10:17:31Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "LIFE",
+      "score": 41,
+      "tier": "C",
+      "query": "ukraine-life"
     },
     {
       "title": "Восстановление откладывается: экономисты пересмотрели прогноз для Украины",
@@ -3617,8 +3493,8 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTTJvaTM2d1JVWkc5SXhQMlN5SkNQMjRsZy1wRGdRNTdHMEp2Mmp4M0JWNm5WQS1McmIyZEthQS1MaXFFWlZJYm5yRU5sTF9PQmdQeGM0VVdVbnhkR29FdncwdUxqelBhOUp4M3JKS1ZlbFhQVWFKbmpXNFNfUXhna2dkQVF0alNmSlpiWTFTb01PSzAtUzdYS0pxQUpUOWo2OW92YjBydU_SAbQBQVVfeXFMTlhzN0ppSU5KVWFzQmZqd3dmQ2ZQLWFlT3BuM1FRYW95T1ZCR19tWGlvSmY0OVRucE5Vb1lWMzAzLUwwTmJ2M2R4ZzBjUGJJNkdmN25sNmkxVFVreVI5RFJ1VFAzTlBaZ1pERTBCOGg2aWhEUjhFWlZ1UF9OeElhOFF3akJ6TUNCZk5sZkxFWFVjRGFhYUZLTkVBTTlOXzV4T3JLallta2Y5UkdtX2FvR3dqWEVF?oc=5",
       "published_at": "2026-12-18T17:25:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
-      "category": "LIFE",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "UKRAINE",
       "score": 41,
       "tier": "C",
       "query": "ukraine-core"
@@ -3662,7 +3538,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd21Hb0RtdDRTOWN6NlZ0VGI4T2Z4c1g4U1RiRlRSNlhMd3VTdFY4U1c4YUd0VEYwMnNtMGZ1NFFCTVdFYlFqVGpfc1JNQ3lYVWdUNzN0bTdFTWhtMW9zUkk2TlkybmdHVHVxQlAxSzE5X1dxRUw2T3Nxd0VEdGlsVFd6ZkxGN1RrMG9qUUtncVZiYWNEMW55dVhlb3pTNUc5Zm1WWnRTWXhxTUU?oc=5",
       "published_at": "2026-12-18T12:48:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WORLD",
       "score": 41,
       "tier": "C",
@@ -3707,7 +3583,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZGxkNzM2UE9neXlrNElxeDlmS0N3V1N6UzhqMVBxMXQ1ck5HVVlpN09qN2xWNnJCRUtRV19mc2ZVXzlDdjMwX2tKaGZzaHdZcF9wQ3l4VldvUTNReTN4aWtfcnNuQmJqZWtfVnl1VkhpbWkwNEZOdHFETWZvN1hUR2NUSlltNzBxaEl6aUEzd1ZkR2hiM3p0SzFzbm0yOUVhNWgwYjBjYjVXU3ZVZjYybHZwTjJxMUQzZWxvVDhiejdXSEphZnotSTVvN1VXUdIB0wFBVV95cUxPNjVVeHREa1BvZzNySEE5dFZsbEh3dTQ0a2dheHd6N2xDSDR5YzQwU0VmYUpGbDlWeFhIdDhRRUNCOWttQWcxQnJOVHVUZ3JMV2cyX09ldmI5SlpvWFV0eG5EZDkwR0hYV19XcVNiY18xZkdHXy10T2NfMHJLMFlHeXdCaDh2WjluTl9pdlpmcGVIbWRONXktc3BFT3hRSGhqLXRTaFdjSWItaEpSaGtLeGVjamdEMGVfakFIdzdFVndpQ09lSGRqYkpJUU9uSGFydURv?oc=5",
       "published_at": "2026-12-18T06:02:48Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WORLD",
       "score": 41,
       "tier": "C",
@@ -3925,19 +3801,49 @@
       "query": "us-ukraine"
     },
     {
-      "title": "ЕС вводит визовый запрет для участников войны против Украины и отключает 60 банков от SWIFT",
-      "summary": "ЕС вводит визовый запрет для участников войны против Украины и отключает 60 банков от SWIFT DW.com",
-      "source": "DW.com",
+      "title": "В разведке Эстонии рассказали, планирует ли РФ нападение на страны НАТО в ближайшее время",
+      "summary": "В разведке Эстонии рассказали, планирует ли РФ нападение на страны НАТО в ближайшее время NV",
+      "source": "NV",
       "sources": [
-        "DW.com"
+        "NV"
       ],
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0JTR3VrbmFadTZKWjRNMi1aY0xLZ0Z4Wkg1a3NxNDhBTlhDbEVVV3NzOFA0dFkzQmk4MUJvOXhTR04xWmU1TzlZazNRUllzSDNpczZOTGZCdHF0bTRVVHVIU1dmWC15WnM1SmpUd0ZxWl9HZXczWVB4bG1ldGJ5RkJqblpDTlBrcGw5btIBjAFBVV95cUxNclZCQmJwSlVLN1lXOWI3SmtpNHFrYVpHZzhnVnA1T3dpcEVXeXcxMTBkVDZnY25Pd1ViZ1hfd2Q1TFZENlVsVFpOMXVVSWlNSEJFM0JMNDFqUGhfeVFXbllYYngtUWlPU1VJYm5UZHh6dnpNN2Y0RGk2LU1VWkhiMmgwdDNLb2tuTjhkeQ?oc=5",
-      "published_at": "2026-12-16T22:51:40Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ3I4SmNrVWVvQy13NC1sRzhISDdVZ1BMQlA1eG5sMTFjZGtxTEQzeUt5VWhsQTN5ZVlEMGJkSnp0NFdGcHNPSUJZbGEyM2thY2pITW9iYjlid2phT1FiT2xtTDBOa1o0Q0R0bWc1cUJObjB1TlJEdFZwUXlUN3ZIN2xxbkRSZ1M4SWlGdkVXUjlTYVhNNFVYZjZGVGg2cVJ0NTJ5QTlfeGVENkRoekk2RnJySDg5Rkl0bFpTWF9yR2ViSVJxNlHSAbYBQVVfeXFMUDg2dGRGMzNoRVhBSGRsbExvOFRRMFZiNHJWa3ZlVkpwQVBFTnQyQTlKbnVGU0o4MWxzMm56TXBCdGJURVdoRk5qQlRXcmhyaktuQ19kbFc3dHZCTHU4VlVROFNPdE1aM0JYd1hhVFRHa0tDSWhiWm5pdGtxT2k2Q05nNHQ5NUNBel93TXRUb1lTWVkwVGQ0eElsS0l4NWgybG9EUzFUNTgtRGJTMGtFT19jN3E1Z1E?oc=5",
+      "published_at": "2026-12-19T12:53:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WORLD",
-      "score": 41,
+      "score": 40,
       "tier": "C",
-      "query": "eu-ukraine"
+      "query": "nato-ukraine"
+    },
+    {
+      "title": "Новые оборонные соглашения, 3 млрд евро помощи и санкции против РФ: чем завершился саммит ЕС в Брюсселе (ВИДЕО)",
+      "summary": "Новые оборонные соглашения, 3 млрд евро помощи и санкции против РФ: чем завершился саммит ЕС в Брюсселе (ВИДЕО) Телеканал Дім",
+      "source": "Телеканал Дім",
+      "sources": [
+        "Телеканал Дім"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd2k3QUpVRE0zbHVUOG1uTnZ4ZU9UN2FKVFdUWWV3T1dORF80UmliMEhfMzI2S05vYlBvQmFUZS1iS3BVMi1hVl9kUGFpaWdSdDhoUEt4LUR3THlua19VV0xEbk9tOF9EUk4tR2g0bXFDVWFYTHVxZGN3OW9qOTVIU3FJWWQ3c2VsNnNNTWVCUnF2NUd2MW9BYXNPRUdSeFNuUjRXb05GV1lPZ2hJbldsQkN2emVMZUhOeFBaaWFjaDhRUkYtVGhMTjhfNWNJVUNqTXFya2Q1VQ?oc=5",
+      "published_at": "2026-12-19T10:52:56Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WORLD",
+      "score": 40,
+      "tier": "C",
+      "query": "sanctions-diplomacy"
+    },
+    {
+      "title": "Мининфраструктуры рассчитывает на дополнительные транши в $500 млн от ВБ на железную дорогу в случае ее реформирования",
+      "summary": "Мининфраструктуры рассчитывает на дополнительные транши в $500 млн от ВБ на железную дорогу в случае ее реформирования Інтерфакс-Україна",
+      "source": "Інтерфакс-Україна",
+      "sources": [
+        "Інтерфакс-Україна"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qSDJrZ0NBUnBJcXlhTEFEN09CZDg3MEV6R2s2YXJ3aHNzRFhtS2pPQkhlYjF2b3VSTDBreHNQSzlUZVNJUVp1akRWak9uUmZIN19xclhqdFJicU9qR2FFTFBqd9IBaEFVX3lxTE52UTNKVFB4dVlSdmJBZXN1QnBVbTFSTnd5bGFfLXIzMHU2QzA0TFJ2RUxscDVpaEFSZjFnWjZtU1htYWUzS2x6ZDRJMTNoZXhZNTQ2RVliM1A4a3B1VnIyUDloNFVSdmE3?oc=5",
+      "published_at": "2026-12-19T10:39:32Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "LIFE",
+      "score": 40,
+      "tier": "C",
+      "query": "ukraine-economy"
     },
     {
       "title": "Тарифы на газ и электроэнергию с 1 января: сколько будут стоить кВт*ч и куб. м",
@@ -3948,7 +3854,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNTMxLXRINjNmVEFGQkMwR3FPRlQzUHhnRkd1U1BPa2x1QTBzb0FTOFhMVXdrX0pabm9peV9jbUIzbUJqUThjVVpjenR4SEc2N2pHeW9qblBMVHJmMGNHdU1MUTBDVlg3dTVqeUQ4UUw4UkxZUUZIel8zTTVJNWV0alE2bC14cURSWmN6OFlycEgxcnNMdF9yQkY1Zlg3Z3B4UHlHWVZqRktCWExaUnBIOEtqRHJISGpINGJ0TGlYZC15akdtT3BtZGEzZ0JNNEVkb1hETThWOVVyUmlrX2owVm00aGllckwtUFU3YTVhMHB1QzYzNGpwb3E5dErSAYACQVVfeXFMT25sR3hnZFJkMUhSS1Z3d013ZERycFVsZWVsdWZQVFF3bVRpN3FfWlhkWm9za01wbFJOZWhCNHo3LXhMb1gtQnN4OGg3RjlBYWFKQThTX1FuLUZhcmhQTzk1ak5jdHpaVENBalc3UThjczNCM0lFX0RqTjZFYzd1emdrTC13bWlFYzJBS25rdWdIOTBaTWFIcXZTNUZrMEpKUkNRQ1dWVHY3WkMyeXJQNGpJRUt2ODRzTHNXdE80UFRpanR1Z2FyWGo1a1BtSXlKLU00N2VuZWlqcWJ5SE1QdzEwNW9USHR4WTNuUzdDTGpwRC1vaEZKaWZoblpuNFdHSA?oc=5",
       "published_at": "2026-12-19T04:27:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "LIFE",
       "score": 40,
       "tier": "C",
@@ -4105,81 +4011,6 @@
       "query": "ukraine-war"
     },
     {
-      "title": "Туск хочет уговорить Чехию, Словакию и Венгрию открыть Украине кластеры для переговоров с ЕС",
-      "summary": "Туск хочет уговорить Чехию, Словакию и Венгрию открыть Украине кластеры для переговоров с ЕС DSNews",
-      "source": "DSNews",
-      "sources": [
-        "DSNews"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNnQyb3U4MnNPNkNaVlJmVnF5aXFDel9wMUZFUGxpR2p3ZGtUREoycWNGMTd6RU9DaHpsREFKTHhrckhCTWxZekhBLXR0NEZSQ3E5YzFxcnFvc2hDRXFwbmphSzRSbk1OMGt5UlBnRDBOV0lnREx4Wmh3NThWUDh4ZVVMTEZHUDNtMF9BRk94ZXp1VzN4ZF9UaUZhdWVkWVUtUDd0aV9fQ0JYUVYtT0Z5MzBrREYxT05meHgxQXhkcEZiNnBVXzBXNE1nMUdMU2duVDdibnFn0gHbAUFVX3lxTE9ubF9zcnpRUWYzZ2FiR0xZR29UdWx4UkpEN19nTTA0VVBjdXYzTENGLTExT3FSaGdiR1BlUzRrSWRiak1wMWs1STRyZm5JUVFPc1R2SGE5T3JuaHlnVXFfM0tpWEt1QVpuWkFOLUk2RWR3cUdSY3V2d1lNQkd3RDg3V3lrV1VvcVR5QW50Y3lCOHpCeElyYkhRcFhvcVRIN2F1U2xYZDJUeEFLWkNVZVUxS3VmdXlSVVdlRWhGV1FJYm5VTUVLUlhCSGFjS0NadllibmoyXzV2X1JJYw?oc=5",
-      "published_at": "2026-12-16T21:33:47Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 40,
-      "tier": "C",
-      "query": "sanctions-diplomacy"
-    },
-    {
-      "title": "Россияне атаковали Одессу: возник пожар, пострадал 16-летний парень",
-      "summary": "Россияне атаковали Одессу: возник пожар, пострадал 16-летний парень Українська правда",
-      "source": "Українська правда",
-      "sources": [
-        "Українська правда"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tMDB1dXRocFU3VzE0WGxlQzdTRE4zSTl2Z2pTby1kdFZONXVZNHl5RnRvY1FmOVc4TTlqS2lDTDVRQmxTd0RzVE9Oazg3U19TdTd5RnlqS29EM3hnWldQVWtXbGrSAXBBVV95cUxNUktYTlZPdmQzR3dscXIwQWM2WVZYQWdEQ3UtdlpFNFF5Vm9iU3NUYkk1TXJabFpZWjFQR01MNVNlV05YX0ROd2JuY1I3UUNJMWJMU1dxaGs0Y0lwREVEYkhfbDF2bE5RbU1jNklMTk5l?oc=5",
-      "published_at": "2026-12-16T17:16:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "REGIONS",
-      "score": 40,
-      "tier": "C",
-      "query": "ukraine-regions"
-    },
-    {
-      "title": "Новые удары РФ по Украине. Трамп призывает Зеленского уйти и провести выборы",
-      "summary": "Новые удары РФ по Украине. Трамп призывает Зеленского уйти и провести выборы Euronews.com",
-      "source": "Euronews.com",
-      "sources": [
-        "Euronews.com"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmJteDhra215T0xNT2FoeFJYSlhIekF3ZUpBWXZXMGd6NGxwZVgxTURxbk1sZ1M1QWdObEJVbHh5aHdhMm83amY5Q052TGhpZ2xYMGVOOG5MSDBvdkNZQ0tNb1dQbzl3d2RUMXJjQmY1RjBTajRYUE55VFpZaURZTzA2VDRCUnJwRTRzRExuM2I?oc=5",
-      "published_at": "2026-12-16T07:56:10Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WAR",
-      "score": 40,
-      "tier": "C",
-      "query": "ukraine-core"
-    },
-    {
-      "title": "Глава МИД Литвы прибыл в Запорожье, чтобы опровергнуть российские фейки о наступлении на город",
-      "summary": "Глава МИД Литвы прибыл в Запорожье, чтобы опровергнуть российские фейки о наступлении на город Українська правда",
-      "source": "Українська правда",
-      "sources": [
-        "Українська правда"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpQTFHTWZVZ2FRakpUMUtEaVFxVnZXY05DU1ZKWUJxSzN0ZmdVNlVKTUNZZ1ZYTTh5NnhaWUZrbS1jc3NibXhkb0pQUE5PYmg1WWJUN2F3UXpPZ19KcHU2NHZ3R0vSAXBBVV95cUxNQW1EblRlbTBYLUhHaDRWVXdNZEJuZVM5T1lBenJFeWU4SHRzWi1ucGJJR1d3M1NTMUFGQVl0Wnk4VnJlWFBIWm8tZEtLcVU5TjhyYzcxeEFfckVyZy1lOTFzbXhwTUNVV2NQNFNaMWpN?oc=5",
-      "published_at": "2026-12-16T07:46:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "REGIONS",
-      "score": 40,
-      "tier": "C",
-      "query": "ukraine-regions"
-    },
-    {
-      "title": "Во Франции ожидают поправок в аграрный кластер переговоров о вступлении Украины в ЕС",
-      "summary": "Во Франции ожидают поправок в аграрный кластер переговоров о вступлении Украины в ЕС Європейська правда",
-      "source": "Європейська правда",
-      "sources": [
-        "Європейська правда"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wci1HM1Z3M2ozRmZXeHdBYmpvOVVSd0p1Y0hwQUxYTU1fM3VxLTBmaF96UjZsQ1NTeFZES0d0TXZ6LV82R2FoQkZxN0g4b1pCblFpa3I0dW16MzdrOU5yZGV6THZ6OGZnZ1VNWEFqNHA?oc=5",
-      "published_at": "2026-12-15T11:51:42Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 40,
-      "tier": "C",
-      "query": "eu-ukraine"
-    },
-    {
       "title": "ВНО — сохранить, а НМТ — кардинально изменить: в Кабмин подали петицию с требованиями относительно поступления в вузы",
       "summary": "ВНО — сохранить, а НМТ — кардинально изменить: в Кабмин подали петицию с требованиями относительно поступления в вузы Судово-юридична газета",
       "source": "Судово-юридична газета",
@@ -4203,7 +4034,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zM3kzYVdnQ3pyMm5CZnJaNVEyOER2VkhxQ18wVmw5bDd1LTZSYkJYejRjSWRVeVBuZ0FZWVJ6a1dYVk5neHlSeUl5eGI5ODVteHB3cEF6WS1wYVNzbVVnRDB3UHTSAXBBVV95cUxPSGc0VTBxQjNkZzQxcmtLR0F3Vi0zQkNOZmd2T2Y4Q1V0MEFfdG5FY3pIX2FmSkFxMFVqSW5peC14c0F3anV5dlplYXpUOGVwaUFQNzR6MHpsT1dYUkc3b2w4Q1BldEZqYlBuMHY0bEdR?oc=5",
       "published_at": "2026-12-19T06:52:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WORLD",
       "score": 39,
       "tier": "D",
@@ -4511,36 +4342,6 @@
       "query": "ukraine-regions"
     },
     {
-      "title": "Убить оленя за 3000 евро, волка — за тысячу. Как иностранцам продают охотничьи туры в Украину во время войны",
-      "summary": "Убить оленя за 3000 евро, волка — за тысячу. Как иностранцам продают охотничьи туры в Украину во время войны Українська правда",
-      "source": "Українська правда",
-      "sources": [
-        "Українська правда"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LZ3EzNGs5SVY2eHg0RlEzQ2RWYlpLaXIwSjh0ckhzZHp1NzNlVkVkamFVMU4zNS1YVnp2V2I1ZENDX21veVB4MnJ3RXRrNExLZjF0cGhWVGVzOF9USmlfaVYtX0lOcFZmQjQ3SGExNnVXT0MxQ2FiYdIBhAFBVV95cUxQUld2bUdTQmJsWWJFcVdzSmU1U1NjTW4tdlo1VGQ0Nm9qV1Fmd0Z4dEVqNEloMkRuZjNUREYzU2pqTG1HajZReldHZUFFTmVhT2ZFRzA2TkhCQkRLMnllc3lkZXhmOFZkNmhMelJUazlqZkVnbnBoNldCRkw0N1Mtc3lEcWw?oc=5",
-      "published_at": "2026-12-17T06:30:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WAR",
-      "score": 39,
-      "tier": "D",
-      "query": "ukraine-core"
-    },
-    {
-      "title": "В войне против Украины Россия потеряла ещё 1 766 солдат – Генштаб",
-      "summary": "В войне против Украины Россия потеряла ещё 1 766 солдат – Генштаб Українська правда",
-      "source": "Українська правда",
-      "sources": [
-        "Українська правда"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85S0NSajlKcXFJRnNSdTRRWWxpOUMwVkYtbXFtdUpEU2l1dEx1SFRnbXljU0lTYVlIZFNsUWVRMFVqSTlMa0t2dzdiQnVlQk1LMWNuOGREQXNWZWk0cl9UX2ZuTjTSAXBBVV95cUxQUnM1LXRlSjU1RDZJX0ZZMmp5Q2FXeDg4bm9tR2w1RFFPOFhfbnRxaGNqNHZIdmZUOVJQN3F3OU5DRVp0TzlUVWphdnNsQzdFYTllZVNUbnJDdDNkUndpVWE3Y3NRQTVuWnJub0pVa0ZD?oc=5",
-      "published_at": "2026-12-17T04:52:00Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WAR",
-      "score": 39,
-      "tier": "D",
-      "query": "ukraine-war"
-    },
-    {
       "title": "В Запорожье резко возросло количество раненых после удара РФ: среди пострадавших дети",
       "summary": "В Запорожье резко возросло количество раненых после удара РФ: среди пострадавших дети РБК-Україна",
       "source": "РБК-Україна",
@@ -4556,64 +4357,94 @@
       "query": "ukraine-regions"
     },
     {
-      "title": "Россия накрыла областной центр ударом: десятки раненых, среди пострадавших — ребенок",
-      "summary": "Россия накрыла областной центр ударом: десятки раненых, среди пострадавших — ребенок ТСН",
-      "source": "ТСН",
+      "title": "Сикорский вновь раскритиковал Вайдель за «российский нарратив» о легитимности Зеленского",
+      "summary": "Сикорский вновь раскритиковал Вайдель за «российский нарратив» о легитимности Зеленского Euronews",
+      "source": "Euronews",
       "sources": [
-        "ТСН"
+        "Euronews"
       ],
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkUyMnEzVEQyQjdvakdhSmpzVEllTmQ5OE0tUy05cC1hY0pCTjl0SldGS1duUXgzbkZRZTA1aVY2a3RZX3NFcEUwMDJaWVlvNUVuazRJWWpjUlVzdlZuc2Rma2dvUEwwWjdiaU9SRXRvdE1LUlhKRGk3dmstR2dwRGdfa0Y0ZUVvYUhTMGpsY0x3VGp6eTNtWnh4OHIyVXVOU0VPQks1c1VtTUhZelllallUdjh3eDNhV3JrQ3RHME00d9IBxwFBVV95cUxNcXdOMG9KMmR1ZHR2MWdtODZrdmtEQnhyeFdPT2M5TWlBNndhSmJCcVlxdkVwMjh2XzhFU0hnM0ZCczFCTklmbVozd2VxSmNCWjB5NjlQSVhmZVE3bjRBTW1leGFwaTJmczN2RVZ6N1FGQzJJc2ZNeWExMEQtQlZlaUJJZUJ0eFFEVlMzaG1CbGRKaVFEVkhmTFl2SWx2azc2Qk9hMGtGbGtEc251cUdOM3RRS1AtSE1tTk1CZjVpQnA0WGh1bW93?oc=5",
-      "published_at": "2026-12-17T01:25:14Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "REGIONS",
-      "score": 39,
-      "tier": "D",
-      "query": "ukraine-regions"
-    },
-    {
-      "title": "Крупнейший обмен пленными с начала войны: РФ и Украина за два дня вернули по 1002 человека",
-      "summary": "Крупнейший обмен пленными с начала войны: РФ и Украина за два дня вернули по 1002 человека DW.com",
-      "source": "DW.com",
-      "sources": [
-        "DW.com"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOHdHNVFEbXpJaUN1TVV4Rl8yM0ZIR28zNjhSclF3alJFY29QU3V0d0NJNXFycUtUYVRJX3VJSmpCN21Fc0tBc1llaUlKeGFVQXA4My1VdnB0OVlRNURWdGRpODVfdC1tem11cnNraUlNSzFWaDZ6OVdTdGtKTDhBQ2RlVXJJaklaWjRieGppOG1Id9IBkgFBVV95cUxONEFxdm0yT2VjTlN0NVhYRE9GZHNwb1QxNG1haUE0SVp6cl9XRlIycXladFc5MUExTTBUR2FFaWpYOE1oN1BKRDFSU1I5clFJTkU1czZxN2dlUDFGN05kUXl4aWRBUGg5QUVHUENOSUJ0UC1DQXVCNGJmYjIwcEdlV2dIb3p4OGsxTWZnOXFvM3pzdw?oc=5",
-      "published_at": "2026-12-16T17:36:35Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WAR",
-      "score": 39,
-      "tier": "D",
-      "query": "ukraine-core"
-    },
-    {
-      "title": "Макрон ответил Трампу: Украина не пойдет на капитуляцию и потерю суверенитета",
-      "summary": "Макрон ответил Трампу: Украина не пойдет на капитуляцию и потерю суверенитета Euronews.com",
-      "source": "Euronews.com",
-      "sources": [
-        "Euronews.com"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXg5aFJqa09oR1Z2VEhPbzVveDREOGpXZHphZi1MNlJ3UklyTjdVWWtPY0RnZlIxZVlFWDFnQkNiSFAxd2o3aTFzUEtXdU9KMXJCX0FuRkx6Z0hUalU5T2JZYUt3TVBpNDFHY3NTR3gzYU1ZN0FOWWNpRXNfc0hyVjZpa3Q2QkdSd2FxNUlGRG5oVkZ6enROc1ZkSmE5NGFaNmdGZDZ4WG5XVUVpOWQ0Rkl2eHZOYVhEVjdaS1pubTl2UQ?oc=5",
-      "published_at": "2026-12-16T16:29:17Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nSTdIRjlrUkFKWF9QYW12Z2hBeXdUbEQ2enVsR2pkcmZ2WklrY1g4NEp2NVRtTlVHVHNCc2ItTzBPbGpoME9NUjZ0allPTF9HaWw0TEJjZWU0alZkOUlZQVBpdFdkQmJSc1o2dzR5Yk54MlNTRGo0Sg?oc=5",
+      "published_at": "2026-12-19T13:19:27Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "UKRAINE",
-      "score": 39,
+      "score": 38,
+      "tier": "D",
+      "query": "ukraine-politics"
+    },
+    {
+      "title": "В Украине планируют внедрить единую систему учета гражданских дронов",
+      "summary": "В Украине планируют внедрить единую систему учета гражданских дронов Дзеркало тижня",
+      "source": "Дзеркало тижня",
+      "sources": [
+        "Дзеркало тижня"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa01ObjdmakhoZEF1U3VQemFPR29zakY3VjU3c042d2gzMmNoMlhGSEVRbTdUcElXRGxRSFNOb05xbm45SXhZYmFXZmtUUXlBdHpSN3dpSFRKV0ItdkY3a1c5Vk5fRkxsdjVhcjFNZnRmelJBUDd3M3dUSEQ3RnJuWUdQamlWaDBLUWs1cklRSFJBY3JGUlJSNE9ETlUyUW510gGmAUFVX3lxTE5PY0tYNUpweTBsN3E4V1NzVHhRWjBhMmdSM2g0bEVNN3NzMkpNOS0weDBvT1pZdjV5ZnEwcFd1Z3ljU05DMGZ2RjB2YnVYX0d3MlEtQUc4VkhiaXRNUWxud0lYQmlpY2hwTm1RSV9zb1dTakdFRlVfdVVUM19FMi1Xbnp0S2xCd1FuVUdpX2M3dGUwS1YtWXdfVzFHRUdNNE9SWlYzM0E?oc=5",
+      "published_at": "2026-12-19T12:24:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WAR",
+      "score": 38,
       "tier": "D",
       "query": "ukraine-core"
     },
     {
-      "title": "Переговоры на границе с Беларусью: что известно о встрече Украины, США и РФ сегодня",
-      "summary": "Переговоры на границе с Беларусью: что известно о встрече Украины, США и РФ сегодня РБК-Україна",
+      "title": "Асимметричная тактика Украины: эффект ударов по оборонным заводам РФ оценил военный обозреватель",
+      "summary": "Асимметричная тактика Украины: эффект ударов по оборонным заводам РФ оценил военный обозреватель uatv.ua",
+      "source": "uatv.ua",
+      "sources": [
+        "uatv.ua"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlkwcUNZZmxpSk9hbTBBRlE4YWJmeTRrTmlCRnJPNElCUERxb0xmZDB0azdiRFRuMTM3SXMzM3pUYU5ueTJBSVNyUG53blZPVzlDZi1oVDdHcHRFM0RQazJOV3g2RWxfRFBGQjFxZVRTVnIwYlRtRmc1NkVIelU1SGw5MVl4WGxKdlR3Qk1DRllsUTFDWERhMTJwQlFzRXhuczlBSXlNN29sSXJ3M0xyTWRLY0I?oc=5",
+      "published_at": "2026-12-19T12:03:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WAR",
+      "score": 38,
+      "tier": "D",
+      "query": "ukraine-war"
+    },
+    {
+      "title": "Зеленский назвал следующий этап после открытия всех кластеров о вступлении Украины в ЕС",
+      "summary": "Зеленский назвал следующий этап после открытия всех кластеров о вступлении Украины в ЕС РБК-Україна",
       "source": "РБК-Україна",
       "sources": [
         "РБК-Україна"
       ],
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQXZWYlJ0WWdtVjlIVXNlSi1uY2o1Zml4ZVJzNnpEdWxoOTZRV0c5cGxNV3BoNWp0RXgtWjUzRXA4VmJNb2Z5Wm85eFdUNFNSZFdBYXcwZGoxYjdTRER3ZkRPQjBSWGYwTjhjelRfSktENkhud0NJVVZTVkZ1X3U5MWpIUFROcVlzSDNSWDU2c9IBlAFBVV95cUxPOGdLaFprWmU1NG01NFhPYUdOdnNuYzhRTDVpeFluMEdGTlJ1VDI3WnJqajJmaHAzNEctLTVQRWVBWXZHTG9VSGpyX3QwRE8xcTBGcy05YzV3S0REZFU1ZkQ0NmlBenRkclRibUVVcWlVeHlpOTNyR0FEejEtRS02WklEeHNGWGFQdVJtSDZXcHpGeVZ0?oc=5",
-      "published_at": "2026-12-16T10:27:11Z",
-      "last_seen_at": "2026-12-17T06:58:29Z",
-      "category": "WORLD",
-      "score": 39,
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY01URWhGb1pkTGpzSURxWkJTWGRTbmJtcmVER1R6T0NYTzR5QVBJNWZoSnAxWWxVS21rQ2dfY2hUVUUyaUFCMFEyMjBMbEc3NTVwaXpFQ1d0bldyeDNpOEREWlJqXzFCS1hkLUZVYWUzbVVPLWpGMVpYWnZBODZfWEZTaHQ5RFJ1c0dwQzRJZ3AxMC1vQXFoWUJpbVJOUdIBngFBVV95cUxQY01URWhGb1pkTGpzSURxWkJTWGRTbmJtcmVER1R6T0NYTzR5QVBJNWZoSnAxWWxVS21rQ2dfY2hUVUUyaUFCMFEyMjBMbEc3NTVwaXpFQ1d0bldyeDNpOEREWlJqXzFCS1hkLUZVYWUzbVVPLWpGMVpYWnZBODZfWEZTaHQ5RFJ1c0dwQzRJZ3AxMC1vQXFoWUJpbVJOUQ?oc=5",
+      "published_at": "2026-12-19T11:50:04Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "UKRAINE",
+      "score": 38,
       "tier": "D",
       "query": "ukraine-core"
+    },
+    {
+      "title": "Экономика Украины пошла на спад: ВВП сократился на 0,8%, НБУ назвал главные причины",
+      "summary": "Экономика Украины пошла на спад: ВВП сократился на 0,8%, НБУ назвал главные причины Судово-юридична газета",
+      "source": "Судово-юридична газета",
+      "sources": [
+        "Судово-юридична газета"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSU9GX1AtZjNHVVpYTTZGWW1EeU5HbGVmVWpta2lZLXFMbTF5bk1SdzFFeW4yOWY1eTQ1OE4xcGRCNVZpNnY1SnNlNkF1QTYyNlhLM1NXS1ljN0E3OXhhbWczM05Nb2VrUnVwbVVuUWp6a2VQcXpYVExpeVZEYk5rSVVYUHNvNXVaaklyQnZkOE9XNjlDMXUtYUEwUE9oUkRlLW4xOFlOdEVtR3Fna1dVNGZ3NkR2ejgwTlRHbg?oc=5",
+      "published_at": "2026-12-19T10:59:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "LIFE",
+      "score": 38,
+      "tier": "D",
+      "query": "ukraine-economy"
+    },
+    {
+      "title": "В Конгрессе США рассчитывают добиться выделения новых средств для Украины в ходе переговоров по бюджету",
+      "summary": "В Конгрессе США рассчитывают добиться выделения новых средств для Украины в ходе переговоров по бюджету Rubryka",
+      "source": "Rubryka",
+      "sources": [
+        "Rubryka"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91VXJoa2VvRHRQcnhJRWIwTnR5WW83RWJyd2lNR3AxYmZ6UHE5MmhKTVhiTm9FZzFOTGpJUHJ6QXdxS20xaEI3MXdWUWl6bjk3VlhtX09KNGRzUGJYMTFoandkQUZkd25wWVRyRUg4aw?oc=5",
+      "published_at": "2026-12-19T08:01:18Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WORLD",
+      "score": 38,
+      "tier": "D",
+      "query": "us-ukraine"
     },
     {
       "title": "Что означает для Украины открытие всех шести кластеров для вступления в ЕС",
@@ -4624,7 +4455,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb01GUUlTWndmRmZ2RDVoZFNNRG9LOURUc2tEa1FfeWFWckRHUjVxdGtpcUJyV2ZXdDNpakxtRVpwa1dQVTg4UzBiakUzcmhCSi12UUREbWRUZUp5YTVjTzFaTEl4NGxZV185QXZGd2JGQ01aS1BSbGpoOU5HQTB0VkhrVnJxMW1lUU5YTUZmaGw4d0FhYU9PMExvSEpCWVcwaGY3VS1ZTVNtSUZ4Y1Q2RVFkT3J5bXhhQlQ5S1pnRTBmeExfaXhjcHN6SkPSAccBQVVfeXFMTlZXTmRWZm56WG5LZFdnLXd0U0lseXZudkt0TVhLd3VfNGNYOW1XYnBkVDRYY0cwYlNoRXdRTkViX21JaHg4dnFiZmhOaVA5Y25aZ2tNV3dvbTA4aUdnd0NGaVg5X2JsSVE2TG5WSkhxbXE1V2ZCVlRvTUhua1VscUtycEprM3dKVjREdXBGUFV1VmZEbEdNdUp3TUVuTFBJR0I4NXN4dDIxWndDc1BJRndQVHhGeU5BTDg0dGNSbnFQck5JUnFjcw?oc=5",
       "published_at": "2026-12-19T07:21:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WAR",
       "score": 38,
       "tier": "D",
@@ -4654,7 +4485,7 @@
       ],
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVURkUVhJYk1XbU1FQjE5bFFYUWVoTE9GZzlNRnJkRmpxSjIwZ3RENzRlb0NIR0M0bUsxcXZBYUMyWFJrQWFocmNjX3pNaUJTalp0ZS1kd1pKbi1UUnhaRlJ3dHo2c2FzU2pWZFJGSUlJNlAtVEVTQ1JFRkVNd2RFNFM5QkNQR0JtTzBaYXEzS1BfeDhlRTZvSF9OcURrQWQzY0NfVTJITQ?oc=5",
       "published_at": "2026-12-19T07:02:00Z",
-      "last_seen_at": "2026-12-19T07:37:09Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
       "category": "WORLD",
       "score": 38,
       "tier": "D",
@@ -4854,6 +4685,171 @@
       "score": 38,
       "tier": "D",
       "query": "ukraine-war"
+    },
+    {
+      "title": "Правительство разрешило хранить пестициды и семена в более простых складах. Как в Украине рассредоточивают запасы перед севом",
+      "summary": "Правительство разрешило хранить пестициды и семена в более простых складах. Как в Украине рассредоточивают запасы перед севом Forbes.ua",
+      "source": "Forbes.ua",
+      "sources": [
+        "Forbes.ua"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeU9rVm1zLVZoTWQ2VU1GdEZ2akttaFNqcC1GMnJ2X2pKMF80YUF3MVYyTng3Nlp0Z3VEYnFwcDJxa0pOaUtPU2xVWFRYMlpLWEx3QkdpQjIyaXlnTm5XMV8wczdRQlNrbkRuNjNHbm00Rmx2cmFpUUJoZ3V6WUdNQm9DYldRR1U3SHBKaDhLQ2NaZFhIT3pnUWJITFg1VWNZczhHRkp5VTgzS0tqcG1IZFFoNlBCM08xenhJTFJNanJJV1Y5MzdRX0NJcWxPcTdPVlRLWFFMMGJkS1lPY3JULXY0ekZyTnhfdFNEbTVVUkwydw?oc=5",
+      "published_at": "2026-12-19T13:45:02Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "UKRAINE",
+      "score": 37,
+      "tier": "D",
+      "query": "ukraine-politics"
+    },
+    {
+      "title": "Конвейерный режим войны: почему армия РФ не может масштабировать наступление, объяснил Грабский",
+      "summary": "Конвейерный режим войны: почему армия РФ не может масштабировать наступление, объяснил Грабский uatv.ua",
+      "source": "uatv.ua",
+      "sources": [
+        "uatv.ua"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd3pCdVFmdEFFTDE1NFo0TENYRHUzVGt3YnpGNzNIbmFNamVuX3Y1R0VaNlh0RjlncWxHclRyTTlYUUtBT1M2VXZzWlMwLU5oM1EyTTdxU1JzRXN0UHg3NzdLWVZISldyREtDeWEwcUlsWC0wd05qTTUyNzd4QzczMFNNQTFtNnB2aXNlem1wb3RzaGV2MmVsYmxUak5YTTctZGNqZEhYSnJ4ZmFRS0gzQU1kZ1Y?oc=5",
+      "published_at": "2026-12-19T12:58:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WAR",
+      "score": 37,
+      "tier": "D",
+      "query": "ukraine-russia"
+    },
+    {
+      "title": "Зеленский заявил о последнем этапе вступления в ЕС",
+      "summary": "Зеленский заявил о последнем этапе вступления в ЕС Korrespondent.net",
+      "source": "Korrespondent.net",
+      "sources": [
+        "Korrespondent.net"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLUVwdnRYZFZhWnIzbUNwdlktenN1RTBITDFZZHQ5M2ZiUTJUNVZ0RnZfWG5uT0U2RmhnTUY4X01VRlA5QTV5bWRySGRWdTEtR0N0T2dJYzY2Rm9aTEVoSjlQdmVSUTU1NnhObV9md284cFcyRDM1WlZIRFpJYllqaGxEeTBQeFM4RkNtcHl0TkhIcXdhVlpsczJn0gGUAUFVX3lxTFA0aUFQNjZNN051czZVYlhxaG5aNThMLUV5YlFod2tTRUw0OHRXcElHWVdFdzY3bzhON1FBVE5qUVhuV01RV3l5aVVERTkwOFFzUC1xbmttN21yX0F4YWp6cDNCWDFNTVZXUzRVdEk3MmJuUXJ6MEw5UW13MEdKSmNqbS0xWjcxZWJrRWJTN3N3WW9yNUE?oc=5",
+      "published_at": "2026-12-19T12:33:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "UKRAINE",
+      "score": 37,
+      "tier": "D",
+      "query": "ukraine-politics"
+    },
+    {
+      "title": "Ким Чен Ын ратифицировал договор о дружбе и сотрудничестве с Беларусью",
+      "summary": "Ким Чен Ын ратифицировал договор о дружбе и сотрудничестве с Беларусью LIGA.net",
+      "source": "LIGA.net",
+      "sources": [
+        "LIGA.net"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXNjNkx0NlZrQVh0M2JWdmtVRFBmUGhTaUJ2R1ZZSXBHOGh4bEJ0UlJyd0dTdGx5MzJJZTZwaHMyUWJFa1ZpaF9VODlDWXNXSFNPck1RalBUeHUxVlJnQU5DczYtNlZmUzZoaFpXMlg1bVFTUG1XZ3BEX3lEb0gzWQ?oc=5",
+      "published_at": "2026-12-19T11:45:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "TECH",
+      "score": 37,
+      "tier": "D",
+      "query": "miltech"
+    },
+    {
+      "title": "РФ тормозит переговоры из-за участия европейцев, но без них Украина за стол не сядет, - Арахамия",
+      "summary": "РФ тормозит переговоры из-за участия европейцев, но без них Украина за стол не сядет, - Арахамия РБК-Україна",
+      "source": "РБК-Україна",
+      "sources": [
+        "РБК-Україна"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYTEyS1BsVkZLNk9GekZLUkFzVGZRZGRENVc4N0o3c2FlWG5OM1lIY0hfdlliRDdHYVo4QjFDVzRVTnQzSjZ4ak8wd2liaVRGaFhDV3ZtUGVfQ0t3R3VWTTdMUXlwSi0zZEFfN3ZHbXhia0c2elNQaFBwLUx5R1VsMC1vWlFxeV9jTkJmOW1NNzZ5dGho0gGaAUFVX3lxTE56eDRkc2ZvNTlvanQtcnlvX2dpWUNSWlh1UmpYU2JkQkZaRXJXakwxZnMwS0ZsTE5yTTAyVWNMT0VfSVlMYW0zMjV3Y3RvTlFnNG9sa2s2WHdBaTEtalA0VkhKcXB2QUNZRmMwRmdVaGthZVRIbkFkZ0RzR2J3WC1vVDdKSzhUZ0F5dWt1Yk1LRUpmc2pSSTVzakE?oc=5",
+      "published_at": "2026-12-19T13:38:40Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WORLD",
+      "score": 36,
+      "tier": "D",
+      "query": "us-ukraine"
+    },
+    {
+      "title": "Путин начал готовить Калининград к войне с НАТО: The Telegraph раскрыл детали",
+      "summary": "Путин начал готовить Калининград к войне с НАТО: The Telegraph раскрыл детали УНИАН",
+      "source": "УНИАН",
+      "sources": [
+        "УНИАН"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBldHgza0NDd0ZUZ3dMaFVPdjhSMFc0NWZ3dUhxSnFQMkxYMHAwN3hVbDU3d3ctVHhSbV9fUzAwUThpeGF1ZUZTNnF5RXFaZEU2Q3UwRzktMERfd0o5RVJyWW9zZ9IBekFVX3lxTE13TEE0VVRoZlNIVFg2NWFHOHp6bXhwS0Q5blVjWEhxeHFPdzhzOHNtNWZHTFMwQ240dHA1aVh4ekJSNlZXeGFlM0d2OC0yQUNqZkNURWI5YUNEVEpXeno0OXJsVHFuSGFSVWpWNjF1TWFDQmtqaFptVzlR?oc=5",
+      "published_at": "2026-12-19T11:53:58Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WORLD",
+      "score": 36,
+      "tier": "D",
+      "query": "nato-ukraine"
+    },
+    {
+      "title": "\"300 тысяч солдат НАТО\": в Москве обвиняют Альянс в подготовке блокады Калининграда",
+      "summary": "\"300 тысяч солдат НАТО\": в Москве обвиняют Альянс в подготовке блокады Калининграда 24 Канал",
+      "source": "24 Канал",
+      "sources": [
+        "24 Канал"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTjJkOUd5ekkxeGxwSENFYlFVaWJGazN5Rld6bHdpaHNqaXNtY3ZKSDVzX3ZRZEJ5N0hhY01mbFYzdTFwdGY5eEsxVHMtZ1FsNHhVYnllYWdEYVlFbUU1ZUU2TVk0U0t2M1FEdmxBRENsdUhuU0VYSTZKZDN4VUI3RDd2THY4TnFqQ3lqZ0FEcjNKYWp2cUhqOElNODI5bUwzN0ZCVnVJX3dscldXWHJPMnZSZW94YU3SAbwBQVVfeXFMUG1kRnFUVmNkTTRJbHFTUFdXclpDM25aVjNZeVNhTlliSFA5RERuSUEzd0hUNWctd3R3SGt1RzlVQ1NaOWpoNzJham5BTGJjcFBnTF9mR05aSnB1ZUNQblJ0b3Y2ZUExMy1JZVJFbUlmVjBMR2lNRmtZamJ3Q2dKSmlKcEZGVHd5cVFNNGtoRDhsUXQwbWpWM1ZOUkFMNmVWdDZGd2FGd0RLVC1Gc0pPenhXY08wSnlLZHBYMUI?oc=5",
+      "published_at": "2026-12-19T11:38:28Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WORLD",
+      "score": 36,
+      "tier": "D",
+      "query": "nato-ukraine"
+    },
+    {
+      "title": "Аренда жилья в Ивано-Франковске подорожала на 30–50 %: переселенцы уже ищут квартиры на годы",
+      "summary": "Аренда жилья в Ивано-Франковске подорожала на 30–50 %: переселенцы уже ищут квартиры на годы Дзеркало тижня",
+      "source": "Дзеркало тижня",
+      "sources": [
+        "Дзеркало тижня"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaGo0OURwM0NvUW5LV3lFOTEwaU5HS0p1N1dKS3VxUVRsaFBVd19GOGliVFg4TWJpUW1VRXVHdGtOVXZDRUoyaEdPelFGQ09xZFF0ZXpEazFOYjNUUGJ3Y0JKdi1wUk16MkczZWEzQ2o1bjVueVcxc0ctdkdXQUdhYmNEaGdldy1IRlRJY0swc2tfNDVRaWZUb05jX1Mya2R6NHJnY1V0eTBEVHFMRUdvRFhHc3l5NFc4bGZVekFHQkVnRnJJMW5tWdIBzgFBVV95cUxQdDR0MFBONnBBMk5HTDNwdEx0bmhxRTdBM2FEM0hKQ1N6ZnVrV05TeDJLUVlkTkI0RUFFZUl5X1Jma3ZNaWp1Z1VIdjNsV3c3ajJtVFlad1Q4TXZvdGw3YlB5QUhCcWtLYTBnNDZfUkNQanRkVWdFc2JaM0drRWl1OVBrOWl2RUhta29ycmJXcVRFQlIwdVROSWFfbEpsZjhZZlQwSHR4V2t0RHExNHZWdTFYcE9DcVd1ZFZ0Y0JBLTFiWnR2bVd0YXcxaFNWZw?oc=5",
+      "published_at": "2026-12-19T11:38:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "LIFE",
+      "score": 36,
+      "tier": "D",
+      "query": "ukraine-life"
+    },
+    {
+      "title": "Оккупанты конфискуют недвижимость украинцев в Крыму: усилить санкции против РФ призвал Лубинец",
+      "summary": "Оккупанты конфискуют недвижимость украинцев в Крыму: усилить санкции против РФ призвал Лубинец uatv.ua",
+      "source": "uatv.ua",
+      "sources": [
+        "uatv.ua"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMjJzOGNLLVpvWUZJdEVseEdxeHppZ0RZTXJGZXJNckMxdUVRTUNORkU4cnJOQVliYXI3ek5MWTg4LWx5dmVYYzlRV2RQZHA5aDE3MEt2TlBGVGswaEgxT21CVEZxcWpxSW5TR1VXZEhLTmFRdmdyenl5SEt6R0FvbFVFSGxhLXB2S1JNcS11bzR6b0hKUC1LRUJmYzBGUExDLTlmdjNYVTA2T3ZzSWlMbU1rSQ?oc=5",
+      "published_at": "2026-12-19T13:22:00Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "WORLD",
+      "score": 35,
+      "tier": "D",
+      "query": "sanctions-diplomacy"
+    },
+    {
+      "title": "FT: Отставка Залужного с поста посла в Лондоне может значительно изменить политический расклад в Киеве",
+      "summary": "FT: Отставка Залужного с поста посла в Лондоне может значительно изменить политический расклад в Киеве DW.com",
+      "source": "DW.com",
+      "sources": [
+        "DW.com"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFdZTVBrZGl5aGFSVndqMFEtLVdoYmpzbkFhTEEzTWFjV2kza25IYUwxVlFYY3JTdVdfNnp4VDdYSUZtU2U3b21SMm1fQmt5eG8yeG5LekZDSjN3RFgtSXRXZjBXRXNXS3FTTTJkR0J3Wmk0MFJWUW9wWnZZTG1zOG9LOGltaWtuUXlkQ3d4SDN5MGFyUVNoWWhsb0MzQdIBngFBVV95cUxPU1ZNa0tYbVpDcFNZREpzX2dPZnpnZFhJb2ZJZDUxVzNfZk1iMWh6YUF5anVJYXNONXFHTk1HWnJmU2x4aTY0dU1adkE2ZVhyTVA4WWNvaERZajF5QVRiLWdKWko5X2ZlZGtNbUFsQzRrcDR6TVVUem1aLVowaENXSklKdHI0TTQ4WldUYmFUV3A3NHo3b1JCVTFrQjZxQQ?oc=5",
+      "published_at": "2026-12-19T10:50:07Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "UKRAINE",
+      "score": 35,
+      "tier": "D",
+      "query": "ukraine-core"
+    },
+    {
+      "title": "Россия реагирует на сообщения о расширении Израилем экспорта оружия в Украину.",
+      "summary": "Россия реагирует на сообщения о расширении Израилем экспорта оружия в Украину. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "sources": [
+        "Vietnam.vn"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdGJSN0lra2JRem5ZUlpZQUgtT1FZZnBtNUd2VFMtUDQ2WU5ycm12cjNoenpmWkhkUktrVlp3VWRndkJNMFc3d2djNWtPVFM3QmVrRlhHYkRHeml5T25GNktHMzVBRDI0Z0kxU1FjNjA3a3IyM0lNZDRCNzk4V0NUME5hUGRSYVA4Yjdnc3ducVVPcmJiaFdiYVJWcjhBN2la?oc=5",
+      "published_at": "2026-12-19T10:29:36Z",
+      "last_seen_at": "2026-12-19T13:56:18Z",
+      "category": "TECH",
+      "score": 35,
+      "tier": "D",
+      "query": "miltech"
     }
   ],
   "articles": [
@@ -4937,26 +4933,27 @@
     {
       "id": 26121904,
       "category": "UKRAINE",
-      "title": "Украине открыли все шесть переговорных кластеров – посол в ЕС",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 3 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "title": "Открыты все шесть переговорных кластеров: дальнейшие шаги Украины по вступлению в ЕС (ВИДЕО)",
+      "summary": "Открыты все шесть переговорных кластеров: дальнейшие шаги Украины по вступлению в ЕС (ВИДЕО) uatv.ua",
       "source": "Судово-юридична газета / Крым.Реалии / Факти ICTV",
-      "time": "12:20",
+      "time": "19:52",
       "why": "Важно, потому что это может изменить государственную политику, правила или повседневную жизнь в Украине.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 3 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "details": "Открыты все шесть переговорных кластеров: дальнейшие шаги Украины по вступлению в ЕС (ВИДЕО) uatv.ua",
       "statements": "",
       "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 3.",
+      "previous": "Материал обновлён в 15:56. Источников в объединённом кластере: 4.",
       "watch": "Следим за официальным текстом решения, сроками вступления в силу и практическими последствиями.",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSlJSTGJZZ0FaSHVqWEdoMDd5ZWFYVVVMVkViQ2RJR3FoUHBLaGd3Y2FUcWI0NUdoWEJLTGl4NHplb2oyRjVNejYyUkkxZEpwUU9LTlZzUmNPMm9hbmxQYmhaUHNLNk1hSVJBYTMzUUJnTndvSGNFdzU1aDVlWXUzM1dzR0h6QdIBiAFBVV95cUxQTzJESTVVVDR6dGhRUl8tbnBBeFJnaWw5ZGNZV3dvTVR0cGNlbWNNelN4SmI3dmtKdHc5N2M4clB6Z0daVE1NQ3FHSzh1Ykx5a3NPeVpFOGxaN0xxem1MaFdqdDBZd2JwZ3Zhb2tVejF6ZC1uTjRRMm5NWGN3OXBMZ3VGUDFvenlC?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU0o1X1dEenlQdGdlOHpwVVEtNXc0Y0J5NkNMYTNjQWZXcVhicnpRdkFMUmxHVHZCb09kb3E5VUxTb3NMUzg5T3p0NVJVem1sQWVHdl9UdDhqVFhJYVRNSTVST0lxTGo5TnZDTWRoSEpyc0U5cVFkWVNKZ0pkdmhXOTB4Z3FudTZSNzBicU54WUtVVnlrSFZxWEpPdkRfY3NUYjN4RmVQM1RlV3Js?oc=5",
       "importance": 100,
       "tier": "A",
-      "published_at": "2026-12-18T10:20:00Z",
-      "updated_at": "2026-12-19T07:37:09Z",
-      "update_count": 0,
+      "published_at": "2026-12-18T17:52:00Z",
+      "updated_at": "2026-12-19T13:56:18Z",
+      "update_count": 1,
       "_sources": [
         "Судово-юридична газета",
         "Крым.Реалии",
-        "Факти ICTV"
+        "Факти ICTV",
+        "uatv.ua"
       ]
     },
     {
@@ -5036,21 +5033,21 @@
       "id": 26121908,
       "category": "REGIONS",
       "title": "Россия ударила по Запорожью, Харькову и Луцку: погиб мужчина, ранены шестеро мирных жителей",
-      "summary": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "summary": "Россия ударила по Запорожью, Харькову и Луцку: погиб мужчина, ранены шестеро мирных жителей DW.com",
       "source": "DW.com",
-      "time": "09:11",
+      "time": "09:12",
       "why": "Важно, потому что последствия различаются по регионам и могут напрямую затрагивать безопасность и инфраструктуру на местах.",
-      "details": "HATO отслеживает развитие этой темы и объединяет подтверждения из 1 источника(ов). Новые существенные детали будут добавлены в этот материал, а не вынесены в дубликат.",
+      "details": "Россия ударила по Запорожью, Харькову и Луцку: погиб мужчина, ранены шестеро мирных жителей DW.com",
       "statements": "",
       "reality": "",
-      "previous": "Автоматически собрано HATO. Подтверждений/источников в текущем кластере: 1.",
+      "previous": "Материал обновлён в 15:56. Источников в объединённом кластере: 1.",
       "watch": "Следим за официальными сообщениями местных властей, инфраструктурой и изменениями ситуации на месте.",
       "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX0RtVkdKZmVTWTZfc0kwOE5CaTFvRGFESXRGNjRlbWpYRHBjVkk5Ql91M2x5eUFxMWNEM28zaW81NkVZaXByS3hsUVBaMWtHRF9kSm9PRVdqSTltUlplZHgzWXozQ3lmZXhuWDh2RE9HcXN1c25EOE5neTE1M011bXQ4YzRBTlc0UXBnZHg2SFppZ1dXZ0NGZktFcTPSAZwBQVVfeXFMUElTZlVGOFNCbEQxWWN6Uk52cVNSMHV2SjlhTFJGVTVxSDVoWTlQLUJIZ0ZNaG0td0Jab01BNWlwQkRDY0VNQjg2cm5FSUc0OE8xa1VjdGJYbXJfYTVES1JoOGQ5TW1Ld1RqcFZsa3pncXc5ZnpNejBaejhTc0gtS2NySTRmc3JTZEZ3a1lqaE1GU1BxV1ZZeXdUblBQ?oc=5",
       "importance": 75,
       "tier": "A",
-      "published_at": "2026-12-19T07:11:00Z",
-      "updated_at": "2026-12-19T07:37:09Z",
-      "update_count": 0,
+      "published_at": "2026-12-19T07:12:11Z",
+      "updated_at": "2026-12-19T13:56:18Z",
+      "update_count": 1,
       "_sources": [
         "DW.com"
       ]
